@@ -3,4 +3,4 @@ The Paratext plugin API is being rewritten from the ground up to be easier to us
 
 To help plugin developers get started, we've included some helpful material:
 * [[Decisions]] the plugin developer needs to make
-* How to specify a menu entry
+* How to specify a [[menu entry]]
