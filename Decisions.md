@@ -5,7 +5,9 @@ The options are:
 * When the main window for a project opens
 * Only when a menu entry is clicked
 
-The next is what will hold the UI for the plugin:
+(Either of the first two can also be run when a menu entry is clicked.)
+
+The next decision is what will hold the UI for the plugin:
 * Paratext
 * The plugin
 
