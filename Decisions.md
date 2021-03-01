@@ -6,8 +6,6 @@ The options are:
 * When "Checks" are run
 * Only when a menu entry is clicked
 
-(Any of the first three can also be run when a menu entry is clicked.)
-
 The next decision is what will hold the UI for the plugin:
 * Paratext
 * The plugin
@@ -20,4 +18,4 @@ Depending on the decisions above, that class will be derived from one of several
 | Startup | ? | IParatextStartupAutomaticPlugin  |
 |  Main Window Opens | ? | IParatextMainWindowAutomaticPlugin  |
 | Checks | ? | IParatextCheckPlugin |
-| Only menu | IParatextWindowPlugin  | IParatextStandalonePlugin |
+| Only menu | IParatextWindowPlugin | IParatextStandalonePlugin |
