@@ -5,5 +5,5 @@ To help plugin developers get started, we've included some helpful material:
 * [[Decisions]] the plugin developer needs to make
 * How to specify a [[menu entry]]
 * How to [[get user and project information|Getting Information from Paratext]] from Paratext
-* How to read Scripture data from Paratext
+* How to [[read Scripture data|Reading Scripture]] from Paratext
 * How to display data in Paratext
