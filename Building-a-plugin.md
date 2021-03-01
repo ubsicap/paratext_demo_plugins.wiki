@@ -1,5 +1,6 @@
 A plugin needs to be built as a "class library".
-It should use a recent ".NET Framework".
+The Target Framework should be a recent ".NET Framework".
+The platform target should be "Any CPU".
 The project must include the Assembly for `PluginInterfaces` as a reference.
 The project must include the Assembly for `EmbeddedUiPluginInterfaces` as a reference if it is using one of the interface classes that displays data in a Paratext window.
 
