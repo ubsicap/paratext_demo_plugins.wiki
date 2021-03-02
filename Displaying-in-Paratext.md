@@ -16,14 +16,10 @@ The plugin can also populate the control with its contents.
 The initialization sequence looks like:
 | Plugin | | Control | | Paratext |
 | --- | --- | --- | --- | --- |
-| Clicked() | | | <-- | On menu click |
+| Clicked() | <-- | <-- | <-- | On menu click |
 | | --> | new | | |
-|  | -->  | | | ShowEmbeddedUi(control) |
+|  | --> | --> | --> | ShowEmbeddedUi(control) |
 | | | OnAddedToParent() | <-- | |
 | | | | --> | add handlers |
 
 After initialization, Paratext interacts with the plugin through the event handlers.
-
-
-
-
