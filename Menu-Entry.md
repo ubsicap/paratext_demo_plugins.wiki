@@ -19,6 +19,6 @@ The action has slightly different parameters for the two classes:
 
 The `IWindowPluginHost` is derived from `IPluginHost` and adds the `ShowEmbeddedUi` method.
 
-For the plugin to create its own menu, it should use a `MenuStrip` and `ToolStripMenuItem` to construct a menu hierarchy.
+For the plugin to create its own menu in the parent window, it should use a `MenuStrip` and `ToolStripMenuItem` to construct a menu hierarchy.
 It then calls `Controls.Add` to add the `MenuStrip` to the plugin control.
 Paratext will see the `MenuStrip` and create the menu for the plugin control. 
