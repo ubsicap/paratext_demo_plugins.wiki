@@ -7,5 +7,5 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[get user and project information|Getting Information from Paratext]] from Paratext
 * How to [[read Scripture data|Reading Scripture]] from Paratext
 * How to [[display data|Displaying in Paratext]] in a Paratext window
-* How to [[stay synchronized]] with Paratext
+* How to [[keep scripture location synchronized|Synchronizing Scripture Location with Paratext]] with Paratext
 * How to [[build a plugin|Building a plugin]]
