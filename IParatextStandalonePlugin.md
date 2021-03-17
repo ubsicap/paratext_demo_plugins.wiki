@@ -4,24 +4,31 @@ Interface for plugins that have no UI or have stand-alone UI (not embedded in Pa
 # Properties
 ### PluginMenuEntries
 > *IEnumerable<[[PluginMenuEntry]]>* **PluginMenuEntries**
+----
 
 ### Name
 > *string* **Name**
+----
 
 ### Description
 > *string* **Description**
+----
 
 ### Version
 > *Version* **Version**
+----
 
 ### VersionString
 > *string* **VersionString**
+----
 
 ### Publisher
 > *string* **Publisher**
+----
 
 ### ID
 > *Guid* **ID**
+----
 
 ### MergeDataInfo
 > *IEnumerable<KeyValuePair<string, [[XMLDataMergeInfo]]>>* **MergeDataInfo**
