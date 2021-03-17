@@ -20,6 +20,8 @@
 * [[IUSFMToken]]
 * [[IVerseRef]]
 * [[IVersification]]
+* [[IPluginChildWindow]] (EmbeddedUiPluginInterfaces)
+* [[IWindowPluginHost]] (EmbeddedUiPluginInterfaces)
 
 # Other
 * [[CustomMenuLocation]]
