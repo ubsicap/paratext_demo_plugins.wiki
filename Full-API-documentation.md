@@ -1,6 +1,4 @@
-# API Documentation
-
-## Implemented by plugins
+# Implemented by plugins
 * [[IPluginObject]]
 * [[IParatextStandalonePlugin]]
 * [[IParatextStartupAutomaticPlugin]]
@@ -8,7 +6,7 @@
 * [[IParatextMainWindowAutomaticPlugin]] (EmbeddedUiPluginInterfaces)
 * [[EmbeddedPluginControl]] (EmbeddedUiPluginInterfaces)
 
-## Implemented by Paratext
+# Implemented by Paratext
 * [[IFont]]
 * [[IKeyboard]]
 * [[ILanguage]]
@@ -22,7 +20,7 @@
 * [[IVerseRef]]
 * [[IVersification]]
 
-## Other
+# Other
 * [[CustomMenuLocation]]
 * [[ParatextPluginException]]
 * [[PluginMenuEntry]]
