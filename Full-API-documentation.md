@@ -29,3 +29,4 @@
 * [[PluginMenuEntry]]
 * [[XMLDataMergeInfo]]
 * [[XMLListKeyDefinition]]
+* [[WindowPluginMenuEntry]] (EmbeddedUiPluginInterfaces)
