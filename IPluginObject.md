@@ -1,0 +1,2 @@
+An object owned by the plugin that can be used to uniquely identify the plugin.
+For convenience, all plugin-created interfaces and [[EmbeddedPluginControl]] implement this interface. A plugin can also implement this on any other object if it wants to.
