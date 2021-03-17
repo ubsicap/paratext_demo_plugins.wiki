@@ -14,6 +14,7 @@
 * [[IPluginHost]]
 * [[IProject]]
 * [[IQuotationMarkInfo]]
+* [[IQuotationMarkLevel]]
 * [[IUserInfo]]
 * [[IUserSettings]]
 * [[IUSFMToken]]
