@@ -2,6 +2,7 @@
 The Paratext plugin API is being rewritten from the ground up to be easier to use, more performant, and to allow much more direct interaction with Paratext.
 
 To help plugin developers get started, we've included some helpful material:
+* [[Full API documentation]]
 * [[Decisions]] the plugin developer needs to make
 * How to specify a [[menu entry]]
 * How to [[get user and project information|Getting Information from Paratext]] from Paratext
