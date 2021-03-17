@@ -1,0 +1,30 @@
+# API Documentation
+
+## Implemented by plugins
+* [[IPluginObject]]
+* [[IParatextStandalonePlugin]]
+* [[IParatextStartupAutomaticPlugin]]
+* [[IParatextWindowPlugin]] (EmbeddedUiPluginInterfaces)
+* [[IParatextMainWindowAutomaticPlugin]] (EmbeddedUiPluginInterfaces)
+* [[EmbeddedPluginControl]] (EmbeddedUiPluginInterfaces)
+
+## Implemented by Paratext
+* [[IFont]]
+* [[IKeyboard]]
+* [[ILanguage]]
+* [[IParatextChildState]]
+* [[IPluginHost]]
+* [[IProject]]
+* [[IQuotationMarkInfo]]
+* [[IUserInfo]]
+* [[IUserSettings]]
+* [[IUSFMToken]]
+* [[IVerseRef]]
+* [[IVersification]]
+
+## Other
+* [[CustomMenuLocation]]
+* [[ParatextPluginException]]
+* [[PluginMenuEntry]]
+* [[XMLDataMergeInfo]]
+* [[XMLListKeyDefinition]]
