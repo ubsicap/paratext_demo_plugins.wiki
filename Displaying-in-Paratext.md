@@ -1,4 +1,4 @@
-Plugins derived from `IParatextWindowPlugin` and `IParatextMainWindowAutomaticPlugin` and display information in a Paratext window.
+Plugins derived from `IParatextWindowPlugin` and `IParatextMainWindowAutomaticPlugin` can display information in a Paratext window.
 These plugins start when a menu item is clicked.
 In the plugin's method that is associated with the menu item, the plugin should construct a control derived from `EmbeddedPluginControl` and give that control to the `ShowEmbeddedUi` method of the `IWindowPluginHost` instance given as a parameter to the method.
 That control will often be a container holding other controls.
