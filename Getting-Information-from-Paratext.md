@@ -1,12 +1,14 @@
-The plugin can get information about Paratext and the current user via the IPluginHost interface class.
-The IPluginHost has the following members related to information:
+The plugin can get information from Paratext about the current user via the IPluginHost interface class.
+The IPluginHost has the following get-only members related to user information:
 * UserInfo which has:
   * Name
-  * Email address
-  * Support person
 * UserSettings which has:
   * UiLocale
-  * EnableDragAndDrop
-  * _(Others are TBD)_
+  * IsDragAndDropEnabled
+  * IsInternetAccessEnabled
+  * IsFirefoxHardwareAccelerationEnabled
+  * IsSynchronizedScriptureReferencesEnabled
+  * ShowFullMenus
+  * AutoSave
 
 
