@@ -1,7 +1,7 @@
 There are three places where a plugin can insert menu entries:
-* In the main menu for entries that are not associated with any particular project
-* In the menu for a project
-* In the menu for the parent window for the plugin
+* In the main menu for actions that are not associated with any particular project
+* In the tab menu for a project
+* In the tab menu for the parent window for the plugin
 
 There are two concrete classes that are used to define menu entries for plugins for the first two cases:
 * `PluginMenuEntry`, which is used for plugins that implement the IParatextStandalonePlugin interface.
