@@ -1,0 +1,45 @@
+# Description
+Project quotation mark information 
+
+# Properties
+
+#### PrimaryLevels
+
+> IReadOnlyList<[[IQuotationMarkLevel]]> **PrimaryLevels**
+
+List of levels defined for the primary quotation mark system. 
+
+----
+
+#### AlternateLevels
+
+> IReadOnlyList<[[IQuotationMarkLevel]]> **AlternateLevels**
+
+List of levels defined for the alternate quotation mark system. 
+
+----
+
+#### FirstLevelCloserClosesAllLevels
+
+> bool **FirstLevelCloserClosesAllLevels**
+
+Gets whether the closer for the first level implicitly closes all open nested levels. 
+
+----
+
+# Methods
+#### IsContinuerRequired
+
+> bool **IsContinuerRequired**(string inParagraphStyle, string previousParagraphStyle)
+
+Gets whether a quotation continuer is required in a particular context 
+
+Parameter|Description
+------------ | -------------
+inParagraphStyle|The style tag of the paragraph in question (i.e., where the continuer is potentially required)
+previousParagraphStyle|The style tag of the preceding paragraph
+
+----
+
+
+*This page is auto-generated. User edits may be lost when updated.*
