@@ -2,6 +2,7 @@
 * [[IParatextStandalonePlugin]]
 * [[IParatextStartupAutomaticPlugin]]
 * [[IPluginObject]]
+* [[IReferenceListItem]]
 * [[EmbeddedPluginControl]] (EmbeddedUiPluginInterfaces)
 * [[IParatextMainWindowAutomaticPlugin]] (EmbeddedUiPluginInterfaces)
 * [[IParatextWindowPlugin]] (EmbeddedUiPluginInterfaces)
@@ -17,9 +18,12 @@
 * [[IParatextPlugin]]
 * [[IPluginCheck]]
 * [[IPluginHost]]
+* [[IProgressInfo]]
 * [[IProject]]
 * [[IQuotationMarkInfo]]
 * [[IQuotationMarkLevel]]
+* [[IReferenceList]]
+* [[IReferenceListItem]]
 * [[IUserInfo]]
 * [[IUserSettings]]
 * [[IUSFMAttribute]]
@@ -37,6 +41,7 @@
 * [[ParatextPluginException]]
 * [[PluginMenuEntry]]
 * [[PluginMenuEntry_T_]]
+* [[Selection]]
 * [[XMLDataMergeInfo]]
 * [[XMLListKeyDefinition]]
 * [[WindowPluginMenuEntry]] (EmbeddedUiPluginInterfaces)

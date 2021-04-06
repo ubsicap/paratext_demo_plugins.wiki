@@ -51,23 +51,32 @@ Gets the default keyboard for the system default input language.
 
 ----
 
+#### ReferenceList
+
+> [[IReferenceList]] **ReferenceList**
+
+Gets an object representing the (one and only) list of references. 
+
+----
+
 # Methods
-#### GetPluginDataWriter
+#### PutPluginData
 
-> TextWriter **GetPluginDataWriter**([[IPluginObject]] obj, string dataIdentifier)
+> void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
-Gets a text writer that the plugin can use to write project-agnostic data (will not be Sent/Received by any project). The plugin is responsible for closing the writer. 
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-agnostic data (will not be Sent/Received by any project). 
 
 Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
+writeData|A callback supplying a TextWriter that the plugin should use to write the data.
 
 ----
 
-#### GetPluginDataReader
+#### GetPluginData
 
-> TextReader **GetPluginDataReader**([[IPluginObject]] obj, string dataIdentifier)
+> TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
 Gets a text reader that the plugin can use to read project-agnostic data. The plugin is responsible for closing the reader. 
 

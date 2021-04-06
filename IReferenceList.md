@@ -1,0 +1,64 @@
+# Description
+Object representing the (one and only) list of references. 
+
+# Properties
+
+#### Project
+
+> [[IProject]] **Project**
+
+The project associated with the current list of items, if any. If the list window is not open, this returns null. 
+
+----
+
+#### DisplayedListItems
+
+> IReadOnlyList<[[IReferenceListItem]]> **DisplayedListItems**
+
+Gets the list of items currently displayed in the list window (as sorted and filtered). If the list window is not open, this returns null. 
+
+----
+
+#### AllListItems
+
+> IReadOnlyList<[[IReferenceListItem]]> **AllListItems**
+
+Gets the list of all items in the list window (unfiltered, sorted by reference). If the list window is not open, this returns null. 
+
+----
+
+#### SelectedItems
+
+> IEnumerable<[[IReferenceListItem]]> **SelectedItems**
+
+Gets all of the currently selected items 
+
+----
+
+# Methods
+#### IsItemDenied
+
+> bool **IsItemDenied**([[IReferenceListItem]] item)
+
+Returns whether the specified item (i.e. error or warning) has been denied by the user. 
+
+----
+
+#### Load
+
+> void **Load**([[IProject]] project, string description, IReadOnlyList< [[IReferenceListItem]] > items, bool allowDeny=false, Action< [[IProgressInfo]] > rerun=null)
+
+Shows the list window (only one for all of Paratext) if not already shown and populates it with the given list of items. 
+
+Parameter|Description
+------------ | -------------
+project|The project associated with the items . Can be null for a list of items merely representing Scripture references.
+description|The (localized) description to display at the head of the list (following the project name, if any)
+items|The list of items. Can be an empty list. Paratext will sort this list according to the current sort-order setting.
+allowDeny|A flag indicating whether the user should be allowed to "deny" items in the list (typically true for checking results).
+rerun|An optional callback action invoked when the user clicks the Rerun button in the list header. Typically the plugin should re-generate the list based on the current data and call this method again with the updated list.
+
+----
+
+
+*This page is auto-generated. User edits may be lost when updated.*

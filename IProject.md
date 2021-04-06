@@ -138,22 +138,23 @@ chapterNum|The chapter number. Zero to get the whole book
 
 ----
 
-#### GetPluginDataWriter
+#### PutPluginData
 
-> TextWriter **GetPluginDataWriter**([[IPluginObject]] obj, string dataIdentifier)
+> void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
-Gets a text writer that the plugin can use to write project-specific data (will be Sent/Received). The plugin is responsible for closing the writer and for checking {TBD} to make sure the current user has permission to write data for the project. 
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for DataType.PluginData) to make sure the current user has permission to write data for the project. 
 
 Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
+writeData|A callback supplying a TextWriter that the plugin should use to write the data.
 
 ----
 
-#### GetPluginDataReader
+#### GetPluginData
 
-> TextReader **GetPluginDataReader**([[IPluginObject]] obj, string dataIdentifier)
+> TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
 Gets a text reader that the plugin can use to read project-specific data. The plugin is responsible for closing the reader. 
 

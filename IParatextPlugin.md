@@ -33,12 +33,6 @@ Base interface for all Paratext plugins
 
 ----
 
-#### ID
-
-> Guid **ID**
-
-----
-
 #### MergeDataInfo
 
 > IEnumerable<KeyValuePair<string, [[XMLDataMergeInfo]]> > **MergeDataInfo**
