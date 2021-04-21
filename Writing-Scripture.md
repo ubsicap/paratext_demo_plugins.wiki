@@ -4,4 +4,5 @@ The following formats are supported:
 * USFM tokens
 * USX text - See https://ubsicap.github.io/usx/
 
-
+The Scripture data is written a chapter at a time.
+Paratext uses the permissions of the current user to determine if the plugin is allowed to modify Scripture data.
