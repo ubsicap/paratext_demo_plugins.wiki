@@ -9,4 +9,5 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[read Scripture data|Reading Scripture]] from Paratext
 * How to [[display data|Displaying in Paratext]] in a Paratext window
 * How to [[keep Scripture location synchronized|Synchronizing Scripture Location with Paratext]] with Paratext
+* How to [[generate a List Window|Generate List Window]] in Paratext
 * How to [[build a plugin|Building a plugin]]
