@@ -10,3 +10,4 @@ Then, whenever Paratext changes the passage, the handler is called with both the
 
 If the plugin wants to notify Paratext when the plugin changes the passage, it needs to call host's `SetReferenceForSyncGroup` method each time it changes the reference.
 It needs to supply the new reference and the sync group to this method.
+The host has an `ActiveWindowState` member which contains the `SyncReferenceGroup`.
