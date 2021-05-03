@@ -1,5 +1,5 @@
-The plugin can get information from Paratext about the current user via the IPluginHost interface class.
-The IPluginHost has the following get-only members related to user information:
+The plugin can get information from Paratext about the current user via the [[IPluginHost]] interface class.
+The [[IPluginHost]] has the following get-only members related to user information:
 * UserInfo which has:
   * Name
 * UserSettings which has:
