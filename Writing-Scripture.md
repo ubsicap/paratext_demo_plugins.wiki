@@ -7,4 +7,4 @@ The following formats are supported:
 The Scripture data is written a chapter at a time (except USX, which is written a book at a time).
 Paratext uses the permissions of the current user to determine if the plugin is allowed to modify Scripture data.
 
-The API requires that the plugin holds a [[write lock|Write Lock]] in order to do any of the write operations.
+The API requires that the plugin holds a [[write lock]] in order to do any of the write operations.
