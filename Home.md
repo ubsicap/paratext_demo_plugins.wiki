@@ -12,4 +12,5 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[keep Scripture location synchronized|Synchronizing Scripture Location with Paratext]] with Paratext
 * How to [[generate content for a List Window|Generate List Window Content]] in Paratext
 * How to [[build a plugin|Building a plugin]]
+
 See also some [[Reference Plugins]]
