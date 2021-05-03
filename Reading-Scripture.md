@@ -8,3 +8,5 @@ The [[IProject]] class has member functions to get scripture data in various for
 * `GetUSX()`
 
 The information in `CurrentVerseRef` can be used to select the range of verses to use with the Get functions.
+
+The plugin should use a [[write lock]] if it intends to modify the scripture it is reading.
