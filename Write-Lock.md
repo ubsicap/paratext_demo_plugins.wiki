@@ -9,7 +9,7 @@ The typical sequence is:
 The plugin uses the `RequestWriteLock` method of the [[IProject]] class to obtain a lock.
 It uses the `Dispose` method of the [[IWriteLock]] class to release it.
 
-One of the parameters of the `RequestWriteLock` is named `releaseRequested method and is an `Action`.
+One of the parameters of the `RequestWriteLock` is named `releaseRequested` method and is an `Action`.
 The plugin provides this action, which is called when Paratext would like to lock the passage the plugin has locked.
 This allows the plugin to perform any steps necessary before releasing the lock.
-The plugin must release the lock when requested.
+The plugin must release the lock when requested (or Paratext will release it for the plugin).
