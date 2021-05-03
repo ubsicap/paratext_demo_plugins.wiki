@@ -15,7 +15,7 @@ Depending on the decisions above, that class will be derived from one of several
 
 | | Paratext | Plugin |
 | --- | --- | --- |
-| Startup | ? | IParatextStartupAutomaticPlugin  |
-|  Main Window Opens | IParatextMainWindowAutomaticPlugin | ? |
-| Checks | ? | IParatextCheckPlugin |
-| Only menu | IParatextWindowPlugin | IParatextStandalonePlugin |
+| Startup | ? | [[IParatextStartupAutomaticPlugin]]  |
+|  Main Window Opens | [[IParatextMainWindowAutomaticPlugin]] | ? |
+| Checks | ? | [[IParatextCheckPlugin]] |
+| Only menu | [[IParatextWindowPlugin]] | [[IParatextStandalonePlugin]] |
