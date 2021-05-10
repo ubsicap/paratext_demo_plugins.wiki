@@ -6,6 +6,6 @@ Each Reference Plugin demonstrates a different capability of the API.
 * Reference Plugin D shows a basic plugin based on [[IParatextMainWindowAutomaticPlugin]].
 * Reference Plugin E shows how a plugin can [[read Scripture data|Reading Scripture]].
 * Reference Plugin F shows how a plugin can [[save plugin data in Paratext project]].
-* Reference Plugin G shows how a plugin can [[project information|Getting Information from Paratext]].
+* Reference Plugin G shows how a plugin can [[access project information|Getting Information from Paratext]].
 * Reference Plugin H shows how a plugin can [[interact with the List Window|Generate List Window Content]].
 * Reference Plugin I shows how a plugin can [[write Scripture data|Writing Scripture]] to Paratext
