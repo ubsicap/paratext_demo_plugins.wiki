@@ -13,4 +13,4 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[generate content for a List Window|Generate List Window Content]] in Paratext
 * How to [[build a plugin|Building a plugin]]
 
-See also some [[Reference Plugins]]
+See also some [[Reference Plugins]] that show examples of how to do the above.
