@@ -11,4 +11,4 @@ The [[IPluginHost]] has the following get-only members related to user informati
   * ShowFullMenus
   * AutoSave
 
-
+The UserSettings also has an event for UiLocaleChanged that the plugin can add a handler to so that the plugin is notified when the UiLocale for the user is changed.
