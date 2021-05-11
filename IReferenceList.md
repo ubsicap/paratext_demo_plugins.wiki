@@ -29,7 +29,7 @@ Gets the list of all items in the list window (unfiltered, sorted by reference).
 
 #### SelectedItems
 
-> IEnumerable<[[IReferenceListItem]]> **SelectedItems**
+> IReadOnlyList<[[IReferenceListItem]]> **SelectedItems**
 
 Gets all of the currently selected items 
 

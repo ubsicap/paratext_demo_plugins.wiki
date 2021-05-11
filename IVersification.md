@@ -17,6 +17,8 @@ The standard system used as the basis of this versification. IsCustomized
 
 Gets whether this versification is customized in any way that diverges from the standard system. 
 
+NOTE: *If the Type is StandardScrVersType.Unknown a versification is implicitly considered to be customized.*
+
 ----
 
 # Methods

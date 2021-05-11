@@ -1,3 +1,5 @@
+# Description
+A snapshot of the state of a child window in Paratext
 
 # Properties
 
@@ -5,17 +7,31 @@
 
 > [[IProject]] **Project**
 
+The Paratext project associated with the child window 
+
 ----
 
 #### VerseRef
 
 > [[IVerseRef]] **VerseRef**
 
+The verse reference selected for the child window 
+
 ----
 
 #### SyncReferenceGroup
 
 > SyncReferenceGroup **SyncReferenceGroup**
+
+The reference group to which the child window belongs 
+
+----
+
+#### Selections
+
+> IReadOnlyList<[[ISelection]]> **Selections**
+
+A list of objects representing the selected data/text inside the child window. The exact number and type(s) of information will vary depending on the type of window. Can be an empty list if there is nothing selected. Can be null if we don't know how to provide meaningful selection information for the child window. 
 
 ----
 

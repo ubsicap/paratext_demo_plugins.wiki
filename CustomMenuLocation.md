@@ -17,6 +17,8 @@ Type of window whose menu hierarchy will be searched for the location.
 
 If specified, each successive string should be the English menu and/or menu item name that specifies the "path" to the place in the menu hierarchy (of either the main window menu or a child window menu) after which the plugin's menu is to be inserted. ENHANCE: If last path item is the same as the previous item, it will be inserted at the top of that menu instead. 
 
+NOTE: *For menu items that have ellipses, the ellipses may be omitted.*
+
 ----
 
 # Methods

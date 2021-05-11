@@ -41,6 +41,8 @@ The per-user settings currently in effect
 
 State of the active Paratext child window. Null if no child window is active. 
 
+NOTE: *During Paratext startup, the state of the active window might be undefined. Therefore, plugins should avoid accessing this property in EmbeddedPluginControl.OnAddedToParent.*
+
 ----
 
 #### DefaultKeyboard
@@ -56,6 +58,8 @@ Gets the default keyboard for the system default input language.
 > [[IReferenceList]] **ReferenceList**
 
 Gets an object representing the (one and only) list of references. 
+
+NOTE: *Even if the list window is not showing in Paratext, this will return a valid object.*
 
 ----
 

@@ -25,6 +25,8 @@ The one-based book number based on the "standard" canonical order.
 
 The one-based chapter number. 
 
+NOTE: *A verse reference cannot represent a range that crosses a chapter break.*
+
 ----
 
 #### VerseNum
@@ -61,7 +63,7 @@ Gets whether this reference is a bridge (range, specified with a dash) or list (
 
 #### AllVerses
 
-> IEnumerable<[[IVerseRef]]> **AllVerses**
+> IReadOnlyList<[[IVerseRef]]> **AllVerses**
 
 If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] object for each verse number represented. Otherwise, it gets a single [[IVerseRef]] object which is identical to this object. 
 
@@ -73,6 +75,10 @@ If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] objec
 > [[IVerseRef]] **ChangeVersification**([[IVersification]] newVersification)
 
 Gets a new [[IVerseRef]] object representing this verse reference mapped into the specified new versification. 
+
+Parameter|Description
+------------ | -------------
+ParatextPluginException|newVersification  is null or is an an implementation of [[IVersification]] that did not come from Paratext whose IVersification.IsCustomized property returns true.
 
 ----
 

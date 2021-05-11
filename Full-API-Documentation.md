@@ -16,6 +16,9 @@
 * [[IParatextCheckPlugin]]
 * [[IParatextChildState]]
 * [[IParatextPlugin]]
+* [[IParatextScrTextAnnotationPlugin]]
+* [[IPluginAnnotation]]
+* [[IPluginAnnotationSource]]
 * [[IPluginCheck]]
 * [[IPluginHost]]
 * [[IProgressInfo]]
@@ -24,6 +27,8 @@
 * [[IQuotationMarkLevel]]
 * [[IReferenceList]]
 * [[IReferenceListItem]]
+* [[IScriptureTextSelection]]
+* [[ISelection]]
 * [[IUserInfo]]
 * [[IUserSettings]]
 * [[IUSFMAttribute]]
@@ -33,14 +38,18 @@
 * [[IUSFMToken]]
 * [[IVerseRef]]
 * [[IVersification]]
+* [[IWriteLock]]
 * [[IPluginChildWindow]] (EmbeddedUiPluginInterfaces)
 * [[IWindowPluginHost]] (EmbeddedUiPluginInterfaces)
 
 # Data objects
+* [[AnnotationStyle]]
 * [[CustomMenuLocation]]
 * [[ParatextPluginException]]
+* [[PluginAnnotationMenuEntry]]
 * [[PluginMenuEntry]]
 * [[PluginMenuEntry_T_]]
+* [[PluginMenuEntryBase]]
 * [[Selection]]
 * [[XMLDataMergeInfo]]
 * [[XMLListKeyDefinition]]

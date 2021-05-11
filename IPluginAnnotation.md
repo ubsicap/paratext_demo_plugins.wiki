@@ -1,0 +1,52 @@
+
+# Properties
+
+#### ScriptureSelection
+
+> [[IScriptureTextSelection]] **ScriptureSelection**
+
+[[Selection]] on which the annotation is attached. Note: Annotations may not cross verse boundaries. 
+
+----
+
+#### StyleName
+
+> string **StyleName**
+
+Style of the annotation (e.g. error, warning, keyword, comment) 
+
+----
+
+#### Icon
+
+> string **Icon**
+
+The file path to an image to display before annotation. Path can be relative to the plugin folder. Null for none. 
+
+----
+
+#### IconToolTipText
+
+> string **IconToolTipText**
+
+The text to display as a tooltip when hovering over the icon. 
+
+----
+
+# Methods
+#### Click
+
+> bool **Click**(MouseButton button, bool onIcon, Point location)
+
+Called when a click is performed on an annotation 
+
+Parameter|Description
+------------ | -------------
+button|button that was pressed
+onIcon|true if click was on icon, not text
+location|location on screen where click occurred
+
+----
+
+
+*This page is auto-generated. User edits may be lost when updated.*

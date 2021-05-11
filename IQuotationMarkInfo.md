@@ -17,6 +17,8 @@ List of levels defined for the primary quotation mark system.
 
 List of levels defined for the alternate quotation mark system. 
 
+NOTE: *Typically this will only contain a single level and is used for a "dialogue" or "narrative" quote, often introduced by a dash.*
+
 ----
 
 #### FirstLevelCloserClosesAllLevels

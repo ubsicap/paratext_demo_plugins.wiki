@@ -1,14 +1,6 @@
 
 # Properties
 
-#### ImagePath
-
-> string **ImagePath**
-
-The file path to an image to show for the menu. Path can be relative to the plugin folder. 
-
-----
-
 #### Location
 
 > PluginMenuLocation **Location**
@@ -32,15 +24,5 @@ A custom location to specify a non-standard location in the menu hierarchy. If t
 The action to invoke when the menu item is clicked. The child state is the state of the active child window at the time the menu item is clicked. 
 
 ----
-
-# Methods
-#### GetText
-
-> string **GetText**(string locale)
-
-Gets the (localized) text of the menu item. 
-
-----
-
 
 *This page is auto-generated. User edits may be lost when updated.*

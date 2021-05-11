@@ -1,3 +1,5 @@
+# Description
+A base interface implemented by IUSFMMarkerToken, [[IUSFMTextToken]] and IUSFMAttributeToken
 
 # Properties
 
@@ -64,15 +66,5 @@ Determines if the token is metadata (as opposed to publishable material)
 Determines if the token is in publishable (not metadata) vernacular material 
 
 ----
-
-# Methods
-#### ToString
-
-> string **ToString**()
-
-Gets the USFM equivalent of this token 
-
-----
-
 
 *This page is auto-generated. User edits may be lost when updated.*

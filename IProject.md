@@ -1,3 +1,5 @@
+# Description
+A Paratext project 
 
 # Properties
 
@@ -39,6 +41,8 @@ Gets the language of the project.
 
 Gets the name of the language as associated with this project. 
 
+NOTE: *This may or may not match one of the known names associated with the language identified by ILanguage.Id*
+
 ----
 
 #### Type
@@ -75,9 +79,15 @@ Gets the "notes" keyboard (i.e., the keyboard for the default language used to w
 
 #### AvailableBooks
 
-> IEnumerable<[[IBookInfo]]> **AvailableBooks**
+> IReadOnlyList<[[IBookInfo]]> **AvailableBooks**
 
 Gets the books that are available in the project. 
+
+----
+
+#### USFMVersion
+
+> USFMVersion **USFMVersion**
 
 ----
 
@@ -105,18 +115,23 @@ nameType|What form of the book name to use.
 
 #### GetUSX
 
-> string **GetUSX**(int bookNum, int chapterNum=0)
+> string **GetUSX**(int bookNum, bool strict=false, USXVersion version=USXVersion.Latest)
+
+Gets the data for the specified book as USX. 
 
 Parameter|Description
 ------------ | -------------
 bookNum|The book number
-chapterNum|The chapter number. Zero to get the whole book
+strict|Flag indicating whether to return only USX that passes strict schema validation. If the data is not in a condition to be able to produce compliant USX and this flag is set, a [[ParatextPluginException]] will be thrown.
+version|Desired USX version
 
 ----
 
 #### GetUSFM
 
 > string **GetUSFM**(int bookNum, int chapterNum=0)
+
+Gets the "raw" USFM data (in the version specified by USFMVersion). 
 
 Parameter|Description
 ------------ | -------------
@@ -138,20 +153,6 @@ chapterNum|The chapter number. Zero to get the whole book
 
 ----
 
-#### PutPluginData
-
-> void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
-
-Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for DataType.PluginData) to make sure the current user has permission to write data for the project. 
-
-Parameter|Description
------------- | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
-writeData|A callback supplying a TextWriter that the plugin should use to write the data.
-
-----
-
 #### GetPluginData
 
 > TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
@@ -165,16 +166,142 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 ----
 
+#### RequestWriteLock
+
+> [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, int bookNum, int chapterNum=0)
+
+Requests a write lock for the specified scripture data. 
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+releaseRequested|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
+bookNum|The book number. Zero to lock the entire project text.
+chapterNum|The chapter number. Zero to lock the whole book.
+
+----
+
+#### RequestWriteLock
+
+> [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, string pluginDataIdentifier=null)
+
+Requests a write lock for the specified plugin data. 
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+releaseRequested|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
+pluginDataIdentifier|string identifying the data (e.g. a filename)
+
+----
+
+#### RequestWriteLock
+
+> [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, WriteLockScope lockScope)
+
+Requests a write lock for the specified scope. 
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+releaseRequested|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
+lockScope|The scope of the lock.
+
+----
+
+#### MakeHistoryPoint
+
+> void **MakeHistoryPoint**(string message, bool force=false)
+
+Creates a new project history point with the specified message. 
+
+Parameter|Description
+------------ | -------------
+message|The message to display for the history point.
+force|True to force the creation of the history point even if nothing has changed.
+
+----
+
+#### PutUSX
+
+> void **PutUSX**([[IWriteLock]] writeLock, string usxData, bool strict=false)
+
+Requests Paratext to write (and overwrite if existing) data for the book represented by the given USX data. 
+
+Parameter|Description
+------------ | -------------
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
+usxData|The data to put
+strict|Flag indicating whether to accept only USX that passes strict schema validation.
+
+----
+
+#### PutUSFM
+
+> void **PutUSFM**([[IWriteLock]] writeLock, string usfmData, int bookNum)
+
+Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM data. 
+
+Parameter|Description
+------------ | -------------
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
+usfmData|Data representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. If the data is in a USFM version later than the version returned by USFMVersion, some loss of data may occur.
+bookNum|The book number
+
+----
+
+#### PutUSFMTokens
+
+> void **PutUSFMTokens**([[IWriteLock]] writeLock, IReadOnlyList< [[IUSFMToken]] > tokens, int bookNum)
+
+Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM tokens. 
+
+Parameter|Description
+------------ | -------------
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
+tokens|The USFM tokens representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. Each token must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
+bookNum|The book number
+
+----
+
+#### PutPluginData
+
+> void **PutPluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
+
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for DataType.PluginData) to make sure the current user has permission to write data for the project. 
+
+Parameter|Description
+------------ | -------------
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,string).
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+dataIdentifier|string identifying the data (e.g. a filename)
+writeData|A callback supplying a TextWriter that the plugin should use to write the data.
+
+----
+
 #### DeletePluginData
 
-> void **DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
+> void **DeletePluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier)
 
 Removes project-specific data. The plugin is responsible for checking {TBD} to make sure the current user has permission to write data for the project. 
 
 Parameter|Description
 ------------ | -------------
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,string).
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
+
+----
+
+#### ConvertToUSFMString
+
+> string **ConvertToUSFMString**(IReadOnlyList< [[IUSFMToken]] > tokens)
+
+Gets the USFM equivalent of the specified tokens (with normalized whitespace and line breaks). Format of USFM will be in the version returned by USFMVersion. 
+
+Parameter|Description
+------------ | -------------
+tokens|The USFM tokens, which must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
 
 ----
 

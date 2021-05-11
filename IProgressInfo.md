@@ -9,6 +9,8 @@ An object representing a visible progress indicator.
 
 Gets whether the user has requested to cancel the operation. 
 
+NOTE: *If this happens, Paratext may end the thread in which the plugin work is being done after waiting 1 second. So the plugin should check this regularly and respond in a timely fashion if any action is necessary.*
+
 ----
 
 #### Message
@@ -24,6 +26,8 @@ Sets a (localized) message indicating the current operation. Keep it short!
 > int **Value**
 
 Gets or sets the current value representing the progress of the task. 
+
+NOTE: *If a value is given which is less than the minValue specified in Initialize, the value will be set to that minValue. If a value is given which is greater than the maxValue specified in Initialize, the value will be set to that maxValue. *
 
 ----
 
