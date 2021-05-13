@@ -5,6 +5,7 @@ The options are:
 * When the main window for a project opens
 * When "Checks" are run
 * Only when a menu entry is clicked
+* When [[annotations|Annotate Scripture Text]] are needed for highlighting Scripture text
 
 The next decision is what will hold the UI for the plugin:
 * Paratext
