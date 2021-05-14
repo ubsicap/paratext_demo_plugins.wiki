@@ -1,11 +1,8 @@
 Paratext has multiple lists of Biblical terms.
-* Major list, which is ...
-* All list, which is ...
+* Major list
+* All list
 
 Each project has one list of Biblical terms with the rendering of the terms as used in that project.
-
-There is one Biblical terms tool window. 
-Plugins can interact with the Biblical terms tool.
 
 The plugin can get a list of Biblical terms from
 * The host (Paratext) - will be the Major list or All list.
@@ -18,5 +15,7 @@ The information for each Biblical Term includes:
 
 The plugin can also request the renderings for a Biblical term used in the project.
 
+There is one Biblical terms tool window. 
 The plugin can request the Biblical terms tool window to display a list of Biblical terms with one term highlighted.
 Typically, the list will be the list the plugin received from the project.
+The plugin can also request the list of currently selected terms from the Biblical terms tool window.
