@@ -1,7 +1,7 @@
 SIL has prepared a set of Reference Plugins to help developers get started.
 Each Reference Plugin demonstrates a different capability of the API.
-* Reference Plugin A shows a basic plugin based on [[IParatextStartupAutomaticPlugin]] and [[get user information|Getting Information from Paratext]].
-* Reference Plugin B shows how a plugin inserts menu items into various places.
+* Reference Plugin A shows a basic plugin based on [[IParatextStartupAutomaticPlugin]] and demonstrates how to [[get user information|Getting Information from Paratext]].
+* Reference Plugin B shows how a plugin inserts [[menu items|Menu Entry]] into various places.
 * Reference Plugin C shows how a plugin can be [[synchronized with the current scripture reference|Synchronizing Scripture Location with Paratext]].
 * Reference Plugin D shows how to [[annotate scripture text|Annotate Scripture Text]].
 * Reference Plugin E shows how a plugin can [[read Scripture data|Reading Scripture]].
