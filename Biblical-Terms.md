@@ -4,7 +4,7 @@ There is one Biblical terms tool window.
 Plugins can interact with the Biblical terms tool.
 
 The plugin can get a list of Biblical terms from
-* The host (Paratext) - will be the Major list or All list.  (What are these???)
+* The host (Paratext) - will be the Major list or All list.  _(What are these???)_
 * The project - will be the list used by the project
 
 The information for each Biblical Term includes:
