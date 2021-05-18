@@ -18,3 +18,5 @@ It should also keep the line breaks in meaningful locations.
 This makes it easier for the Send/Receive process to resolve merge issues.
 This process keeps and discards differences on a line basis.
 If there is a collision on a line, the merged output will have both lines.
+
+The plugin should use the [[Write Lock]] to make sure it coordinates changes with Paratext.
