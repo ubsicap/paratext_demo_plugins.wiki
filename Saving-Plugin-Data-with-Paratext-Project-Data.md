@@ -10,8 +10,8 @@ The plugin should register handlers for the following events:
 The plugin is responsible for tracking if it has made any changes to its data.
 The plugin is responsible to ask the user if they want to save any changes.
 
-The [[IProject]] has a GetPluginData method that is used to read previously saved data.
-The [[IProject]] has a PutPluginData method that is used to save data.
+The [[IProject]] has a `GetPluginData` method that is used to read previously saved data.
+The [[IProject]] has a `PutPluginData` method that is used to save data.
 
 The plugin should save its data in XML format.
 It should also keep the line breaks in meaningful locations.
