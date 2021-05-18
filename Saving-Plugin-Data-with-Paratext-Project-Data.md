@@ -12,3 +12,9 @@ The plugin is responsible to ask the user if they want to save any changes.
 
 The [[IProject]] has a GetPluginData method that is used to read previously saved data.
 The [[IProject]] has a PutPluginData method that is used to save data.
+
+The plugin should save its data in XML format.
+It should also keep the line breaks in meaningful locations.
+This makes it easier for the Send/Receive process to resolve merge issues.
+This process keeps and discards differences on a line basis.
+If there is a collision on a line, the merged output will have both lines.
