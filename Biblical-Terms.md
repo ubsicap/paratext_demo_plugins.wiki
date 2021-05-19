@@ -15,7 +15,8 @@ The information for each Biblical Term includes:
 
 The plugin can also request the renderings for a Biblical term used in the project.
 
-There is one Biblical terms tool window. 
+There is one Biblical terms tool window.
+The plugin can get this window from the host.
 The plugin can request the Biblical terms tool window to display a list of Biblical terms with one term highlighted.
 Typically, the list will be the list the plugin received from the project.
 The plugin can also request the list of currently selected terms from the Biblical terms tool window.
