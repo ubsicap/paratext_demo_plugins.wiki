@@ -4,6 +4,7 @@ The Paratext plugin API is being rewritten from the ground up to be easier to us
 To help plugin developers get started, we've included some helpful material:
 * [[Full API documentation]]
 * [[Decisions]] the plugin developer needs to make
+* How to [[build a plugin|Building a plugin]]
 * How to specify a [[menu entry]]
 * How to [[get user and project information|Getting Information from Paratext]] from Paratext
 * How to [[read Scripture data|Reading Scripture]] from Paratext
@@ -15,6 +16,6 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[interact with Biblical Terms|Biblical Terms]]
 * How to [[save plugin data|Saving Plugin Data with Paratext Project Data]]
 * How to [[be notified when a selection changes|Notification of Selection Changes]]
-* How to [[build a plugin|Building a plugin]]
+* How to [[access Biblical terms|Access Biblical Terms]]
 
 See also some [[Reference Plugins]] that show examples of how to do the above.
