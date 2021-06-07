@@ -16,6 +16,6 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[interact with Biblical Terms|Biblical Terms]]
 * How to [[save plugin data|Saving Plugin Data with Paratext Project Data]]
 * How to [[be notified when a selection changes|Notification of Selection Changes]]
-* How to [[access Biblical terms|Access Biblical Terms]]
+* How to [[access project notes|Project Notes]]
 
 See also some [[Reference Plugins]] that show examples of how to do the above.
