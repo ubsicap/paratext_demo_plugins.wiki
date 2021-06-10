@@ -28,6 +28,7 @@ Gets the current state of the window.
 ----
 
 # Methods
+
 #### SetReference
 
 > void **SetReference**([[IVerseRef]] newReference)
@@ -50,5 +51,4 @@ appendProject|True to append the project to the title in a standard way; false t
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

@@ -25,4 +25,4 @@ Gets whether this book is defined as being part of the project scope
 
 ----
 
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

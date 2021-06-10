@@ -36,6 +36,7 @@ Gets all of the currently selected items
 ----
 
 # Methods
+
 #### IsItemDenied
 
 > bool **IsItemDenied**([[IReferenceListItem]] item)
@@ -60,5 +61,4 @@ rerun|An optional callback action invoked when the user clicks the Rerun button 
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

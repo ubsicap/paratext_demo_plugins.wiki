@@ -32,6 +32,7 @@ NOTE: *If a value is given which is less than the minValue specified in Initiali
 ----
 
 # Methods
+
 #### Initialize
 
 > void **Initialize**(string message, int maxValue, int minValue=0)
@@ -46,5 +47,4 @@ minValue|The value representing the start of the task.
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

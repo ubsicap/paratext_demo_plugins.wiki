@@ -29,7 +29,7 @@ Gets the versification used by the project
 
 #### Language
 
-> [[ILanguage]] **Language**
+> [[IProjectLanguage]] **Language**
 
 Gets the language of the project. 
 
@@ -85,13 +85,42 @@ Gets the books that are available in the project.
 
 ----
 
+#### NonObserverUsers
+
+> IReadOnlyList<[[IUserInfo]]> **NonObserverUsers**
+
+Gets the users who have a non-Observer role on the project. 
+
+----
+
+#### AvailableNotesLanguages
+
+> IReadOnlyList<[[ILanguage]]> **AvailableNotesLanguages**
+
+Gets all the languages available to be used when creating notes for this project. 
+
+NOTE: *This includes any that are defined in the project plus any others defined (locally) in Paratext. *
+
+----
+
 #### USFMVersion
 
 > USFMVersion **USFMVersion**
 
 ----
 
+#### BiblicalTermList
+
+> [[IBiblicalTermList]] **BiblicalTermList**
+
+Gets the list of biblical terms associated with this project. 
+
+NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, so that if ProjectDataChangeType.DataBiblicalTerms changes, it does not continue enumerating them.*
+
+----
+
 # Methods
+
 #### NormalizeText
 
 > string **NormalizeText**(string text)
@@ -110,6 +139,35 @@ Parameter|Description
 ------------ | -------------
 reference|The reference to format
 nameType|What form of the book name to use.
+
+----
+
+#### FindMatchingScriptureSelections
+
+> IReadOnlyList<[[IScriptureTextSelection]]> **FindMatchingScriptureSelections**([[IVerseRef]] reference, string selectedText, string verseUsfm=null, bool wholeWord=false, bool treatAsRegex=false)
+
+Gets a selection for each occurrence of the specified text in the verse. 
+
+Parameter|Description
+------------ | -------------
+reference|The reference of the verse in which to search (and which will be used for any results returned)
+selectedText|The text to search for. The match will be case insensitive unless treatAsRegex  is true.
+verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to IPluginAnnotationSource.GetAnnotations.
+wholeWord|Flag indicating whether to consider only whole-word matches.
+treatAsRegex|Flag indicating whether to treat selectedText  as a regular expression.
+
+----
+
+#### GetScriptureSelectionForVerse
+
+> [[IScriptureTextSelection]] **GetScriptureSelectionForVerse**([[IVerseRef]] reference, string verseUsfm=null)
+
+Gets a selection for the verse. 
+
+Parameter|Description
+------------ | -------------
+reference|The reference of the verse 
+verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to IPluginAnnotationSource.GetAnnotations.
 
 ----
 
@@ -163,6 +221,36 @@ Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
+
+----
+
+#### GetNotes
+
+> IReadOnlyList<[[IProjectNote]]> **GetNotes**(int bookNum=0, int chapterNum=0, bool unresolvedOnly=true)
+
+Gets project notes. 
+
+Parameter|Description
+------------ | -------------
+bookNum|The book number. Zero to get the notes for the entire project.
+chapterNum|The chapter number. Zero to get the notes for the whole book.
+unresolvedOnly|True to only return notes that are unresolved.
+
+----
+
+#### AddNote
+
+> [[IProjectNote]] **AddNote**([[IWriteLock]] writeLock, [[IScriptureTextSelection]] anchor, IEnumerable< [[CommentParagraph]] > contentParagraphs, [[ILanguage]] language=null, [[IUserInfo]] assignedUser=null)
+
+Adds a project note 
+
+Parameter|Description
+------------ | -------------
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,WriteLockScope) with a scope of WriteLockScope.ProjectNotes
+anchor|A selection in the Scripture text representing the "anchor" location of the note. Note that the IScriptureTextSelection.SelectedText is expected to begin and end at a word break; Paratext will attempt to expand the selection if it is not.
+contentParagraphs|One or more paragraphs of formatted text
+language|The default language used in contentParagraphs  (except where specified explicitly in a FormattedString).
+assignedUser|User (if any) to whom the new note is to be assigned.
 
 ----
 
@@ -332,5 +420,17 @@ chapterNum|chapter or 0 for entire book/text
 
 ----
 
+#### GetBiblicalTermRenderings
 
-*This page is auto-generated. User edits may be lost when updated.*
+> [[IBiblicalTermRenderings]] **GetBiblicalTermRenderings**([[IBiblicalTerm]] term, bool guessIfNotRendered)
+
+Gets an object representing the vernacular renderings from the project for the requested term. 
+
+Parameter|Description
+------------ | -------------
+term|The term whose renderings are needed.
+guessIfNotRendered|If true and there are no (guessed or approved) renderings Paratext will use the guessing logic to try to find some renderings. These guessed renderings will not be added to the ones Paratext persists. This might take a while.
+
+----
+
+*This page is auto-generated. User edits will be lost when regenerated.*

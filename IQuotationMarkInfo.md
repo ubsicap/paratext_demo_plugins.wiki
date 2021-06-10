@@ -30,6 +30,7 @@ Gets whether the closer for the first level implicitly closes all open nested le
 ----
 
 # Methods
+
 #### IsContinuerRequired
 
 > bool **IsContinuerRequired**(string inParagraphStyle, string previousParagraphStyle)
@@ -43,5 +44,4 @@ previousParagraphStyle|The style tag of the preceding paragraph
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

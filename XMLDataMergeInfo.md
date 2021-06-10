@@ -20,6 +20,7 @@ The merge information for each list-level in the file
 ----
 
 # Methods
+
 #### XMLDataMergeInfo
 
 > **XMLDataMergeInfo**(bool requiresStrictMergeOrder, params XMLListKeyDefinition[] mergeLevels)
@@ -31,5 +32,4 @@ mergeLevels|The merge information for each list-level in the file
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

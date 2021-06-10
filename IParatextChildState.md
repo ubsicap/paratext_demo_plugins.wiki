@@ -35,4 +35,4 @@ A list of objects representing the selected data/text inside the child window. T
 
 ----
 
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

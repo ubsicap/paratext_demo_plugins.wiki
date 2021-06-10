@@ -55,7 +55,7 @@ Gets the default keyboard for the system default input language.
 
 #### ReferenceList
 
-> [[IReferenceList]] **ReferenceList**
+> [[IReferenceListWindow]] **ReferenceList**
 
 Gets an object representing the (one and only) list of references. 
 
@@ -63,7 +63,18 @@ NOTE: *Even if the list window is not showing in Paratext, this will return a va
 
 ----
 
+#### BiblicalTermsWindow
+
+> [[IBiblicalTermsWindow]] **BiblicalTermsWindow**
+
+Gets an object representing the (one and only) Biblical Terms tool window. 
+
+NOTE: *Even if the Biblical Terms tool window is not showing in Paratext, this will return a valid object.*
+
+----
+
 # Methods
+
 #### PutPluginData
 
 > void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
@@ -112,5 +123,34 @@ Sets the Scripture reference for the specified synchronized reference group (i.e
 
 ----
 
+#### GetBiblicalTermList
 
-*This page is auto-generated. User edits may be lost when updated.*
+> [[IBiblicalTermList]] **GetBiblicalTermList**(BiblicalTermListType type)
+
+Gets the requested list of biblical terms. 
+
+----
+
+#### Log
+
+> void **Log**([[IPluginObject]] obj, string logFormatStr, params object[] formatArguments)
+
+Writes the given string to the host's log file as an error (tagged with the plugin's ID to identify the source of the logged info). 
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+logFormatStr|The string to log. May be a standard .Net format string.
+formatArguments|Optional parameters for the format string.
+
+----
+
+#### FlushLog
+
+> void **FlushLog**()
+
+Forces any outstanding writes to the log file to be flushed to disk. 
+
+----
+
+*This page is auto-generated. User edits will be lost when regenerated.*

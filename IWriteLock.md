@@ -2,6 +2,7 @@
 A lock ensuring the plugins exclusive ability to write data. 
 
 # Methods
+
 #### SendNotifications
 
 > void **SendNotifications**()
@@ -10,5 +11,4 @@ Notify that a "unit of work" has been completed so that Paratext will send out n
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

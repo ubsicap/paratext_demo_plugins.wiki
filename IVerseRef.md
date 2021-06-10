@@ -70,6 +70,7 @@ If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] objec
 ----
 
 # Methods
+
 #### ChangeVersification
 
 > [[IVerseRef]] **ChangeVersification**([[IVersification]] newVersification)
@@ -130,5 +131,4 @@ Gets the next book as defined in the versification of this verse reference skipp
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

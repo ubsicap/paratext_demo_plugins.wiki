@@ -25,28 +25,4 @@ Gets whether the language is displayed right-to-left.
 
 ----
 
-#### WordMatchRegex
-
-> string **WordMatchRegex**
-
-Gets a regular expression string that will match a whole word in the language. 
-
-----
-
-#### StringComparer
-
-> IComparer<string> **StringComparer**
-
-Gets a string comparer that takes into consideration any custom sort order rules for this language. 
-
-----
-
-#### QuotationMarkInfo
-
-> [[IQuotationMarkInfo]] **QuotationMarkInfo**
-
-Information about the quotation mark system(s) used by the language. Returns null if the quotation settings have not been set or are otherwise invalid (rare). 
-
-----
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

@@ -14,16 +14,17 @@ NOTE: *true to keep selections on word boundaries*
 ----
 
 # Methods
+
 #### GetAnnotations
 
-> IReadOnlyList<[[IPluginAnnotation]]> **GetAnnotations**([[IVerseRef]] verseRef, string usfm)
+> IReadOnlyList<[[IPluginAnnotation]]> **GetAnnotations**([[IVerseRef]] verseRef, string verseUsfm)
 
 Gets all annotations for the specified reference. 
 
 Parameter|Description
 ------------ | -------------
 verseRef|verse reference to find annotations for
-usfm|usfm of verse to annotate
+verseUsfm|usfm of verse to annotate
 
 ----
 
@@ -39,5 +40,4 @@ zoom|The current zoom value (where 1.0 represents 100%)
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

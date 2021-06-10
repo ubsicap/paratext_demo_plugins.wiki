@@ -20,6 +20,7 @@ XPath expression which returns the primary key of list elements which uniquely i
 ----
 
 # Methods
+
 #### XMLListKeyDefinition
 
 > **XMLListKeyDefinition**(string root, string listItemKeyExpression)
@@ -42,5 +43,4 @@ listItemKeyExpression|XPath expression which returns the primary key of list ele
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

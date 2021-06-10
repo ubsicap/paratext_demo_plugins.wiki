@@ -22,6 +22,7 @@ NOTE: *If the Type is StandardScrVersType.Unknown a versification is implicitly 
 ----
 
 # Methods
+
 #### GetLastVerse
 
 > int **GetLastVerse**(int book, int chapter)
@@ -72,5 +73,4 @@ Gets a new [[IVerseRef]] object representing the given verse reference mapped in
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

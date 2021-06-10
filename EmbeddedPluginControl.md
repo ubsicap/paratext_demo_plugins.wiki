@@ -2,6 +2,7 @@
 A control that can be passed to IWindowPluginHost.ShowEmbeddedUi<T>to be embedded/docked in a new child window in Paratext. Note to implementers: Derived concrete classes must have a default constructor so they can be instantiated and restored from their saved states. To get a Mega Menu to appear inside Paratext, add a MenuStrip to this control. 
 
 # Methods
+
 #### OnAddedToParent
 
 > abstract void **OnAddedToParent**([[IPluginChildWindow]] parent, [[IWindowPluginHost]] host, string state)
@@ -32,5 +33,4 @@ Will always be called after OnAddedToParent on a separate thread from the main U
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

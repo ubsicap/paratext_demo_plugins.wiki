@@ -33,4 +33,4 @@ A comma-separated list of selected feature options for a Graphite font. REVIEW: 
 
 ----
 
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*

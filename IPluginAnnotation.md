@@ -5,7 +5,9 @@
 
 > [[IScriptureTextSelection]] **ScriptureSelection**
 
-[[Selection]] on which the annotation is attached. Note: Annotations may not cross verse boundaries. 
+Selection on which the annotation is attached. Note: Annotations may not cross verse boundaries. 
+
+NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection]] or use IProject.FindMatchingScriptureSelections to get selections for a verse.*
 
 ----
 
@@ -34,6 +36,7 @@ The text to display as a tooltip when hovering over the icon.
 ----
 
 # Methods
+
 #### Click
 
 > bool **Click**(MouseButton button, bool onIcon, Point location)
@@ -48,5 +51,4 @@ location|location on screen where click occurred
 
 ----
 
-
-*This page is auto-generated. User edits may be lost when updated.*
+*This page is auto-generated. User edits will be lost when regenerated.*
