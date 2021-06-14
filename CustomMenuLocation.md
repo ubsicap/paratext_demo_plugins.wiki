@@ -1,11 +1,11 @@
 # Description
-Specification of a custom menu location for a PluginMenuEntry
+Specification of a custom menu location for a [[PluginMenuEntry]]
 
 # Properties
 
 #### WindowType
 
-> WindowType **WindowType**
+> [[WindowType]] **WindowType**
 
 Type of window whose menu hierarchy will be searched for the location. 
 
@@ -25,7 +25,7 @@ NOTE: *For menu items that have ellipses, the ellipses may be omitted.*
 
 #### CustomMenuLocation
 
-> **CustomMenuLocation**(WindowType windowType, params string[] insertAfterMenuHierarchy)
+> **CustomMenuLocation**([[WindowType]] windowType, params string[] insertAfterMenuHierarchy)
 
 If the path does not resolve to a valid menu location, the PluginMenuEntry.Location will be used as a fallback. 
 

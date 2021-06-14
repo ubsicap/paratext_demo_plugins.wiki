@@ -1,5 +1,5 @@
 # Description
-A base interface implemented by IUSFMMarkerToken, [[IUSFMTextToken]] and IUSFMAttributeToken
+A base interface implemented by IUSFMMarkerToken, [[IUSFMTextToken]] and [[IUSFMAttributeToken]]
 
 # Properties
 

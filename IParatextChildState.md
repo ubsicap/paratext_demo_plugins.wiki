@@ -1,6 +1,8 @@
 # Description
 A snapshot of the state of a child window in Paratext
 
+NOTE: *Since this is a snapshot, the properties on this object will not be updated when the values they represent change.*
+
 # Properties
 
 #### Project
@@ -21,7 +23,7 @@ The verse reference selected for the child window
 
 #### SyncReferenceGroup
 
-> SyncReferenceGroup **SyncReferenceGroup**
+> [[SyncReferenceGroup]] **SyncReferenceGroup**
 
 The reference group to which the child window belongs 
 

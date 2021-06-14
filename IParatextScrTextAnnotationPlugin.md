@@ -9,7 +9,7 @@
 
 #### Name
 
-> string Paratext.PluginInterfaces.ParatextInternal.IParatextPlugin.**Name**
+> string **Name**
 
 Gets the name of the plugin. 
 
@@ -17,19 +17,19 @@ Gets the name of the plugin.
 
 #### Version
 
-> Version Paratext.PluginInterfaces.ParatextInternal.IParatextPlugin.**Version**
+> Version **Version**
 
 ----
 
 #### VersionString
 
-> string Paratext.PluginInterfaces.ParatextInternal.IParatextPlugin.**VersionString**
+> string **VersionString**
 
 ----
 
 #### Publisher
 
-> string Paratext.PluginInterfaces.ParatextInternal.IParatextPlugin.**Publisher**
+> string **Publisher**
 
 Gets the name of the plugin's publisher. 
 
@@ -37,7 +37,7 @@ Gets the name of the plugin's publisher.
 
 #### MergeDataInfo
 
-> IEnumerable<KeyValuePair<string, [[XMLDataMergeInfo]]> > Paratext.PluginInterfaces.ParatextInternal.IParatextPlugin.**MergeDataInfo**
+> IEnumerable<KeyValuePair<string, [[XMLDataMergeInfo]]> > **MergeDataInfo**
 
 Defines the merge handling for all plugin data. The string is the name of the data identifier used when saving and the merge info defines the merge handling for that data. For any plugin data that is not XML or for which you want the default merge behavior, the merge info can be null. (see [[XMLDataMergeInfo]] for more information). 
 
@@ -49,7 +49,7 @@ NOTE: *If the plugin has no data to be saved in a project, null should be return
 
 #### GetDescription
 
-> string Paratext.PluginInterfaces.ParatextInternal.IParatextPlugin.**GetDescription**(string locale)
+> string **GetDescription**(string locale)
 
 Gets the description of the plugin 
 

@@ -5,7 +5,7 @@ A token representing a Standard Format marker. Typically this will be a marker d
 
 #### Type
 
-> MarkerType **Type**
+> [[MarkerType]] **Type**
 
 ----
 
@@ -43,7 +43,7 @@ End marker (excluding the leading backslash), null if not applicable
 
 #### VerseRef
 
-> [[IVerseRef]] Paratext.PluginInterfaces.IUSFMToken.**VerseRef**
+> [[IVerseRef]] **VerseRef**
 
 Current verse reference 
 
@@ -51,7 +51,7 @@ Current verse reference
 
 #### VerseOffset
 
-> int Paratext.PluginInterfaces.IUSFMToken.**VerseOffset**
+> int **VerseOffset**
 
 Character offset of start of token in verse 
 
@@ -59,7 +59,7 @@ Character offset of start of token in verse
 
 #### IsSpecial
 
-> bool Paratext.PluginInterfaces.IUSFMToken.**IsSpecial**
+> bool **IsSpecial**
 
 True if the token is part of a special indivisible group of tokens (link, category, or chapter/verse alternate/publishable) 
 
@@ -67,7 +67,7 @@ True if the token is part of a special indivisible group of tokens (link, catego
 
 #### IsFigure
 
-> bool Paratext.PluginInterfaces.IUSFMToken.**IsFigure**
+> bool **IsFigure**
 
 True if the token is part of a figure. 
 
@@ -75,7 +75,7 @@ True if the token is part of a figure.
 
 #### IsFootnoteOrCrossReference
 
-> bool Paratext.PluginInterfaces.IUSFMToken.**IsFootnoteOrCrossReference**
+> bool **IsFootnoteOrCrossReference**
 
 True if the token is part of a footnote or cross reference 
 
@@ -83,7 +83,7 @@ True if the token is part of a footnote or cross reference
 
 #### IsScripture
 
-> bool Paratext.PluginInterfaces.IUSFMToken.**IsScripture**
+> bool **IsScripture**
 
 Determines if the token is in Scripture (includes chapter/verse numbers) 
 
@@ -91,7 +91,7 @@ Determines if the token is in Scripture (includes chapter/verse numbers)
 
 #### IsMetadata
 
-> bool Paratext.PluginInterfaces.IUSFMToken.**IsMetadata**
+> bool **IsMetadata**
 
 Determines if the token is metadata (as opposed to publishable material) 
 
@@ -99,7 +99,7 @@ Determines if the token is metadata (as opposed to publishable material)
 
 #### IsPublishableVernacular
 
-> bool Paratext.PluginInterfaces.IUSFMToken.**IsPublishableVernacular**
+> bool **IsPublishableVernacular**
 
 Determines if the token is in publishable (not metadata) vernacular material 
 

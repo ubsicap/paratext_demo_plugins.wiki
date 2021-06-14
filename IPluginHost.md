@@ -117,7 +117,7 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 #### SetReferenceForSyncGroup
 
-> void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, SyncReferenceGroup group)
+> void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, [[SyncReferenceGroup]] group)
 
 Sets the Scripture reference for the specified synchronized reference group (i.e., a "scroll group" in Paratext). 
 
@@ -125,7 +125,7 @@ Sets the Scripture reference for the specified synchronized reference group (i.e
 
 #### GetBiblicalTermList
 
-> [[IBiblicalTermList]] **GetBiblicalTermList**(BiblicalTermListType type)
+> [[IBiblicalTermList]] **GetBiblicalTermList**([[BiblicalTermListType]] type)
 
 Gets the requested list of biblical terms. 
 
@@ -136,6 +136,8 @@ Gets the requested list of biblical terms.
 > void **Log**([[IPluginObject]] obj, string logFormatStr, params object[] formatArguments)
 
 Writes the given string to the host's log file as an error (tagged with the plugin's ID to identify the source of the logged info). 
+
+NOTE: *The log is not guaranteed to be written to disk immediately. If you need to ensure that the contents are written to disk, call FlushLog.*
 
 Parameter|Description
 ------------ | -------------

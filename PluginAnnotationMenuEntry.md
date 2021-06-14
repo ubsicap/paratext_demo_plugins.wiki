@@ -13,7 +13,7 @@ The function to invoke to get the annotation source for a particular project.
 
 #### ImagePath
 
-> string Paratext.PluginInterfaces.ParatextInternal.PluginMenuEntryBase.**ImagePath**
+> string **ImagePath**
 
 The file path to an image to show for the menu. Path can be relative to the plugin folder. 
 
@@ -35,7 +35,7 @@ imagePath|The file path to an image to show for the menu. Path can be relative t
 
 #### GetText
 
-> string Paratext.PluginInterfaces.ParatextInternal.PluginMenuEntryBase.**GetText**(string locale)
+> string **GetText**(string locale)
 
 Gets the (localized) text of the menu item. 
 

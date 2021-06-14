@@ -13,7 +13,7 @@ The text of the string. Cannot be null or empty.
 
 #### Style
 
-> Style **Style**
+> [[Style]] **Style**
 
 Flags indicating the style 
 
@@ -31,7 +31,7 @@ The language in which the text is written. If null, the language is the IComment
 
 #### FormattedString
 
-> **FormattedString**(string text, [[ILanguage]] language=null, Style style=Style.Plain)
+> **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=Style.Plain)
 
 Creates a string. 
 

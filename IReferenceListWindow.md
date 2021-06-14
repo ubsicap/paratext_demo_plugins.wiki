@@ -51,6 +51,8 @@ Returns whether the specified item (i.e. error or warning) has been denied by th
 
 Shows the list window (only one for all of Paratext) if not already shown and populates it with the given list of items. 
 
+NOTE: *If the rerun action is invoked and the user subsequently cancels it, the plugin should note that and terminate the work of identifying new list items, but it may still call Load to reload the list with whatever items have been found thus far.*
+
 Parameter|Description
 ------------ | -------------
 project|The project associated with the items . Can be null for a list of items merely representing Scripture references.

@@ -1,6 +1,8 @@
 # Description
 An object representing a visible progress indicator. 
 
+NOTE: *When a plugin callback includes an [[IProgressInfo]] parameter, the callback will be run in a separate thread.*
+
 # Properties
 
 #### CancelRequested

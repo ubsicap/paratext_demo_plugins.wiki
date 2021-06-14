@@ -77,6 +77,9 @@ If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] objec
 
 Gets a new [[IVerseRef]] object representing this verse reference mapped into the specified new versification. 
 
+NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to the new versification, the object returned will be undefined. To be safe, check RepresentsMultipleVerses and call this method individually on each reference returned by AllVerses.  
+Plugins typically will not need to implement own version of [[IVersification]] and are generally discouraged from doing so. *
+
 Parameter|Description
 ------------ | -------------
 ParatextPluginException|newVersification  is null or is an an implementation of [[IVersification]] that did not come from Paratext whose IVersification.IsCustomized property returns true.
@@ -89,6 +92,8 @@ ParatextPluginException|newVersification  is null or is an an implementation of 
 
 Gets the previous verse as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous verse. 
 
+NOTE: *If this verse is at 1:1, this returns a reference representing the book introduction (i.e., any material before v. 1 of chapter 1) if you are at verse 1:1*
+
 ----
 
 #### GetNextVerse
@@ -96,6 +101,8 @@ Gets the previous verse as defined in the versification of this verse reference 
 > [[IVerseRef]] **GetNextVerse**([[IProject]] project)
 
 Gets the next verse as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next verse. 
+
+NOTE: *If this verse is at the end of a book, this returns a reference representing the book introduction (1:0) of the following book.*
 
 ----
 
@@ -105,6 +112,8 @@ Gets the next verse as defined in the versification of this verse reference skip
 
 Gets the previous chapter as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous chapter. 
 
+NOTE: *Verse number will be verse one.*
+
 ----
 
 #### GetNextChapter
@@ -112,6 +121,8 @@ Gets the previous chapter as defined in the versification of this verse referenc
 > [[IVerseRef]] **GetNextChapter**([[IProject]] project)
 
 Gets the next chapter as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next chapter. 
+
+NOTE: *Verse number will be verse one unless it moves to the following book - in which case it will be zero.*
 
 ----
 
@@ -121,6 +132,8 @@ Gets the next chapter as defined in the versification of this verse reference sk
 
 Gets the previous book as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous book. 
 
+NOTE: *Chapter and verse number will both be one.*
+
 ----
 
 #### GetNextBook
@@ -128,6 +141,8 @@ Gets the previous book as defined in the versification of this verse reference s
 > [[IVerseRef]] **GetNextBook**([[IProject]] project)
 
 Gets the next book as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next book. 
+
+NOTE: *Chapter number will be one and verse number will be zero.*
 
 ----
 

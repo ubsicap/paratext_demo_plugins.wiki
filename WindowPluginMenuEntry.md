@@ -1,11 +1,13 @@
 # Description
 Represents a menu item that is to be inserted into an existing Paratext child window. 
 
+NOTE: *This differs from a [[PluginMenuEntry]] in that the clicked action for this version gives a [[IWindowPluginHost]] to allow the embedding of a plugin control into a Paratext child window.*
+
 # Methods
 
 #### WindowPluginMenuEntry
 
-> **WindowPluginMenuEntry**(string defaultText, Action< IWindowPluginHost, [[IParatextChildState]] > clicked, PluginMenuLocation location=PluginMenuLocation.ScrTextDefault, string imagePath=null, [[CustomMenuLocation]] customLocation=null)
+> **WindowPluginMenuEntry**(string defaultText, Action< IWindowPluginHost, [[IParatextChildState]] > clicked, [[PluginMenuLocation]] location=PluginMenuLocation.ScrTextDefault, string imagePath=null, [[CustomMenuLocation]] customLocation=null)
 
 Parameter|Description
 ------------ | -------------

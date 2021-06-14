@@ -1,11 +1,13 @@
 # Description
 A system representing how chapter and verse numbers are assigned to the content of a Scripture book. 
 
+NOTE: *Plugins typically will not need to implement own version of [[IVersification]] and are generally discouraged from doing so. If they do, and a customized versification is passed as the argument to this method, Paratext will return a new object having this versification, but the mapping might not be performed reliably.*
+
 # Properties
 
 #### Type
 
-> StandardScrVersType **Type**
+> [[StandardScrVersType]] **Type**
 
 The standard system used as the basis of this versification. IsCustomized
 
@@ -70,6 +72,8 @@ refStr|The reference format string in the standard reference format (bookCode ch
 > [[IVerseRef]] **ChangeVersification**([[IVerseRef]] verseRef)
 
 Gets a new [[IVerseRef]] object representing the given verse reference mapped into this versification. IVerseRef.ChangeVersification
+
+NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to this versification, the object returned will be undefined. To be safe, check IVerseRef.RepresentsMultipleVerses and call this method individually for each reference returned by IVerseRef.AllVerses.*
 
 ----
 

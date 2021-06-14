@@ -22,7 +22,7 @@ To ensure that the message IDs are unique (cannot be confused with Paratext buil
 
 #### Severity
 
-> SeverityLevel **Severity**
+> [[SeverityLevel]] **Severity**
 
 An indicator of the severity of the item. 
 
@@ -30,7 +30,7 @@ An indicator of the severity of the item.
 
 #### VerseRefStart
 
-> [[IVerseRef]] Paratext.PluginInterfaces.IScriptureTextSelection.**VerseRefStart**
+> [[IVerseRef]] **VerseRefStart**
 
 The verse where the selection starts. 
 
@@ -38,7 +38,7 @@ The verse where the selection starts.
 
 #### VerseRefEnd
 
-> [[IVerseRef]] Paratext.PluginInterfaces.IScriptureTextSelection.**VerseRefEnd**
+> [[IVerseRef]] **VerseRefEnd**
 
 The verse where the selection ends. 
 
@@ -46,7 +46,7 @@ The verse where the selection ends.
 
 #### SelectedText
 
-> string Paratext.PluginInterfaces.IScriptureTextSelection.**SelectedText**
+> string **SelectedText**
 
 The selected text represented by this object. Can be an empty string (representing an insertion point). 
 
@@ -54,7 +54,7 @@ The selected text represented by this object. Can be an empty string (representi
 
 #### Offset
 
-> int Paratext.PluginInterfaces.IScriptureTextSelection.**Offset**
+> int **Offset**
 
 The character offset (in the raw USFM data) starting from the point before the \v (i.e., the slash is the 0th character). 
 
@@ -62,7 +62,7 @@ The character offset (in the raw USFM data) starting from the point before the \
 
 #### BeforeContext
 
-> string Paratext.PluginInterfaces.IScriptureTextSelection.**BeforeContext**
+> string **BeforeContext**
 
 The raw USFM text preceding the SelectedText (typically the entirety of the verse represented by VerseRefStart up to Offset). 
 
@@ -70,7 +70,7 @@ The raw USFM text preceding the SelectedText (typically the entirety of the vers
 
 #### AfterContext
 
-> string Paratext.PluginInterfaces.IScriptureTextSelection.**AfterContext**
+> string **AfterContext**
 
 The raw USFM text following the SelectedText (typically the remainder of the verse represented by VerseRefEnd). 
 

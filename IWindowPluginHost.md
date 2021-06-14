@@ -3,7 +3,7 @@
 
 #### ApplicationName
 
-> string Paratext.PluginInterfaces.IPluginHost.**ApplicationName**
+> string **ApplicationName**
 
 Gets the host application name. 
 
@@ -11,7 +11,7 @@ Gets the host application name.
 
 #### ApplicationVersion
 
-> Version Paratext.PluginInterfaces.IPluginHost.**ApplicationVersion**
+> Version **ApplicationVersion**
 
 Gets the version of the host application 
 
@@ -19,7 +19,7 @@ Gets the version of the host application
 
 #### UserInfo
 
-> [[IUserInfo]] Paratext.PluginInterfaces.IPluginHost.**UserInfo**
+> [[IUserInfo]] **UserInfo**
 
 Gets an object representing the current user 
 
@@ -27,7 +27,7 @@ Gets an object representing the current user
 
 #### UserSettings
 
-> [[IUserSettings]] Paratext.PluginInterfaces.IPluginHost.**UserSettings**
+> [[IUserSettings]] **UserSettings**
 
 The per-user settings currently in effect 
 
@@ -35,7 +35,7 @@ The per-user settings currently in effect
 
 #### ActiveWindowState
 
-> [[IParatextChildState]] Paratext.PluginInterfaces.IPluginHost.**ActiveWindowState**
+> [[IParatextChildState]] **ActiveWindowState**
 
 State of the active Paratext child window. Null if no child window is active. 
 
@@ -45,7 +45,7 @@ NOTE: *During Paratext startup, the state of the active window might be undefine
 
 #### DefaultKeyboard
 
-> [[IKeyboard]] Paratext.PluginInterfaces.IPluginHost.**DefaultKeyboard**
+> [[IKeyboard]] **DefaultKeyboard**
 
 Gets the default keyboard for the system default input language. 
 
@@ -53,7 +53,7 @@ Gets the default keyboard for the system default input language.
 
 #### ReferenceList
 
-> [[IReferenceListWindow]] Paratext.PluginInterfaces.IPluginHost.**ReferenceList**
+> [[IReferenceListWindow]] **ReferenceList**
 
 Gets an object representing the (one and only) list of references. 
 
@@ -63,7 +63,7 @@ NOTE: *Even if the list window is not showing in Paratext, this will return a va
 
 #### BiblicalTermsWindow
 
-> [[IBiblicalTermsWindow]] Paratext.PluginInterfaces.IPluginHost.**BiblicalTermsWindow**
+> [[IBiblicalTermsWindow]] **BiblicalTermsWindow**
 
 Gets an object representing the (one and only) Biblical Terms tool window. 
 
@@ -88,7 +88,7 @@ project|The project to display as selected for the new window
 
 #### PutPluginData
 
-> void Paratext.PluginInterfaces.IPluginHost.**PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
+> void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
 Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-agnostic data (will not be Sent/Received by any project). 
 
@@ -102,7 +102,7 @@ writeData|A callback supplying a TextWriter that the plugin should use to write 
 
 #### GetPluginData
 
-> TextReader Paratext.PluginInterfaces.IPluginHost.**GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
+> TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
 Gets a text reader that the plugin can use to read project-agnostic data. The plugin is responsible for closing the reader. 
 
@@ -115,7 +115,7 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 #### DeletePluginData
 
-> void Paratext.PluginInterfaces.IPluginHost.**DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
+> void **DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
 
 Removes project-agnostic data. 
 
@@ -128,7 +128,7 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 #### SetReferenceForSyncGroup
 
-> void Paratext.PluginInterfaces.IPluginHost.**SetReferenceForSyncGroup**([[IVerseRef]] verseRef, SyncReferenceGroup group)
+> void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, [[SyncReferenceGroup]] group)
 
 Sets the Scripture reference for the specified synchronized reference group (i.e., a "scroll group" in Paratext). 
 
@@ -136,7 +136,7 @@ Sets the Scripture reference for the specified synchronized reference group (i.e
 
 #### GetBiblicalTermList
 
-> [[IBiblicalTermList]] Paratext.PluginInterfaces.IPluginHost.**GetBiblicalTermList**(BiblicalTermListType type)
+> [[IBiblicalTermList]] **GetBiblicalTermList**([[BiblicalTermListType]] type)
 
 Gets the requested list of biblical terms. 
 
@@ -144,9 +144,11 @@ Gets the requested list of biblical terms.
 
 #### Log
 
-> void Paratext.PluginInterfaces.IPluginHost.**Log**([[IPluginObject]] obj, string logFormatStr, params object[] formatArguments)
+> void **Log**([[IPluginObject]] obj, string logFormatStr, params object[] formatArguments)
 
 Writes the given string to the host's log file as an error (tagged with the plugin's ID to identify the source of the logged info). 
+
+NOTE: *The log is not guaranteed to be written to disk immediately. If you need to ensure that the contents are written to disk, call FlushLog.*
 
 Parameter|Description
 ------------ | -------------
@@ -158,7 +160,7 @@ formatArguments|Optional parameters for the format string.
 
 #### FlushLog
 
-> void Paratext.PluginInterfaces.IPluginHost.**FlushLog**()
+> void **FlushLog**()
 
 Forces any outstanding writes to the log file to be flushed to disk. 
 

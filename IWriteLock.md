@@ -1,6 +1,8 @@
 # Description
 A lock ensuring the plugins exclusive ability to write data. 
 
+NOTE: *When disposed, the lock will be released. If any changes were made using this lock for which there are pending notifications, they will be made at that time.*
+
 # Methods
 
 #### SendNotifications

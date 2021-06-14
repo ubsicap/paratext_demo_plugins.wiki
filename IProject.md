@@ -47,7 +47,7 @@ NOTE: *This may or may not match one of the known names associated with the lang
 
 #### Type
 
-> ProjectType **Type**
+> [[ProjectType]] **Type**
 
 Gets the type of project 
 
@@ -105,7 +105,7 @@ NOTE: *This includes any that are defined in the project plus any others defined
 
 #### USFMVersion
 
-> USFMVersion **USFMVersion**
+> [[USFMVersion]] **USFMVersion**
 
 ----
 
@@ -131,9 +131,11 @@ Normalizes the text according to the project settings (either Unicode composed o
 
 #### GetFormattedReference
 
-> string **GetFormattedReference**([[IVerseRef]] reference, BookNameType nameType)
+> string **GetFormattedReference**([[IVerseRef]] reference, [[BookNameType]] nameType)
 
 Creates a string from the given verse reference formatted as specified in the project reference settings. 
+
+NOTE: *If the requested name type has not been set, the next best name will be used.*
 
 Parameter|Description
 ------------ | -------------
@@ -173,7 +175,7 @@ verseUsfm|Optional USFM representing the text of the verse (which may represent 
 
 #### GetUSX
 
-> string **GetUSX**(int bookNum, bool strict=false, USXVersion version=USXVersion.Latest)
+> string **GetUSX**(int bookNum, bool strict=false, [[USXVersion]] version=USXVersion.Latest)
 
 Gets the data for the specified book as USX. 
 
@@ -204,6 +206,8 @@ chapterNum|The chapter number. Zero to get the whole book
 
 Gets the USFM in a form that is easier to parse. 
 
+NOTE: *Even if the project has its USFM data stored in an older version of USFM, the tokens returned will reflect the current internal version of USFM used by Paratext. (For example, information about figures will always be returned as attributes.)*
+
 Parameter|Description
 ------------ | -------------
 bookNum|The book number
@@ -230,6 +234,8 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 Gets project notes. 
 
+NOTE: *This does not include conflict notes, spelling notes, consultant notes, term rendering notes, etc.*
+
 Parameter|Description
 ------------ | -------------
 bookNum|The book number. Zero to get the notes for the entire project.
@@ -243,6 +249,8 @@ unresolvedOnly|True to only return notes that are unresolved.
 > [[IProjectNote]] **AddNote**([[IWriteLock]] writeLock, [[IScriptureTextSelection]] anchor, IEnumerable< [[CommentParagraph]] > contentParagraphs, [[ILanguage]] language=null, [[IUserInfo]] assignedUser=null)
 
 Adds a project note 
+
+NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection]] or use FindMatchingScriptureSelections to get selections to pass as the anchor  for a new note.*
 
 Parameter|Description
 ------------ | -------------
@@ -260,6 +268,8 @@ assignedUser|User (if any) to whom the new note is to be assigned.
 
 Requests a write lock for the specified scripture data. 
 
+NOTE: *An appropriate lock should be obtained before calling PutUSFM, PutUSFMTokens, or PutUSX.*
+
 Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
@@ -275,6 +285,8 @@ chapterNum|The chapter number. Zero to lock the whole book.
 
 Requests a write lock for the specified plugin data. 
 
+NOTE: *An appropriate lock should be obtained before calling PutPluginData.*
+
 Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
@@ -285,7 +297,7 @@ pluginDataIdentifier|string identifying the data (e.g. a filename)
 
 #### RequestWriteLock
 
-> [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, WriteLockScope lockScope)
+> [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, [[WriteLockScope]] lockScope)
 
 Requests a write lock for the specified scope. 
 
@@ -316,6 +328,8 @@ force|True to force the creation of the history point even if nothing has change
 
 Requests Paratext to write (and overwrite if existing) data for the book represented by the given USX data. 
 
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when IWriteLock.SendNotifications is called.*
+
 Parameter|Description
 ------------ | -------------
 writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
@@ -329,6 +343,8 @@ strict|Flag indicating whether to accept only USX that passes strict schema vali
 > void **PutUSFM**([[IWriteLock]] writeLock, string usfmData, int bookNum)
 
 Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM data. 
+
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when IWriteLock.SendNotifications is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -344,6 +360,8 @@ bookNum|The book number
 
 Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM tokens. 
 
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when IWriteLock.SendNotifications is called.*
+
 Parameter|Description
 ------------ | -------------
 writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
@@ -357,6 +375,8 @@ bookNum|The book number
 > void **PutPluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
 Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for DataType.PluginData) to make sure the current user has permission to write data for the project. 
+
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when IWriteLock.SendNotifications is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -372,6 +392,8 @@ writeData|A callback supplying a TextWriter that the plugin should use to write 
 > void **DeletePluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier)
 
 Removes project-specific data. The plugin is responsible for checking {TBD} to make sure the current user has permission to write data for the project. 
+
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when IWriteLock.SendNotifications is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -395,7 +417,7 @@ tokens|The USFM tokens, which must be one of the three standard derived types of
 
 #### CanEdit
 
-> bool **CanEdit**([[IPluginObject]] obj, DataType dataType=DataType.PluginData)
+> bool **CanEdit**([[IPluginObject]] obj, [[DataType]] dataType=DataType.PluginData)
 
 Checks whether the current user can edit the specified type of data using the given plugin. 
 

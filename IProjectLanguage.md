@@ -27,7 +27,7 @@ Information about the quotation mark system(s) used by the language. Returns nul
 
 #### Id
 
-> string Paratext.PluginInterfaces.ILanguage.**Id**
+> string **Id**
 
 Gets the IETF BCP-47 language tag. 
 
@@ -35,7 +35,7 @@ Gets the IETF BCP-47 language tag.
 
 #### Font
 
-> [[IFont]] Paratext.PluginInterfaces.ILanguage.**Font**
+> [[IFont]] **Font**
 
 Gets the default font. 
 
@@ -43,7 +43,7 @@ Gets the default font.
 
 #### IsRtoL
 
-> bool Paratext.PluginInterfaces.ILanguage.**IsRtoL**
+> bool **IsRtoL**
 
 Gets whether the language is displayed right-to-left. 
 

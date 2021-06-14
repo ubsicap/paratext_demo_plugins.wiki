@@ -15,7 +15,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 > string **StyleName**
 
-Style of the annotation (e.g. error, warning, keyword, comment) 
+[[Style]] of the annotation (e.g. error, warning, keyword, comment) 
 
 ----
 
@@ -39,7 +39,7 @@ The text to display as a tooltip when hovering over the icon.
 
 #### Click
 
-> bool **Click**(MouseButton button, bool onIcon, Point location)
+> bool **Click**([[MouseButton]] button, bool onIcon, Point location)
 
 Called when a click is performed on an annotation 
 
