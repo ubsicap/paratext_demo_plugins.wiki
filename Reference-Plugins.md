@@ -9,7 +9,7 @@ Each Reference Plugin demonstrates a different capability of the API.
 * Reference Plugin G shows how a plugin can [[access project information|Getting Information from Paratext]].
 * Reference Plugin H shows how a plugin can [[interact with the List Window|Generate List Window Content]].
 * Reference Plugin I shows how a plugin can [[write Scripture data|Writing Scripture]] to Paratext.
-* Reference Plugin J shows how a plugin can [[read|Reading Scripture]] and [[write|Writing Scripture]] Scripture data.
+* Reference Plugin J shows how a plugin can be [[notified of selection changes in the Scripture window|Notification of Selection Changes]].
 * Reference Plugin K shows how a plugin can [[access Biblical Terms|Biblical Terms]].
 * Reference Plugin L shows how a plugin can [[read and add project notes|Project Notes]].
 * Reference Plugin M shows how a plugin can [[write entries to the Paratext log|Paratext Log]].
