@@ -5,7 +5,7 @@ Each Reference Plugin demonstrates a different capability of the API.
 * Reference Plugin C shows how a plugin can be [[synchronized with the current scripture reference|Synchronizing Scripture Location with Paratext]].
 * Reference Plugin D shows how to [[annotate scripture text|Annotate Scripture Text]].
 * Reference Plugin E shows how a plugin can [[read Scripture data|Reading Scripture]].
-* Reference Plugin F shows how a plugin can [[save plugin data in Paratext project]].
+* Reference Plugin F shows how a plugin can [[save plugin data in Paratext project|Saving Plugin Data with Paratext Project Data]].
 * Reference Plugin G shows how a plugin can [[access project information|Getting Information from Paratext]].
 * Reference Plugin H shows how a plugin can [[interact with the List Window|Generate List Window Content]].
 * Reference Plugin I shows how a plugin can [[write Scripture data|Writing Scripture]] to Paratext
