@@ -19,7 +19,7 @@ The standard system used as the basis of this versification. IsCustomized
 
 Gets whether this versification is customized in any way that diverges from the standard system. 
 
-NOTE: *If the Type is StandardScrVersType.Unknown a versification is implicitly considered to be customized.*
+NOTE: *If the Type is [[StandardScrVersType.Unknown|StandardScrVersType#Unknown]] a versification is implicitly considered to be customized.*
 
 ----
 
@@ -71,9 +71,9 @@ refStr|The reference format string in the standard reference format (bookCode ch
 
 > [[IVerseRef]] **ChangeVersification**([[IVerseRef]] verseRef)
 
-Gets a new [[IVerseRef]] object representing the given verse reference mapped into this versification. IVerseRef.ChangeVersification
+Gets a new [[IVerseRef]] object representing the given verse reference mapped into this versification. [[IVerseRef.ChangeVersification|IVerseRef#ChangeVersification]]
 
-NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to this versification, the object returned will be undefined. To be safe, check IVerseRef.RepresentsMultipleVerses and call this method individually for each reference returned by IVerseRef.AllVerses.*
+NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to this versification, the object returned will be undefined. To be safe, check [[IVerseRef.RepresentsMultipleVerses|IVerseRef#RepresentsMultipleVerses]] and call this method individually for each reference returned by [[IVerseRef.AllVerses|IVerseRef#AllVerses]].*
 
 ----
 

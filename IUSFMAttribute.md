@@ -7,11 +7,15 @@ A name/value pair that specifies extra information about an occurrence of a mark
 
 > string **Name**
 
+The name of the attribute 
+
 ----
 
 #### Value
 
 > string **Value**
+
+The value of the attribute 
 
 ----
 

@@ -1,11 +1,15 @@
 # Description
-A token representing a Standard Format marker. Typically this will be a marker defined in the current USFM standard, though custom additions and MarkerType.Unknown types are also possible. 
+A token representing a Standard Format marker. Typically this will be a marker defined in the current USFM standard, though custom additions and [[MarkerType.Unknown|MarkerType#Unknown]] types are also possible. 
 
 # Properties
 
 #### Type
 
 > [[MarkerType]] **Type**
+
+The type of marker. 
+
+NOTE: *This is to simplify processing of the tokens instead of having to look at the Marker property.*
 
 ----
 

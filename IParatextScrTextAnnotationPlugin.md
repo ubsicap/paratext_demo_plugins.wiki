@@ -1,9 +1,15 @@
+# Description
+Interface for plugins that want to create annotations to show in the Scripture text child window. 
 
 # Properties
 
 #### PluginAnnotationMenuEntries
 
 > IEnumerable<[[PluginAnnotationMenuEntry]]> **PluginAnnotationMenuEntries**
+
+List of menu entries that will show or hide a set of annotations 
+
+NOTE: *PluginAnnotationMenuEntry*
 
 ----
 
@@ -19,11 +25,15 @@ Gets the name of the plugin.
 
 > Version **Version**
 
+The version of the plugin 
+
 ----
 
 #### VersionString
 
 > string **VersionString**
+
+The version of the plugin suitable for showing to the user 
 
 ----
 

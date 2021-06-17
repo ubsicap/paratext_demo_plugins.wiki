@@ -1,3 +1,5 @@
+# Description
+Type of data associated with a permission 
 
 # Values
 

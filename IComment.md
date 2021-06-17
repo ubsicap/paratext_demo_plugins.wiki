@@ -1,9 +1,13 @@
+# Description
+An object representing a comment in a project note 
 
 # Properties
 
 #### Contents
 
 > IReadOnlyList<[[CommentParagraph]]> **Contents**
+
+The list of paragraphs making up the contents of this comment. 
 
 ----
 

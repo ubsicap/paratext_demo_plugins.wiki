@@ -1,9 +1,13 @@
+# Description
+Interface for plugins that run when a menu item is clicked and want to create an embedded Paratext child window when clicked. 
 
 # Properties
 
 #### PluginMenuEntries
 
 > IEnumerable<[[WindowPluginMenuEntry]]> **PluginMenuEntries**
+
+List fo menu items to create for this plugin 
 
 ----
 
@@ -19,11 +23,15 @@ Gets the name of the plugin.
 
 > Version **Version**
 
+The version of the plugin 
+
 ----
 
 #### VersionString
 
 > string **VersionString**
+
+The version of the plugin suitable for showing to the user 
 
 ----
 

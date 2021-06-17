@@ -1,15 +1,23 @@
+# Description
+The type of book name selection 
 
 # Values
 
 #### Abbreviation
 
+The abbreviation form 
+
 ----
 
 #### ShortName
 
+The abbreviation form 
+
 ----
 
 #### LongName
+
+The abbreviation form 
 
 ----
 

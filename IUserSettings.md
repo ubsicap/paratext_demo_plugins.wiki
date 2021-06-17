@@ -1,3 +1,5 @@
+# Description
+An object containing various settings set by the current user 
 
 # Properties
 

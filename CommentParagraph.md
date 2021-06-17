@@ -1,3 +1,5 @@
+# Description
+Object representing a paragraph in a comment 
 
 # Properties
 
@@ -38,6 +40,8 @@ spans|The spans that comprise the paragraph
 #### ToString
 
 > override string **ToString**()
+
+Gets the text of the spans 
 
 ----
 

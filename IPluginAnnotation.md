@@ -1,3 +1,5 @@
+# Description
+An object representing an annotation shown in the scripture text 
 
 # Properties
 
@@ -7,7 +9,7 @@
 
 Selection on which the annotation is attached. Note: Annotations may not cross verse boundaries. 
 
-NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection]] or use IProject.FindMatchingScriptureSelections to get selections for a verse.*
+NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection]] or use [[IProject.FindMatchingScriptureSelections|IProject#FindMatchingScriptureSelections]] to get selections for a verse.*
 
 ----
 
@@ -15,7 +17,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 > string **StyleName**
 
-[[Style]] of the annotation (e.g. error, warning, keyword, comment) 
+[[Style]] of the annotation (e.g. error, warning, keyword, comment). This must match the name specified in [[AnnotationStyle.Name|AnnotationStyle#Name]]. 
 
 ----
 

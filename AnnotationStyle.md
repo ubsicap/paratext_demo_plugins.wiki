@@ -1,3 +1,5 @@
+# Description
+CSS style information for annotations 
 
 # Properties
 
@@ -5,11 +7,15 @@
 
 > string **Name**
 
+A style name (should be one of the names used in [[IPluginAnnotation.StyleName|IPluginAnnotation#StyleName]]) 
+
 ----
 
 #### Css
 
 > string **Css**
+
+Valid CSS formatting specification 
 
 ----
 
@@ -21,7 +27,7 @@
 
 Parameter|Description
 ------------ | -------------
-name|A style name consisting of alphanumeric characters, hyphens and dashes. (should be one of the names used in IPluginAnnotation.StyleName)
+name|A style name consisting of alphanumeric characters, hyphens and dashes. (should be one of the names used in [[IPluginAnnotation.StyleName|IPluginAnnotation#StyleName]])
 css|Valid CSS formatting specification, for example:  
 font-weight: bold; border-left: 1em;  
 or  

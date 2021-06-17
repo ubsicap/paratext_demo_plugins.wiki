@@ -1,5 +1,5 @@
 # Description
-A control that can be passed to IWindowPluginHost.ShowEmbeddedUi<T>to be embedded/docked in a new child window in Paratext. Note to implementers: Derived concrete classes must have a default constructor so they can be instantiated and restored from their saved states. To get a Mega Menu to appear inside Paratext, add a MenuStrip to this control. 
+A control that can be passed to [[IWindowPluginHost.ShowEmbeddedUi|IWindowPluginHost#ShowEmbeddedUi]]<T>to be embedded/docked in a new child window in Paratext. Note to implementers: Derived concrete classes must have a default constructor so they can be instantiated and restored from their saved states. To get a Mega Menu to appear inside Paratext, add a MenuStrip to this control. 
 
 # Methods
 

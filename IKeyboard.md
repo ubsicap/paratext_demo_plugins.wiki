@@ -1,3 +1,5 @@
+# Description
+An object representing a system keyboard input method 
 
 # Methods
 

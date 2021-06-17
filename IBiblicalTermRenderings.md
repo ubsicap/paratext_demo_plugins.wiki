@@ -1,3 +1,5 @@
+# Description
+An object representing the renderings of a Biblical Term 
 
 # Properties
 

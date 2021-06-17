@@ -1,3 +1,5 @@
+# Description
+Object representing a Biblical Term 
 
 # Properties
 

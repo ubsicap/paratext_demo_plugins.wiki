@@ -27,7 +27,7 @@ NOTE: *For menu items that have ellipses, the ellipses may be omitted.*
 
 > **CustomMenuLocation**([[WindowType]] windowType, params string[] insertAfterMenuHierarchy)
 
-If the path does not resolve to a valid menu location, the PluginMenuEntry.Location will be used as a fallback. 
+If the path does not resolve to a valid menu location, the PluginMenuEntry<[[IPluginHost]]>.Location will be used as a fallback. 
 
 Parameter|Description
 ------------ | -------------

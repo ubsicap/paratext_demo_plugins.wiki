@@ -1,3 +1,5 @@
+# Description
+An object representing information about a user 
 
 # Properties
 

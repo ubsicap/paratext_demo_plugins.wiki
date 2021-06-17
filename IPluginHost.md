@@ -41,7 +41,7 @@ The per-user settings currently in effect
 
 State of the active Paratext child window. Null if no child window is active. 
 
-NOTE: *During Paratext startup, the state of the active window might be undefined. Therefore, plugins should avoid accessing this property in EmbeddedPluginControl.OnAddedToParent.*
+NOTE: *During Paratext startup, the state of the active window might be undefined. Therefore, plugins should avoid accessing this property in [[EmbeddedPluginControl.OnAddedToParent|EmbeddedPluginControl#OnAddedToParent]].*
 
 ----
 

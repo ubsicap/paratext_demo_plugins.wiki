@@ -1,5 +1,5 @@
 # Description
-A string that has formatting specified. 
+A span of text that has formatting specified. 
 
 # Properties
 
@@ -23,7 +23,7 @@ Flags indicating the style
 
 > [[ILanguage]] **Language**
 
-The language in which the text is written. If null, the language is the IComment.Language of the owning comment. 
+The language in which the text is written. If null, the language is the [[IComment.Language|IComment#Language]] of the owning comment. 
 
 ----
 
@@ -31,7 +31,7 @@ The language in which the text is written. If null, the language is the IComment
 
 #### FormattedString
 
-> **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=Style.Plain)
+> **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=[[Style.Plain|Style#Plain]])
 
 Creates a string. 
 
@@ -44,6 +44,8 @@ ParatextPluginException|text  is null or empty
 #### ToString
 
 > override string **ToString**()
+
+Gets the text of this [[FormattedString]]
 
 ----
 

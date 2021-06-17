@@ -1,3 +1,5 @@
+# Description
+Interface for plugins that run when the main window is first shown. 
 
 # Properties
 
@@ -13,11 +15,15 @@ Gets the name of the plugin.
 
 > Version **Version**
 
+The version of the plugin 
+
 ----
 
 #### VersionString
 
 > string **VersionString**
+
+The version of the plugin suitable for showing to the user 
 
 ----
 

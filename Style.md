@@ -1,15 +1,23 @@
+# Description
+Indicates which styles are applied on a [[FormattedString]]. 
 
 # Values
 
 #### Plain
 
+No special formatting 
+
 ----
 
 #### Bold
 
+Includes bold formatting 
+
 ----
 
 #### Italic
+
+Includes italics formatting 
 
 ----
 

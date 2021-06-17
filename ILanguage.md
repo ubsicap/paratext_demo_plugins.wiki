@@ -1,3 +1,5 @@
+# Description
+An object representing a language definition 
 
 # Properties
 

@@ -1,11 +1,13 @@
 # Description
-Interface for plugins that have no UI or have stand-alone UI (not embedded in Paratext's windowing framework) 
+Interface for plugins that run when a menu item is clicked and that have no UI or have stand-alone UI (not embedded in Paratext's windowing framework). 
 
 # Properties
 
 #### PluginMenuEntries
 
 > IEnumerable<[[PluginMenuEntry]]> **PluginMenuEntries**
+
+List fo menu items to create for this plugin 
 
 ----
 
@@ -21,11 +23,15 @@ Gets the name of the plugin.
 
 > Version **Version**
 
+The version of the plugin 
+
 ----
 
 #### VersionString
 
 > string **VersionString**
+
+The version of the plugin suitable for showing to the user 
 
 ----
 

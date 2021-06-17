@@ -1,15 +1,23 @@
+# Description
+Represents the buttons on a mouse 
 
 # Values
 
 #### Left
 
+The primary mouse button. Usually (for right-handed users) this is the left (physically) button. 
+
 ----
 
 #### Right
 
+The secondary mouse button. Usually (for right-handed users) this is the right (physically) button. 
+
 ----
 
 #### Middle
+
+The middle mouse button. 
 
 ----
 
