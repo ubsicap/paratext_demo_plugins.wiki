@@ -1,4 +1,4 @@
-A plugin needs to be built as a "class library".
+A plugin needs to be built as a "Class Library (.NET Framework)".
 The Target Framework should be a recent ".NET Framework".
 The platform target should be "Any CPU".
 The Visual Studio project for building the plugin must include the Assembly for `PluginInterfaces` as a reference.
