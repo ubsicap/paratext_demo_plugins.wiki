@@ -7,6 +7,16 @@ The assemblies can be found in the NuGet manager. Below are links to the assembl
 * [PluginInterfaces](https://www.nuget.org/packages/ParatextEmbeddedUiPluginInterfaces/1.0.0-beta?_src=template)
 * [EmbeddedUIPluginInterfaces](https://www.nuget.org/packages/ParatextPluginInterfaces/1.0.0-beta?_src=template)
 
-After building project to generate the plugin, it is necessary to copy the .pdb and .dll files to a folder for that plugin under the `plugins` folder for the Paratext installation.
-When copying the .dll file, it must be renamed to use the .ptxplg file extension so that it is recognized by Paratext.
-Paratext must not be running when doing these copies.
+After building project to generate the plugin, it is necessary to copy the .dll file (and .pdb file if you are interested in debugging) to a folder for that plugin under the `plugins` folder for the Paratext installation. When copying the .dll file, it must be renamed to use the .ptxplg file extension so that it is recognized by Paratext. Paratext must not be running when doing these copies.
+
+If you want the .dll and .pdb files to be automatically copied over then do the following:
+* Go to the Properties of the plugin project.
+* Navigate to the Build Events tab.
+* In the Post-build event command line textbox paste:
+  * xcopy "$(TargetPath)" "%ParatextInstallDir%\plugins\$(ProjectName)\*.ptxplg" /y /i
+    * This will automatically copy the .dll file
+  * xcopy "$(TargetDir)$(TargetName).pdb" "%ParatextInstallDir%\plugins\$(ProjectName)" /y /i
+    * This will automatically copy the .pdb file. The .pdb file is only necessary for debugging.
+* Note: there will need to be one copy per .dll file and .pdb file.
+
+
