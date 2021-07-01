@@ -61,7 +61,7 @@ Adds a new comment to this note.
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to [[IProject.RequestWriteLock|IProject#RequestWriteLock]](IPluginObject,Action<[[IWriteLock]]>,int,int)
+writeLock|The write lock previously obtained by a call to [IProject.RequestWriteLock](../IProject#RequestWriteLock)(IPluginObject,Action<[[IWriteLock]]>,int,int)
 contentParagraphs|One or more paragraphs of formatted text
 language|The default language used in the comment (except where specified explicitly in a FormattedString).
 assignedUser|User (if any) to whom this comment is assigned (also changes the AssignedUser of this note).
@@ -76,7 +76,7 @@ Marks the note as resolved (by the current user.
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to [[IProject.RequestWriteLock|IProject#RequestWriteLock]](IPluginObject,Action<[[IWriteLock]]>,int,int)
+writeLock|The write lock previously obtained by a call to [IProject.RequestWriteLock](../IProject#RequestWriteLock)(IPluginObject,Action<[[IWriteLock]]>,int,int)
 
 ----
 

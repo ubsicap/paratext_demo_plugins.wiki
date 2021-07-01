@@ -82,7 +82,7 @@ Plugins typically will not need to implement own version of [[IVersification]] a
 
 Parameter|Description
 ------------ | -------------
-ParatextPluginException|newVersification  is null or is an an implementation of [[IVersification]] that did not come from Paratext whose [[IVersification.IsCustomized|IVersification#IsCustomized]] property returns true.
+ParatextPluginException|newVersification  is null or is an an implementation of [[IVersification]] that did not come from Paratext whose [IVersification.IsCustomized](../IVersification#IsCustomized) property returns true.
 
 ----
 

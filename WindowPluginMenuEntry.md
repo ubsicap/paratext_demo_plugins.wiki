@@ -7,7 +7,7 @@ NOTE: *This differs from a [[PluginMenuEntry]] in that the clicked action for th
 
 #### WindowPluginMenuEntry
 
-> **WindowPluginMenuEntry**(string defaultText, Action< IWindowPluginHost, [[IParatextChildState]] > clicked, [[PluginMenuLocation]] location=[[PluginMenuLocation.ScrTextDefault|PluginMenuLocation#ScrTextDefault]], string imagePath=null, [[CustomMenuLocation]] customLocation=null)
+> **WindowPluginMenuEntry**(string defaultText, Action< IWindowPluginHost, [[IParatextChildState]] > clicked, [[PluginMenuLocation]] location=[PluginMenuLocation.ScrTextDefault](../PluginMenuLocation#ScrTextDefault), string imagePath=null, [[CustomMenuLocation]] customLocation=null)
 
 Parameter|Description
 ------------ | -------------

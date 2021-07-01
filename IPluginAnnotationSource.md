@@ -32,7 +32,7 @@ verseUsfm|usfm of verse to annotate
 
 > IReadOnlyList<[[AnnotationStyle]]> **GetStyleInfo**(double zoom)
 
-Gets extra CSS definitions. The style names of the returned objects should correspond to the names used in [[IPluginAnnotation.StyleName|IPluginAnnotation#StyleName]]. 
+Gets extra CSS definitions. The style names of the returned objects should correspond to the names used in [IPluginAnnotation.StyleName](../IPluginAnnotation#StyleName). 
 
 Parameter|Description
 ------------ | -------------

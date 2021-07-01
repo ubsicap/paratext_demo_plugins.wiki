@@ -23,7 +23,7 @@ Flags indicating the style
 
 > [[ILanguage]] **Language**
 
-The language in which the text is written. If null, the language is the [[IComment.Language|IComment#Language]] of the owning comment. 
+The language in which the text is written. If null, the language is the [IComment.Language](../IComment#Language) of the owning comment. 
 
 ----
 
@@ -31,7 +31,7 @@ The language in which the text is written. If null, the language is the [[IComme
 
 #### FormattedString
 
-> **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=[[Style.Plain|Style#Plain]])
+> **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=[Style.Plain](../Style#Plain))
 
 Creates a string. 
 

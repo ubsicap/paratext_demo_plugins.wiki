@@ -1,5 +1,5 @@
 # Description
-Represents the window owning an embedded control. Paratext creates one of these at the request of a plugin when [[IWindowPluginHost.ShowEmbeddedUi|IWindowPluginHost#ShowEmbeddedUi]]<T> is called. 
+Represents the window owning an embedded control. Paratext creates one of these at the request of a plugin when [IWindowPluginHost.ShowEmbeddedUi](../IWindowPluginHost#ShowEmbeddedUi)<T> is called. 
 
 # Properties
 
@@ -41,7 +41,7 @@ A plugin should call this to notify its parent window if its notion of the curre
 
 > void **SetTitle**(string title, bool appendReference=true, bool appendProject=true)
 
-Sets the title of the window. It is generally advisable to keep this short. An [[EmbeddedPluginControl]] should generally set this in [[EmbeddedPluginControl.OnAddedToParent|EmbeddedPluginControl#OnAddedToParent]]. 
+Sets the title of the window. It is generally advisable to keep this short. An [[EmbeddedPluginControl]] should generally set this in [EmbeddedPluginControl.OnAddedToParent](../EmbeddedPluginControl#OnAddedToParent). 
 
 Parameter|Description
 ------------ | -------------

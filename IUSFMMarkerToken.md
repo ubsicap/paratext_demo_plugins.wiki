@@ -1,5 +1,5 @@
 # Description
-A token representing a Standard Format marker. Typically this will be a marker defined in the current USFM standard, though custom additions and [[MarkerType.Unknown|MarkerType#Unknown]] types are also possible. 
+A token representing a Standard Format marker. Typically this will be a marker defined in the current USFM standard, though custom additions and [MarkerType.Unknown](../MarkerType#Unknown) types are also possible. 
 
 # Properties
 

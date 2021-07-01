@@ -41,7 +41,7 @@ Gets the language of the project.
 
 Gets the name of the language as associated with this project. 
 
-NOTE: *This may or may not match one of the known names associated with the language identified by [[ILanguage.Id|ILanguage#Id]]*
+NOTE: *This may or may not match one of the known names associated with the language identified by [ILanguage.Id](../ILanguage#Id)*
 
 ----
 
@@ -117,7 +117,7 @@ The version of USFM used by the project
 
 Gets the list of biblical terms associated with this project. 
 
-NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, so that if [[ProjectDataChangeType.DataBiblicalTerms|ProjectDataChangeType#DataBiblicalTerms]] changes, it does not continue enumerating them.*
+NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, so that if [ProjectDataChangeType.DataBiblicalTerms](../ProjectDataChangeType#DataBiblicalTerms) changes, it does not continue enumerating them.*
 
 ----
 
@@ -156,7 +156,7 @@ Parameter|Description
 ------------ | -------------
 reference|The reference of the verse in which to search (and which will be used for any results returned)
 selectedText|The text to search for. The match will be case insensitive unless treatAsRegex  is true.
-verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [[IPluginAnnotationSource.GetAnnotations|IPluginAnnotationSource#GetAnnotations]].
+verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](../IPluginAnnotationSource#GetAnnotations).
 wholeWord|Flag indicating whether to consider only whole-word matches.
 treatAsRegex|Flag indicating whether to treat selectedText  as a regular expression.
 
@@ -171,13 +171,13 @@ Gets a selection for the verse.
 Parameter|Description
 ------------ | -------------
 reference|The reference of the verse 
-verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [[IPluginAnnotationSource.GetAnnotations|IPluginAnnotationSource#GetAnnotations]].
+verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](../IPluginAnnotationSource#GetAnnotations).
 
 ----
 
 #### GetUSX
 
-> string **GetUSX**(int bookNum, bool strict=false, [[USXVersion]] version=[[USXVersion.Latest|USXVersion#Latest]])
+> string **GetUSX**(int bookNum, bool strict=false, [[USXVersion]] version=[USXVersion.Latest](../USXVersion#Latest))
 
 Gets the data for the specified book as USX. 
 
@@ -256,8 +256,8 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,WriteLockScope) with a scope of [[WriteLockScope.ProjectNotes|WriteLockScope#ProjectNotes]]
-anchor|A selection in the Scripture text representing the "anchor" location of the note. Note that the [[IScriptureTextSelection.SelectedText|IScriptureTextSelection#SelectedText]] is expected to begin and end at a word break; Paratext will attempt to expand the selection if it is not.
+writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,WriteLockScope) with a scope of [WriteLockScope.ProjectNotes](../WriteLockScope#ProjectNotes)
+anchor|A selection in the Scripture text representing the "anchor" location of the note. Note that the [IScriptureTextSelection.SelectedText](../IScriptureTextSelection#SelectedText) is expected to begin and end at a word break; Paratext will attempt to expand the selection if it is not.
 contentParagraphs|One or more paragraphs of formatted text
 language|The default language used in contentParagraphs  (except where specified explicitly in a FormattedString).
 assignedUser|User (if any) to whom the new note is to be assigned.
@@ -330,7 +330,7 @@ force|True to force the creation of the history point even if nothing has change
 
 Requests Paratext to write (and overwrite if existing) data for the book represented by the given USX data. 
 
-NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [[IWriteLock.SendNotifications|IWriteLock#SendNotifications]] is called.*
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](../IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -346,7 +346,7 @@ strict|Flag indicating whether to accept only USX that passes strict schema vali
 
 Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM data. 
 
-NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [[IWriteLock.SendNotifications|IWriteLock#SendNotifications]] is called.*
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](../IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -362,7 +362,7 @@ bookNum|The book number
 
 Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM tokens. 
 
-NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [[IWriteLock.SendNotifications|IWriteLock#SendNotifications]] is called.*
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](../IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -376,9 +376,9 @@ bookNum|The book number
 
 > void **PutPluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
-Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for [[DataType.PluginData|DataType#PluginData]]) to make sure the current user has permission to write data for the project. 
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for [DataType.PluginData](../DataType#PluginData)) to make sure the current user has permission to write data for the project. 
 
-NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [[IWriteLock.SendNotifications|IWriteLock#SendNotifications]] is called.*
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](../IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -395,7 +395,7 @@ writeData|A callback supplying a TextWriter that the plugin should use to write 
 
 Removes project-specific data. The plugin is responsible for checking {TBD} to make sure the current user has permission to write data for the project. 
 
-NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [[IWriteLock.SendNotifications|IWriteLock#SendNotifications]] is called.*
+NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](../IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
@@ -419,7 +419,7 @@ tokens|The USFM tokens, which must be one of the three standard derived types of
 
 #### CanEdit
 
-> bool **CanEdit**([[IPluginObject]] obj, [[DataType]] dataType=[[DataType.PluginData|DataType#PluginData]])
+> bool **CanEdit**([[IPluginObject]] obj, [[DataType]] dataType=[DataType.PluginData](../DataType#PluginData))
 
 Checks whether the current user can edit the specified type of data using the given plugin. 
 
