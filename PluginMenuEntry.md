@@ -5,7 +5,7 @@ Represents a menu item that is to be inserted into an existing Paratext child wi
 
 #### PluginMenuEntry
 
-> **PluginMenuEntry**(string defaultText, Action< IPluginHost, [[IParatextChildState]] > clicked, [[PluginMenuLocation]] location=[PluginMenuLocation.ScrTextDefault](../PluginMenuLocation#ScrTextDefault), string imagePath=null, [[CustomMenuLocation]] customLocation=null)
+> **PluginMenuEntry**(string defaultText, Action< IPluginHost, [[IParatextChildState]] > clicked, [[PluginMenuLocation]] location=[PluginMenuLocation.ScrTextDefault](./PluginMenuLocation#ScrTextDefault), string imagePath=null, [[CustomMenuLocation]] customLocation=null)
 
 Parameter|Description
 ------------ | -------------
