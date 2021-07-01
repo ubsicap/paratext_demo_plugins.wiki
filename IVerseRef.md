@@ -77,8 +77,7 @@ If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] objec
 
 Gets a new [[IVerseRef]] object representing this verse reference mapped into the specified new versification. 
 
-NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to the new versification, the object returned will be undefined. To be safe, check RepresentsMultipleVerses and call this method individually on each reference returned by AllVerses.  
-Plugins typically will not need to implement own version of [[IVersification]] and are generally discouraged from doing so. *
+NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to the new versification, the object returned will be undefined. To be safe, check RepresentsMultipleVerses and call this method individually on each reference returned by AllVerses.<br/>Plugins typically will not need to implement own version of [[IVersification]] and are generally discouraged from doing so. *
 
 Parameter|Description
 ------------ | -------------
