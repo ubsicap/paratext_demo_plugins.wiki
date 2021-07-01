@@ -1,5 +1,5 @@
 # Description
-A Paratext project 
+A Paratext project
 
 # Properties
 
@@ -7,7 +7,7 @@ A Paratext project
 
 > string **ID**
 
-Gets the unique ID of the project 
+Gets the unique ID of the project
 
 ----
 
@@ -15,7 +15,7 @@ Gets the unique ID of the project
 
 > string **ShortName**
 
-Gets the short name of the project 
+Gets the short name of the project
 
 ----
 
@@ -23,7 +23,7 @@ Gets the short name of the project
 
 > [[IVersification]] **Versification**
 
-Gets the versification used by the project 
+Gets the versification used by the project
 
 ----
 
@@ -31,7 +31,7 @@ Gets the versification used by the project
 
 > [[IProjectLanguage]] **Language**
 
-Gets the language of the project. 
+Gets the language of the project.
 
 ----
 
@@ -39,7 +39,7 @@ Gets the language of the project.
 
 > string **LanguageName**
 
-Gets the name of the language as associated with this project. 
+Gets the name of the language as associated with this project.
 
 NOTE: *This may or may not match one of the known names associated with the language identified by [ILanguage.Id](./ILanguage#Id)*
 
@@ -49,7 +49,7 @@ NOTE: *This may or may not match one of the known names associated with the lang
 
 > [[ProjectType]] **Type**
 
-Gets the type of project 
+Gets the type of project
 
 ----
 
@@ -57,7 +57,7 @@ Gets the type of project
 
 > [[IProject]] **BaseProject**
 
-Gets the base project; or null, if not based on another project. 
+Gets the base project; or null, if not based on another project.
 
 ----
 
@@ -65,7 +65,7 @@ Gets the base project; or null, if not based on another project.
 
 > [[IKeyboard]] **VernacularKeyboard**
 
-Gets the default vernacular keyboard. Can be null. 
+Gets the default vernacular keyboard. Can be null.
 
 ----
 
@@ -73,7 +73,7 @@ Gets the default vernacular keyboard. Can be null.
 
 > [[IKeyboard]] **NotesKeyboard**
 
-Gets the "notes" keyboard (i.e., the keyboard for the default language used to write project notes. Often a LWC). Can be null. 
+Gets the "notes" keyboard (i.e., the keyboard for the default language used to write project notes. Often a LWC). Can be null.
 
 ----
 
@@ -81,7 +81,7 @@ Gets the "notes" keyboard (i.e., the keyboard for the default language used to w
 
 > IReadOnlyList<[[IBookInfo]]> **AvailableBooks**
 
-Gets the books that are available in the project. 
+Gets the books that are available in the project.
 
 ----
 
@@ -89,7 +89,7 @@ Gets the books that are available in the project.
 
 > IReadOnlyList<[[IUserInfo]]> **NonObserverUsers**
 
-Gets the users who have a non-Observer role on the project. 
+Gets the users who have a non-Observer role on the project.
 
 ----
 
@@ -97,9 +97,9 @@ Gets the users who have a non-Observer role on the project.
 
 > IReadOnlyList<[[ILanguage]]> **AvailableNotesLanguages**
 
-Gets all the languages available to be used when creating notes for this project. 
+Gets all the languages available to be used when creating notes for this project.
 
-NOTE: *This includes any that are defined in the project plus any others defined (locally) in Paratext. *
+NOTE: *This includes any that are defined in the project plus any others defined (locally) in Paratext.*
 
 ----
 
@@ -107,7 +107,7 @@ NOTE: *This includes any that are defined in the project plus any others defined
 
 > [[USFMVersion]] **USFMVersion**
 
-The version of USFM used by the project 
+The version of USFM used by the project
 
 ----
 
@@ -115,7 +115,7 @@ The version of USFM used by the project
 
 > [[IBiblicalTermList]] **BiblicalTermList**
 
-Gets the list of biblical terms associated with this project. 
+Gets the list of biblical terms associated with this project.
 
 NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, so that if [ProjectDataChangeType.DataBiblicalTerms](./ProjectDataChangeType#DataBiblicalTerms) changes, it does not continue enumerating them.*
 
@@ -127,7 +127,7 @@ NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, 
 
 > string **NormalizeText**(string text)
 
-Normalizes the text according to the project settings (either Unicode composed or decomposed form). 
+Normalizes the text according to the project settings (either Unicode composed or decomposed form).
 
 ----
 
@@ -135,7 +135,7 @@ Normalizes the text according to the project settings (either Unicode composed o
 
 > string **GetFormattedReference**([[IVerseRef]] reference, [[BookNameType]] nameType)
 
-Creates a string from the given verse reference formatted as specified in the project reference settings. 
+Creates a string from the given verse reference formatted as specified in the project reference settings.
 
 NOTE: *If the requested name type has not been set, the next best name will be used.*
 
@@ -150,7 +150,7 @@ nameType|What form of the book name to use.
 
 > IReadOnlyList<[[IScriptureTextSelection]]> **FindMatchingScriptureSelections**([[IVerseRef]] reference, string selectedText, string verseUsfm=null, bool wholeWord=false, bool treatAsRegex=false)
 
-Gets a selection for each occurrence of the specified text in the verse. 
+Gets a selection for each occurrence of the specified text in the verse.
 
 Parameter|Description
 ------------ | -------------
@@ -166,11 +166,11 @@ treatAsRegex|Flag indicating whether to treat selectedText  as a regular express
 
 > [[IScriptureTextSelection]] **GetScriptureSelectionForVerse**([[IVerseRef]] reference, string verseUsfm=null)
 
-Gets a selection for the verse. 
+Gets a selection for the verse.
 
 Parameter|Description
 ------------ | -------------
-reference|The reference of the verse 
+reference|The reference of the verse
 verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](./IPluginAnnotationSource#GetAnnotations).
 
 ----
@@ -179,7 +179,7 @@ verseUsfm|Optional USFM representing the text of the verse (which may represent 
 
 > string **GetUSX**(int bookNum, bool strict=false, [[USXVersion]] version=[USXVersion.Latest](./USXVersion#Latest))
 
-Gets the data for the specified book as USX. 
+Gets the data for the specified book as USX.
 
 Parameter|Description
 ------------ | -------------
@@ -193,7 +193,7 @@ version|Desired USX version
 
 > string **GetUSFM**(int bookNum, int chapterNum=0)
 
-Gets the "raw" USFM data (in the version specified by USFMVersion). 
+Gets the "raw" USFM data (in the version specified by USFMVersion).
 
 Parameter|Description
 ------------ | -------------
@@ -206,7 +206,7 @@ chapterNum|The chapter number. Zero to get the whole book
 
 > IEnumerable<[[IUSFMToken]]> **GetUSFMTokens**(int bookNum, int chapterNum=0)
 
-Gets the USFM in a form that is easier to parse. 
+Gets the USFM in a form that is easier to parse.
 
 NOTE: *Even if the project has its USFM data stored in an older version of USFM, the tokens returned will reflect the current internal version of USFM used by Paratext. (For example, information about figures will always be returned as attributes.)*
 
@@ -221,7 +221,7 @@ chapterNum|The chapter number. Zero to get the whole book
 
 > TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
-Gets a text reader that the plugin can use to read project-specific data. The plugin is responsible for closing the reader. 
+Gets a text reader that the plugin can use to read project-specific data. The plugin is responsible for closing the reader.
 
 Parameter|Description
 ------------ | -------------
@@ -234,7 +234,7 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 > IReadOnlyList<[[IProjectNote]]> **GetNotes**(int bookNum=0, int chapterNum=0, bool unresolvedOnly=true)
 
-Gets project notes. 
+Gets project notes.
 
 NOTE: *This does not include conflict notes, spelling notes, consultant notes, term rendering notes, etc.*
 
@@ -250,7 +250,7 @@ unresolvedOnly|True to only return notes that are unresolved.
 
 > [[IProjectNote]] **AddNote**([[IWriteLock]] writeLock, [[IScriptureTextSelection]] anchor, IEnumerable< [[CommentParagraph]] > contentParagraphs, [[ILanguage]] language=null, [[IUserInfo]] assignedUser=null)
 
-Adds a project note 
+Adds a project note
 
 NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection]] or use FindMatchingScriptureSelections to get selections to pass as the anchor  for a new note.*
 
@@ -268,7 +268,7 @@ assignedUser|User (if any) to whom the new note is to be assigned.
 
 > [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, int bookNum, int chapterNum=0)
 
-Requests a write lock for the specified scripture data. 
+Requests a write lock for the specified scripture data.
 
 NOTE: *An appropriate lock should be obtained before calling PutUSFM, PutUSFMTokens, or PutUSX.*
 
@@ -285,7 +285,7 @@ chapterNum|The chapter number. Zero to lock the whole book.
 
 > [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, string pluginDataIdentifier=null)
 
-Requests a write lock for the specified plugin data. 
+Requests a write lock for the specified plugin data.
 
 NOTE: *An appropriate lock should be obtained before calling PutPluginData.*
 
@@ -301,7 +301,7 @@ pluginDataIdentifier|string identifying the data (e.g. a filename)
 
 > [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, [[WriteLockScope]] lockScope)
 
-Requests a write lock for the specified scope. 
+Requests a write lock for the specified scope.
 
 Parameter|Description
 ------------ | -------------
@@ -315,7 +315,7 @@ lockScope|The scope of the lock.
 
 > void **MakeHistoryPoint**(string message, bool force=false)
 
-Creates a new project history point with the specified message. 
+Creates a new project history point with the specified message.
 
 Parameter|Description
 ------------ | -------------
@@ -328,7 +328,7 @@ force|True to force the creation of the history point even if nothing has change
 
 > void **PutUSX**([[IWriteLock]] writeLock, string usxData, bool strict=false)
 
-Requests Paratext to write (and overwrite if existing) data for the book represented by the given USX data. 
+Requests Paratext to write (and overwrite if existing) data for the book represented by the given USX data.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
@@ -344,7 +344,7 @@ strict|Flag indicating whether to accept only USX that passes strict schema vali
 
 > void **PutUSFM**([[IWriteLock]] writeLock, string usfmData, int bookNum)
 
-Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM data. 
+Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM data.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
@@ -360,7 +360,7 @@ bookNum|The book number
 
 > void **PutUSFMTokens**([[IWriteLock]] writeLock, IReadOnlyList< [[IUSFMToken]] > tokens, int bookNum)
 
-Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM tokens. 
+Requests Paratext to write (and overwrite if existing) data for a chapter or book represented by the given USFM tokens.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
@@ -376,7 +376,7 @@ bookNum|The book number
 
 > void **PutPluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
-Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for [DataType.PluginData](./DataType#PluginData)) to make sure the current user has permission to write data for the project. 
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for [DataType.PluginData](./DataType#PluginData)) to make sure the current user has permission to write data for the project.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
@@ -393,7 +393,7 @@ writeData|A callback supplying a TextWriter that the plugin should use to write 
 
 > void **DeletePluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier)
 
-Removes project-specific data. The plugin is responsible for checking {TBD} to make sure the current user has permission to write data for the project. 
+Removes project-specific data. The plugin is responsible for checking {TBD} to make sure the current user has permission to write data for the project.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
@@ -409,7 +409,7 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 > string **ConvertToUSFMString**(IReadOnlyList< [[IUSFMToken]] > tokens)
 
-Gets the USFM equivalent of the specified tokens (with normalized whitespace and line breaks). Format of USFM will be in the version returned by [[USFMVersion]]. 
+Gets the USFM equivalent of the specified tokens (with normalized whitespace and line breaks). Format of USFM will be in the version returned by [[USFMVersion]].
 
 Parameter|Description
 ------------ | -------------
@@ -421,7 +421,7 @@ tokens|The USFM tokens, which must be one of the three standard derived types of
 
 > bool **CanEdit**([[IPluginObject]] obj, [[DataType]] dataType=[DataType.PluginData](./DataType#PluginData))
 
-Checks whether the current user can edit the specified type of data using the given plugin. 
+Checks whether the current user can edit the specified type of data using the given plugin.
 
 Parameter|Description
 ------------ | -------------
@@ -434,7 +434,7 @@ dataType|The type of data
 
 > bool **CanEdit**([[IPluginObject]] obj, int bookNum, int chapterNum=0)
 
-Checks whether the current user can edit a specified book and chapter (optional) using the given plugin. 
+Checks whether the current user can edit a specified book and chapter (optional) using the given plugin.
 
 Parameter|Description
 ------------ | -------------
@@ -448,7 +448,7 @@ chapterNum|chapter or 0 for entire book/text
 
 > [[IBiblicalTermRenderings]] **GetBiblicalTermRenderings**([[IBiblicalTerm]] term, bool guessIfNotRendered)
 
-Gets an object representing the vernacular renderings from the project for the requested term. 
+Gets an object representing the vernacular renderings from the project for the requested term.
 
 Parameter|Description
 ------------ | -------------

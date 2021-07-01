@@ -1,5 +1,5 @@
 # Description
-An object representing a system keyboard input method 
+An object representing a system keyboard input method
 
 # Methods
 
@@ -7,7 +7,7 @@ An object representing a system keyboard input method
 
 > void **Activate**()
 
-Activates the keyboard 
+Activates the keyboard
 
 ----
 

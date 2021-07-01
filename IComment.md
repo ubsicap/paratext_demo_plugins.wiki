@@ -1,5 +1,5 @@
 # Description
-An object representing a comment in a project note 
+An object representing a comment in a project note
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing a comment in a project note
 
 > IReadOnlyList<[[CommentParagraph]]> **Contents**
 
-The list of paragraphs making up the contents of this comment. 
+The list of paragraphs making up the contents of this comment.
 
 ----
 
@@ -15,7 +15,7 @@ The list of paragraphs making up the contents of this comment.
 
 > [[IUserInfo]] **Author**
 
-User who authored this comment 
+User who authored this comment
 
 ----
 
@@ -23,7 +23,7 @@ User who authored this comment
 
 > DateTimeOffset **Created**
 
-Date/time this comment was created 
+Date/time this comment was created
 
 ----
 
@@ -31,7 +31,7 @@ Date/time this comment was created
 
 > [[ILanguage]] **Language**
 
-The language used in the comment (except where specified explicitly in a FormattedString). 
+The language used in the comment (except where specified explicitly in a FormattedString).
 
 ----
 
@@ -39,7 +39,7 @@ The language used in the comment (except where specified explicitly in a Formatt
 
 > [[IUserInfo]] **AssignedUser**
 
-User to whom a comment is/was assigned. 
+User to whom a comment is/was assigned.
 
 ----
 

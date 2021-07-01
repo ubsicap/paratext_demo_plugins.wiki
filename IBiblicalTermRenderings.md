@@ -1,5 +1,5 @@
 # Description
-An object representing the renderings of a Biblical Term 
+An object representing the renderings of a Biblical Term
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing the renderings of a Biblical Term
 
 > string **TermLemma**
 
-The lemma form of the term these renderings are for in the original (Hebrew or Greek) language 
+The lemma form of the term these renderings are for in the original (Hebrew or Greek) language
 
 ----
 
@@ -15,7 +15,7 @@ The lemma form of the term these renderings are for in the original (Hebrew or G
 
 > bool **IsGuess**
 
-True if the returned renderings from the Renderings property are all guessed by Paratext and have not been user-approved yet. 
+True if the returned renderings from the Renderings property are all guessed by Paratext and have not been user-approved yet.
 
 ----
 
@@ -23,7 +23,7 @@ True if the returned renderings from the Renderings property are all guessed by 
 
 > IReadOnlyList<string> **Renderings**
 
-List of renderings associated with the term. The most frequently occurring rendering will be first. 
+List of renderings associated with the term. The most frequently occurring rendering will be first.
 
 ----
 

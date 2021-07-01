@@ -7,7 +7,7 @@ A name/value pair that specifies extra information about an occurrence of a mark
 
 > string **Name**
 
-The name of the attribute 
+The name of the attribute
 
 ----
 
@@ -15,7 +15,7 @@ The name of the attribute
 
 > string **Value**
 
-The value of the attribute 
+The value of the attribute
 
 ----
 
@@ -23,7 +23,7 @@ The value of the attribute
 
 > int **Offset**
 
-TODO: Figure out what this is and if it's needed 
+TODO: Figure out what this is and if it's needed
 
 ----
 

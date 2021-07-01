@@ -1,5 +1,5 @@
 # Description
-CSS style information for annotations 
+CSS style information for annotations
 
 # Properties
 
@@ -7,7 +7,7 @@ CSS style information for annotations
 
 > string **Name**
 
-A style name (should be one of the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName)) 
+A style name (should be one of the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName))
 
 ----
 
@@ -15,7 +15,7 @@ A style name (should be one of the names used in [IPluginAnnotation.StyleName](.
 
 > string **Css**
 
-Valid CSS formatting specification 
+Valid CSS formatting specification
 
 ----
 

@@ -1,5 +1,5 @@
 # Description
-An object representing the language used by a project 
+An object representing the language used by a project
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing the language used by a project
 
 > string **WordMatchRegex**
 
-Gets a regular expression string that will match a whole word in the language. 
+Gets a regular expression string that will match a whole word in the language.
 
 ----
 
@@ -15,7 +15,7 @@ Gets a regular expression string that will match a whole word in the language.
 
 > IComparer<string> **StringComparer**
 
-Gets a string comparer that takes into consideration any custom sort order rules for this language. 
+Gets a string comparer that takes into consideration any custom sort order rules for this language.
 
 ----
 
@@ -23,7 +23,7 @@ Gets a string comparer that takes into consideration any custom sort order rules
 
 > [[IQuotationMarkInfo]] **QuotationMarkInfo**
 
-Information about the quotation mark system(s) used by the language. Returns null if the quotation settings have not been set or are otherwise invalid (rare). 
+Information about the quotation mark system(s) used by the language. Returns null if the quotation settings have not been set or are otherwise invalid (rare).
 
 ----
 
@@ -31,7 +31,7 @@ Information about the quotation mark system(s) used by the language. Returns nul
 
 > string **Id**
 
-Gets the IETF BCP-47 language tag. 
+Gets the IETF BCP-47 language tag.
 
 ----
 
@@ -39,7 +39,7 @@ Gets the IETF BCP-47 language tag.
 
 > [[IFont]] **Font**
 
-Gets the default font. 
+Gets the default font.
 
 ----
 
@@ -47,7 +47,7 @@ Gets the default font.
 
 > bool **IsRtoL**
 
-Gets whether the language is displayed right-to-left. 
+Gets whether the language is displayed right-to-left.
 
 ----
 

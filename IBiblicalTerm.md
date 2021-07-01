@@ -1,5 +1,5 @@
 # Description
-Object representing a Biblical Term 
+Object representing a Biblical Term
 
 # Properties
 
@@ -7,7 +7,7 @@ Object representing a Biblical Term
 
 > string **Lemma**
 
-The lemma form of the term in the original (Hebrew or Greek) language 
+The lemma form of the term in the original (Hebrew or Greek) language
 
 ----
 
@@ -15,7 +15,7 @@ The lemma form of the term in the original (Hebrew or Greek) language
 
 > IReadOnlyList<[[IVerseRef]]> **Occurrences**
 
-The list of verses where this term occurs 
+The list of verses where this term occurs
 
 ----
 
@@ -25,7 +25,7 @@ The list of verses where this term occurs
 
 > string **Gloss**(string locale=null)
 
-Gets the gloss of this term in the specified locale 
+Gets the gloss of this term in the specified locale
 
 Parameter|Description
 ------------ | -------------

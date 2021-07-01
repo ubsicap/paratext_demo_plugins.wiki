@@ -1,5 +1,5 @@
 # Description
-A system representing how chapter and verse numbers are assigned to the content of a Scripture book. 
+A system representing how chapter and verse numbers are assigned to the content of a Scripture book.
 
 NOTE: *Plugins typically will not need to implement own version of [[IVersification]] and are generally discouraged from doing so. If they do, and a customized versification is passed as the argument to this method, Paratext will return a new object having this versification, but the mapping might not be performed reliably.*
 
@@ -17,7 +17,7 @@ The standard system used as the basis of this versification. IsCustomized
 
 > bool **IsCustomized**
 
-Gets whether this versification is customized in any way that diverges from the standard system. 
+Gets whether this versification is customized in any way that diverges from the standard system.
 
 NOTE: *If the Type is [StandardScrVersType.Unknown](./StandardScrVersType#Unknown) a versification is implicitly considered to be customized.*
 
@@ -29,7 +29,7 @@ NOTE: *If the Type is [StandardScrVersType.Unknown](./StandardScrVersType#Unknow
 
 > int **GetLastVerse**(int book, int chapter)
 
-Gets the last verse for the specified book and chapter 
+Gets the last verse for the specified book and chapter
 
 ----
 
@@ -37,7 +37,7 @@ Gets the last verse for the specified book and chapter
 
 > int **GetLastChapter**(int bookNum)
 
-Gets the last chapter for the specified book 
+Gets the last chapter for the specified book
 
 ----
 
@@ -45,7 +45,7 @@ Gets the last chapter for the specified book
 
 > [[IVerseRef]] **CreateReference**(int bookNum, int chapterNum, int verseNum)
 
-Creates a new [[IVerseRef]] using this versification. 
+Creates a new [[IVerseRef]] using this versification.
 
 Parameter|Description
 ------------ | -------------
@@ -59,7 +59,7 @@ verseNum|The verse number.
 
 > [[IVerseRef]] **CreateReference**(string refStr)
 
-Creates a new [[IVerseRef]] from the specified standard reference format string. 
+Creates a new [[IVerseRef]] from the specified standard reference format string.
 
 Parameter|Description
 ------------ | -------------

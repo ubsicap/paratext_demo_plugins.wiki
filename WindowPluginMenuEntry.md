@@ -1,5 +1,5 @@
 # Description
-Represents a menu item that is to be inserted into an existing Paratext child window. 
+Represents a menu item that is to be inserted into an existing Paratext child window.
 
 NOTE: *This differs from a [[PluginMenuEntry]] in that the clicked action for this version gives a [[IWindowPluginHost]] to allow the embedding of a plugin control into a Paratext child window.*
 

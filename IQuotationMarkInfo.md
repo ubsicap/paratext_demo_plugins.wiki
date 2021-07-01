@@ -1,5 +1,5 @@
 # Description
-Project quotation mark information 
+Project quotation mark information
 
 # Properties
 
@@ -7,7 +7,7 @@ Project quotation mark information
 
 > IReadOnlyList<[[IQuotationMarkLevel]]> **PrimaryLevels**
 
-List of levels defined for the primary quotation mark system. 
+List of levels defined for the primary quotation mark system.
 
 ----
 
@@ -15,7 +15,7 @@ List of levels defined for the primary quotation mark system.
 
 > IReadOnlyList<[[IQuotationMarkLevel]]> **AlternateLevels**
 
-List of levels defined for the alternate quotation mark system. 
+List of levels defined for the alternate quotation mark system.
 
 NOTE: *Typically this will only contain a single level and is used for a "dialogue" or "narrative" quote, often introduced by a dash.*
 
@@ -25,7 +25,7 @@ NOTE: *Typically this will only contain a single level and is used for a "dialog
 
 > bool **FirstLevelCloserClosesAllLevels**
 
-Gets whether the closer for the first level implicitly closes all open nested levels. 
+Gets whether the closer for the first level implicitly closes all open nested levels.
 
 ----
 
@@ -35,7 +35,7 @@ Gets whether the closer for the first level implicitly closes all open nested le
 
 > bool **IsContinuerRequired**(string inParagraphStyle, string previousParagraphStyle)
 
-Gets whether a quotation continuer is required in a particular context 
+Gets whether a quotation continuer is required in a particular context
 
 Parameter|Description
 ------------ | -------------

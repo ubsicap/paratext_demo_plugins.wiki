@@ -1,5 +1,5 @@
 # Description
-Interface for plugins that run when the main window is first shown. 
+Interface for plugins that run when the main window is first shown.
 
 # Properties
 
@@ -7,7 +7,7 @@ Interface for plugins that run when the main window is first shown.
 
 > string **Name**
 
-Gets the name of the plugin. 
+Gets the name of the plugin.
 
 ----
 
@@ -15,7 +15,7 @@ Gets the name of the plugin.
 
 > Version **Version**
 
-The version of the plugin 
+The version of the plugin
 
 ----
 
@@ -23,7 +23,7 @@ The version of the plugin
 
 > string **VersionString**
 
-The version of the plugin suitable for showing to the user 
+The version of the plugin suitable for showing to the user
 
 ----
 
@@ -31,7 +31,7 @@ The version of the plugin suitable for showing to the user
 
 > string **Publisher**
 
-Gets the name of the plugin's publisher. 
+Gets the name of the plugin's publisher.
 
 ----
 
@@ -39,7 +39,7 @@ Gets the name of the plugin's publisher.
 
 > IEnumerable<KeyValuePair<string, [[XMLDataMergeInfo]]> > **MergeDataInfo**
 
-Defines the merge handling for all plugin data. The string is the name of the data identifier used when saving and the merge info defines the merge handling for that data. For any plugin data that is not XML or for which you want the default merge behavior, the merge info can be null. (see [[XMLDataMergeInfo]] for more information). 
+Defines the merge handling for all plugin data. The string is the name of the data identifier used when saving and the merge info defines the merge handling for that data. For any plugin data that is not XML or for which you want the default merge behavior, the merge info can be null. (see [[XMLDataMergeInfo]] for more information).
 
 NOTE: *If the plugin has no data to be saved in a project, null should be returned.*
 
@@ -51,7 +51,7 @@ NOTE: *If the plugin has no data to be saved in a project, null should be return
 
 > void **Run**([[IWindowPluginHost]] host)
 
-Method that the host will call when the Paratext main window opens. 
+Method that the host will call when the Paratext main window opens.
 
 Parameter|Description
 ------------ | -------------
@@ -63,7 +63,7 @@ host|The plugin host
 
 > string **GetDescription**(string locale)
 
-Gets the description of the plugin 
+Gets the description of the plugin
 
 Parameter|Description
 ------------ | -------------

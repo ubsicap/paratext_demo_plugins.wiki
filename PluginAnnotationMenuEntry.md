@@ -1,5 +1,5 @@
 # Description
-Represents a menu item that is to be inserted into an existing Paratext child window. 
+Represents a menu item that is to be inserted into an existing Paratext child window.
 
 # Properties
 
@@ -7,7 +7,7 @@ Represents a menu item that is to be inserted into an existing Paratext child wi
 
 > Func<IProject, [[IPluginAnnotationSource]]> **GetSource**
 
-The function to invoke to get the annotation source for a particular project. 
+The function to invoke to get the annotation source for a particular project.
 
 ----
 
@@ -15,7 +15,7 @@ The function to invoke to get the annotation source for a particular project.
 
 > string **ImagePath**
 
-The file path to an image to show for the menu. Path can be relative to the plugin folder. 
+The file path to an image to show for the menu. Path can be relative to the plugin folder.
 
 ----
 
@@ -37,7 +37,7 @@ imagePath|The file path to an image to show for the menu. Path can be relative t
 
 > string **GetText**(string locale)
 
-Gets the (localized) text of the menu item. 
+Gets the (localized) text of the menu item.
 
 Parameter|Description
 ------------ | -------------

@@ -1,5 +1,5 @@
 # Description
-An object representing an annotation shown in the scripture text 
+An object representing an annotation shown in the scripture text
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing an annotation shown in the scripture text
 
 > [[IScriptureTextSelection]] **ScriptureSelection**
 
-Selection on which the annotation is attached. Note: Annotations may not cross verse boundaries. 
+Selection on which the annotation is attached. Note: Annotations may not cross verse boundaries.
 
 NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection]] or use [IProject.FindMatchingScriptureSelections](./IProject#FindMatchingScriptureSelections) to get selections for a verse.*
 
@@ -17,7 +17,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 > string **StyleName**
 
-[[Style]] of the annotation (e.g. error, warning, keyword, comment). This must match the name specified in [AnnotationStyle.Name](./AnnotationStyle#Name). 
+[[Style]] of the annotation (e.g. error, warning, keyword, comment). This must match the name specified in [AnnotationStyle.Name](./AnnotationStyle#Name).
 
 ----
 
@@ -25,7 +25,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 > string **Icon**
 
-The file path to an image to display before annotation. Path can be relative to the plugin folder. Null for none. 
+The file path to an image to display before annotation. Path can be relative to the plugin folder. Null for none.
 
 ----
 
@@ -33,7 +33,7 @@ The file path to an image to display before annotation. Path can be relative to 
 
 > string **IconToolTipText**
 
-The text to display as a tooltip when hovering over the icon. 
+The text to display as a tooltip when hovering over the icon.
 
 ----
 
@@ -43,7 +43,7 @@ The text to display as a tooltip when hovering over the icon.
 
 > bool **Click**([[MouseButton]] button, bool onIcon, Point location)
 
-Called when a click is performed on an annotation 
+Called when a click is performed on an annotation
 
 Parameter|Description
 ------------ | -------------

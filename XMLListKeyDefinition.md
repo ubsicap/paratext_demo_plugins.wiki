@@ -1,5 +1,5 @@
 # Description
-The information for defining a list-level in an XML file 
+The information for defining a list-level in an XML file
 
 # Properties
 
@@ -7,7 +7,7 @@ The information for defining a list-level in an XML file
 
 > XPathExpression **Root**
 
-XPath expression which matches root element of a list 
+XPath expression which matches root element of a list
 
 ----
 
@@ -15,7 +15,7 @@ XPath expression which matches root element of a list
 
 > XPathExpression **ListItemKeyExpression**
 
-XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged. 
+XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged.
 
 ----
 

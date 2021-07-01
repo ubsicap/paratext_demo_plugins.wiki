@@ -1,5 +1,5 @@
 # Description
-The version of USFM. 
+The version of USFM.
 
 NOTE: *This enumeration can grow, so plugins should handle the "default" case*
 
@@ -7,13 +7,13 @@ NOTE: *This enumeration can grow, so plugins should handle the "default" case*
 
 #### V2_5
 
-2.5 
+2.5
 
 ----
 
 #### V3_0
 
-3.0 
+3.0
 
 ----
 

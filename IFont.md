@@ -1,5 +1,5 @@
 # Description
-Object representing a font 
+Object representing a font
 
 # Properties
 
@@ -7,7 +7,7 @@ Object representing a font
 
 > string **FontFamily**
 
-Name of the font family, which represents a group of fonts that have a similar font face. 
+Name of the font family, which represents a group of fonts that have a similar font face.
 
 ----
 
@@ -15,7 +15,7 @@ Name of the font family, which represents a group of fonts that have a similar f
 
 > float **Size**
 
-The em-size measured in in points 
+The em-size measured in in points
 
 ----
 
@@ -23,7 +23,7 @@ The em-size measured in in points
 
 > string **Language**
 
-The language tag needed to tell a Graphite font which set of customized rules to use. 
+The language tag needed to tell a Graphite font which set of customized rules to use.
 
 ----
 
@@ -31,7 +31,7 @@ The language tag needed to tell a Graphite font which set of customized rules to
 
 > string **Features**
 
-A comma-separated list of selected feature options for a Graphite font. REVIEW: Although Paratext does not seem to support selection of features for Open Type fonts, it's possible that existing LDML files may have this information and it could be used by Paratext (and therefore maybe passed on here). 
+A comma-separated list of selected feature options for a Graphite font. REVIEW: Although Paratext does not seem to support selection of features for Open Type fonts, it's possible that existing LDML files may have this information and it could be used by Paratext (and therefore maybe passed on here).
 
 ----
 

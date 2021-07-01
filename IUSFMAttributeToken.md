@@ -1,5 +1,5 @@
 # Description
-A token representing one or more attributes (IUSFMAttribute) associated with a marker and/or its text. These attributes will always be the same as the ones returned by [IUSFMMarkerToken.Attributes](./IUSFMMarkerToken#Attributes) for the preceding marker token. 
+A token representing one or more attributes (IUSFMAttribute) associated with a marker and/or its text. These attributes will always be the same as the ones returned by [IUSFMMarkerToken.Attributes](./IUSFMMarkerToken#Attributes) for the preceding marker token.
 
 # Properties
 
@@ -7,7 +7,7 @@ A token representing one or more attributes (IUSFMAttribute) associated with a m
 
 > IEnumerable<[[IUSFMAttribute]]> **Attributes**
 
-The attributes associated with this token 
+The attributes associated with this token
 
 ----
 
@@ -15,7 +15,7 @@ The attributes associated with this token
 
 > [[IVerseRef]] **VerseRef**
 
-Current verse reference 
+Current verse reference
 
 ----
 
@@ -23,7 +23,7 @@ Current verse reference
 
 > int **VerseOffset**
 
-Character offset of start of token in verse 
+Character offset of start of token in verse
 
 ----
 
@@ -31,7 +31,7 @@ Character offset of start of token in verse
 
 > bool **IsSpecial**
 
-True if the token is part of a special indivisible group of tokens (link, category, or chapter/verse alternate/publishable) 
+True if the token is part of a special indivisible group of tokens (link, category, or chapter/verse alternate/publishable)
 
 ----
 
@@ -39,7 +39,7 @@ True if the token is part of a special indivisible group of tokens (link, catego
 
 > bool **IsFigure**
 
-True if the token is part of a figure. 
+True if the token is part of a figure.
 
 ----
 
@@ -47,7 +47,7 @@ True if the token is part of a figure.
 
 > bool **IsFootnoteOrCrossReference**
 
-True if the token is part of a footnote or cross reference 
+True if the token is part of a footnote or cross reference
 
 ----
 
@@ -55,7 +55,7 @@ True if the token is part of a footnote or cross reference
 
 > bool **IsScripture**
 
-Determines if the token is in Scripture (includes chapter/verse numbers) 
+Determines if the token is in Scripture (includes chapter/verse numbers)
 
 ----
 
@@ -63,7 +63,7 @@ Determines if the token is in Scripture (includes chapter/verse numbers)
 
 > bool **IsMetadata**
 
-Determines if the token is metadata (as opposed to publishable material) 
+Determines if the token is metadata (as opposed to publishable material)
 
 ----
 
@@ -71,7 +71,7 @@ Determines if the token is metadata (as opposed to publishable material)
 
 > bool **IsPublishableVernacular**
 
-Determines if the token is in publishable (not metadata) vernacular material 
+Determines if the token is in publishable (not metadata) vernacular material
 
 ----
 

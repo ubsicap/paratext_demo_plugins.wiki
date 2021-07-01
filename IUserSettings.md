@@ -1,5 +1,5 @@
 # Description
-An object containing various settings set by the current user 
+An object containing various settings set by the current user
 
 # Properties
 
@@ -7,7 +7,7 @@ An object containing various settings set by the current user
 
 > string **UiLocale**
 
-Gets the current UI locale in the standard ISO-639 format (e.g. "en" is English, "es" is Spanish, etc.) 
+Gets the current UI locale in the standard ISO-639 format (e.g. "en" is English, "es" is Spanish, etc.)
 
 ----
 
@@ -15,7 +15,7 @@ Gets the current UI locale in the standard ISO-639 format (e.g. "en" is English,
 
 > bool **IsDragAndDropEnabled**
 
-Gets whether drag/drop of Scripture text is enabled 
+Gets whether drag/drop of Scripture text is enabled
 
 ----
 
@@ -23,7 +23,7 @@ Gets whether drag/drop of Scripture text is enabled
 
 > bool **IsInternetAccessEnabled**
 
-Gets whether internet access is enabled 
+Gets whether internet access is enabled
 
 ----
 
@@ -31,7 +31,7 @@ Gets whether internet access is enabled
 
 > bool **IsFirefoxHardwareAccelerationEnabled**
 
-Gets whether hardware acceleration is enabled for the Firefox control. 
+Gets whether hardware acceleration is enabled for the Firefox control.
 
 ----
 
@@ -39,7 +39,7 @@ Gets whether hardware acceleration is enabled for the Firefox control.
 
 > bool **IsSynchronizedScriptureReferencesEnabled**
 
-Gets whether synchronized reference sharing with other applications is enabled 
+Gets whether synchronized reference sharing with other applications is enabled
 
 ----
 
@@ -47,7 +47,7 @@ Gets whether synchronized reference sharing with other applications is enabled
 
 > bool **ShowFullMenus**
 
-Gets whether full menus are enabled. This can give an indication to the abilities of the current user (i.e. if this is disabled, maybe they're a less-advanced user). 
+Gets whether full menus are enabled. This can give an indication to the abilities of the current user (i.e. if this is disabled, maybe they're a less-advanced user).
 
 ----
 
@@ -55,7 +55,7 @@ Gets whether full menus are enabled. This can give an indication to the abilitie
 
 > bool **AutoSave**
 
-Gets whether automatic saving (e.g. when changing chapters) is enabled. 
+Gets whether automatic saving (e.g. when changing chapters) is enabled.
 
 ----
 

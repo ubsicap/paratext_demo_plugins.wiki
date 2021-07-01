@@ -1,5 +1,5 @@
 # Description
-An object representing a language definition 
+An object representing a language definition
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing a language definition
 
 > string **Id**
 
-Gets the IETF BCP-47 language tag. 
+Gets the IETF BCP-47 language tag.
 
 ----
 
@@ -15,7 +15,7 @@ Gets the IETF BCP-47 language tag.
 
 > [[IFont]] **Font**
 
-Gets the default font. 
+Gets the default font.
 
 ----
 
@@ -23,7 +23,7 @@ Gets the default font.
 
 > bool **IsRtoL**
 
-Gets whether the language is displayed right-to-left. 
+Gets whether the language is displayed right-to-left.
 
 ----
 

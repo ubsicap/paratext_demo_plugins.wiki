@@ -1,5 +1,5 @@
 # Description
-Represents custom merge information for an XML file 
+Represents custom merge information for an XML file
 
 # Properties
 
@@ -7,7 +7,7 @@ Represents custom merge information for an XML file
 
 > bool **RequiresStrictMergeOrder**
 
-Indicates whether or not to require lists to be in a certain order or otherwise be considered a change. 
+Indicates whether or not to require lists to be in a certain order or otherwise be considered a change.
 
 ----
 
@@ -15,7 +15,7 @@ Indicates whether or not to require lists to be in a certain order or otherwise 
 
 > IList<[[XMLListKeyDefinition]]> **MergeLevels**
 
-The merge information for each list-level in the file 
+The merge information for each list-level in the file
 
 ----
 

@@ -1,5 +1,5 @@
 # Description
-An object representing a project note 
+An object representing a project note
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing a project note
 
 > [[IScriptureTextSelection]] **Anchor**
 
-A selection in the Scripture text representing the "anchor" location of the note. 
+A selection in the Scripture text representing the "anchor" location of the note.
 
 ----
 
@@ -15,7 +15,7 @@ A selection in the Scripture text representing the "anchor" location of the note
 
 > IReadOnlyList<[[IComment]]> **Comments**
 
-The comments that comprise the note 
+The comments that comprise the note
 
 ----
 
@@ -23,7 +23,7 @@ The comments that comprise the note
 
 > bool **IsRead**
 
-Flag indicating whether all the comments of the note have been read by the current user. 
+Flag indicating whether all the comments of the note have been read by the current user.
 
 ----
 
@@ -31,7 +31,7 @@ Flag indicating whether all the comments of the note have been read by the curre
 
 > bool **IsResolved**
 
-Flag indicating whether this note is resolved. 
+Flag indicating whether this note is resolved.
 
 ----
 
@@ -39,7 +39,7 @@ Flag indicating whether this note is resolved.
 
 > [[IUserInfo]] **AssignedUser**
 
-Present in a note when it has been assigned to a particular user. 
+Present in a note when it has been assigned to a particular user.
 
 ----
 
@@ -47,7 +47,7 @@ Present in a note when it has been assigned to a particular user.
 
 > [[IUserInfo]] **ReplyToUser**
 
-Present in a note when it has been assigned to reply-to a particular user. 
+Present in a note when it has been assigned to reply-to a particular user.
 
 ----
 
@@ -57,7 +57,7 @@ Present in a note when it has been assigned to reply-to a particular user.
 
 > [[IComment]] **AddNewComment**([[IWriteLock]] writeLock, IEnumerable< [[CommentParagraph]] > contentParagraphs, [[ILanguage]] language=null, [[IUserInfo]] assignedUser=null)
 
-Adds a new comment to this note. 
+Adds a new comment to this note.
 
 Parameter|Description
 ------------ | -------------
@@ -72,7 +72,7 @@ assignedUser|User (if any) to whom this comment is assigned (also changes the As
 
 > void **Resolve**([[IWriteLock]] writeLock)
 
-Marks the note as resolved (by the current user. 
+Marks the note as resolved (by the current user.
 
 Parameter|Description
 ------------ | -------------

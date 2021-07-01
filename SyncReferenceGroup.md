@@ -1,41 +1,41 @@
 # Description
-Reference synchronization group 
+Reference synchronization group
 
 # Values
 
 #### None
 
-No group 
+No group
 
 ----
 
 #### A
 
-Group A 
+Group A
 
 ----
 
 #### B
 
-Group B 
+Group B
 
 ----
 
 #### C
 
-Group C 
+Group C
 
 ----
 
 #### D
 
-Group D 
+Group D
 
 ----
 
 #### E
 
-Group E 
+Group E
 
 ----
 

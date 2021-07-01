@@ -1,5 +1,5 @@
 # Description
-A span of text that has formatting specified. 
+A span of text that has formatting specified.
 
 # Properties
 
@@ -7,7 +7,7 @@ A span of text that has formatting specified.
 
 > string **Text**
 
-The text of the string. Cannot be null or empty. 
+The text of the string. Cannot be null or empty.
 
 ----
 
@@ -15,7 +15,7 @@ The text of the string. Cannot be null or empty.
 
 > [[Style]] **Style**
 
-Flags indicating the style 
+Flags indicating the style
 
 ----
 
@@ -23,7 +23,7 @@ Flags indicating the style
 
 > [[ILanguage]] **Language**
 
-The language in which the text is written. If null, the language is the [IComment.Language](./IComment#Language) of the owning comment. 
+The language in which the text is written. If null, the language is the [IComment.Language](./IComment#Language) of the owning comment.
 
 ----
 
@@ -33,7 +33,7 @@ The language in which the text is written. If null, the language is the [ICommen
 
 > **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=[Style.Plain](./Style#Plain))
 
-Creates a string. 
+Creates a string.
 
 Parameter|Description
 ------------ | -------------

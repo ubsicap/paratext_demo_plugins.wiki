@@ -1,5 +1,5 @@
 # Description
-Object representing the (one and only) Biblical Terms tool window. 
+Object representing the (one and only) Biblical Terms tool window.
 
 # Properties
 
@@ -7,7 +7,7 @@ Object representing the (one and only) Biblical Terms tool window.
 
 > IReadOnlyList<[[IBiblicalTerm]]> **SelectedItems**
 
-Gets all of the currently selected items 
+Gets all of the currently selected items
 
 ----
 
@@ -15,7 +15,7 @@ Gets all of the currently selected items
 
 > [[IProject]] **Project**
 
-The primary project associated with the renderings for the current list of items, if any. If the Biblical Terms window is not open, this returns null. 
+The primary project associated with the renderings for the current list of items, if any. If the Biblical Terms window is not open, this returns null.
 
 ----
 
@@ -25,7 +25,7 @@ The primary project associated with the renderings for the current list of items
 
 > Task **Load**([[IProject]] project, [[IBiblicalTerm]] termToSelect=null, [[IBiblicalTermList]] listToShow=null)
 
-Shows the Biblical Terms window (only one for all of Paratext) if not already shown and populates it with the list of terms associated with the given project or the specified list. 
+Shows the Biblical Terms window (only one for all of Paratext) if not already shown and populates it with the list of terms associated with the given project or the specified list.
 
 Parameter|Description
 ------------ | -------------
@@ -39,7 +39,7 @@ listToShow|Optional list of terms to show. See [IPluginHost.GetBiblicalTermList]
 
 > Task **LoadFilteredList**([[IProject]] project, IReadOnlyList< [[IBiblicalTerm]] > termsToInclude, [[IBiblicalTermList]] listToShow=null)
 
-Shows the Biblical Terms window (only one for all of Paratext) if not already shown and populates it with the list of terms associated with the given project or the specified list. The list will be filtered to display only the specified terms. 
+Shows the Biblical Terms window (only one for all of Paratext) if not already shown and populates it with the list of terms associated with the given project or the specified list. The list will be filtered to display only the specified terms.
 
 Parameter|Description
 ------------ | -------------

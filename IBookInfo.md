@@ -1,5 +1,5 @@
 # Description
-An object representing information about a book in a project 
+An object representing information about a book in a project
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing information about a book in a project
 
 > int **Number**
 
-The one-based book number based on the "standard" canonical order. 
+The one-based book number based on the "standard" canonical order.
 
 ----
 
@@ -15,7 +15,7 @@ The one-based book number based on the "standard" canonical order.
 
 > string **Code**
 
-The standard 3-letter book code 
+The standard 3-letter book code
 
 ----
 
@@ -23,7 +23,7 @@ The standard 3-letter book code
 
 > bool **InProjectScope**
 
-Gets whether this book is defined as being part of the project scope 
+Gets whether this book is defined as being part of the project scope
 
 ----
 

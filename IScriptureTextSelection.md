@@ -1,5 +1,5 @@
 # Description
-A selection in the Scripture text 
+A selection in the Scripture text
 
 # Properties
 
@@ -7,7 +7,7 @@ A selection in the Scripture text
 
 > [[IVerseRef]] **VerseRefStart**
 
-The verse where the selection starts. 
+The verse where the selection starts.
 
 ----
 
@@ -15,7 +15,7 @@ The verse where the selection starts.
 
 > [[IVerseRef]] **VerseRefEnd**
 
-The verse where the selection ends. 
+The verse where the selection ends.
 
 ----
 
@@ -23,7 +23,7 @@ The verse where the selection ends.
 
 > string **SelectedText**
 
-The selected text represented by this object. Can be an empty string (representing an insertion point). 
+The selected text represented by this object. Can be an empty string (representing an insertion point).
 
 ----
 
@@ -31,7 +31,7 @@ The selected text represented by this object. Can be an empty string (representi
 
 > int **Offset**
 
-The character offset (in the raw USFM data) starting from the point before the \v (i.e., the slash is the 0th character). 
+The character offset (in the raw USFM data) starting from the point before the \v (i.e., the slash is the 0th character).
 
 ----
 
@@ -39,7 +39,7 @@ The character offset (in the raw USFM data) starting from the point before the \
 
 > string **BeforeContext**
 
-The raw USFM text preceding the SelectedText (typically the entirety of the verse represented by VerseRefStart up to Offset). 
+The raw USFM text preceding the SelectedText (typically the entirety of the verse represented by VerseRefStart up to Offset).
 
 ----
 
@@ -47,7 +47,7 @@ The raw USFM text preceding the SelectedText (typically the entirety of the vers
 
 > string **AfterContext**
 
-The raw USFM text following the SelectedText (typically the remainder of the verse represented by VerseRefEnd). 
+The raw USFM text following the SelectedText (typically the remainder of the verse represented by VerseRefEnd).
 
 ----
 

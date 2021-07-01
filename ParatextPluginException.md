@@ -1,5 +1,5 @@
 # Description
-Exception thrown when Paratext detects an error condition as a result of a call from a plugin. Inner exception will contain the actual error. 
+Exception thrown when Paratext detects an error condition as a result of a call from a plugin. Inner exception will contain the actual error.
 
 # Methods
 
@@ -7,7 +7,7 @@ Exception thrown when Paratext detects an error condition as a result of a call 
 
 > **ParatextPluginException**(Exception innerException)
 
-Creates a new Paratext plugin exception 
+Creates a new Paratext plugin exception
 
 ----
 

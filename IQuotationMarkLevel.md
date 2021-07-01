@@ -1,5 +1,5 @@
 # Description
-An object representing a (possibly nested) level of quotation marks 
+An object representing a (possibly nested) level of quotation marks
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing a (possibly nested) level of quotation marks
 
 > string **Opener**
 
-The characters used to mark the start of a quotation 
+The characters used to mark the start of a quotation
 
 ----
 
@@ -15,7 +15,7 @@ The characters used to mark the start of a quotation
 
 > string **Closer**
 
-The characters used to mark the end of a quotation 
+The characters used to mark the end of a quotation
 
 ----
 
@@ -23,7 +23,7 @@ The characters used to mark the end of a quotation
 
 > string **Continuer**
 
-The characters used to mark places where the quotation continues when crossing paragraphs 
+The characters used to mark places where the quotation continues when crossing paragraphs
 
 ----
 

@@ -1,5 +1,5 @@
 # Description
-Object representing a paragraph in a comment 
+Object representing a paragraph in a comment
 
 # Properties
 
@@ -7,7 +7,7 @@ Object representing a paragraph in a comment
 
 > IReadOnlyList<[[FormattedString]]> **Spans**
 
-List of formatted text spans that make up the paragraph 
+List of formatted text spans that make up the paragraph
 
 ----
 
@@ -17,7 +17,7 @@ List of formatted text spans that make up the paragraph
 
 > **CommentParagraph**(IEnumerable< [[FormattedString]] > spans)
 
-Creates a new comment paragraph with the given spans 
+Creates a new comment paragraph with the given spans
 
 Parameter|Description
 ------------ | -------------
@@ -29,7 +29,7 @@ spans|The spans that comprise the paragraph
 
 > **CommentParagraph**(params FormattedString[] spans)
 
-Creates a new comment paragraph with the given spans 
+Creates a new comment paragraph with the given spans
 
 Parameter|Description
 ------------ | -------------
@@ -41,7 +41,7 @@ spans|The spans that comprise the paragraph
 
 > override string **ToString**()
 
-Gets the text of the spans 
+Gets the text of the spans
 
 ----
 

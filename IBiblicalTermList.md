@@ -1,5 +1,5 @@
 # Description
-A list of biblical terms 
+A list of biblical terms
 
 # Properties
 
@@ -7,7 +7,7 @@ A list of biblical terms
 
 > bool **IsAvailable**
 
-Gets whether this biblical term list is available. Most of the time, this should be true, but could be false if the list is for a project that does not exist on the user's machine. 
+Gets whether this biblical term list is available. Most of the time, this should be true, but could be false if the list is for a project that does not exist on the user's machine.
 
 ----
 
@@ -15,7 +15,7 @@ Gets whether this biblical term list is available. Most of the time, this should
 
 > string **LocalizedName**
 
-Gets the user-friendly name of this biblical term list in the locale currently used in Paratext. 
+Gets the user-friendly name of this biblical term list in the locale currently used in Paratext.
 
 ----
 

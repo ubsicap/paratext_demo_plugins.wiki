@@ -1,47 +1,47 @@
 # Description
-Types of standard (base) versifications 
+Types of standard (base) versifications
 
 # Values
 
 #### Unknown
 
-Unknown 
+Unknown
 
 ----
 
 #### Original
 
-Original 
+Original
 
 ----
 
 #### Septuagint
 
-Septuagint 
+Septuagint
 
 ----
 
 #### Vulgate
 
-Vulgate 
+Vulgate
 
 ----
 
 #### English
 
-English 
+English
 
 ----
 
 #### RussianProtestant
 
-Russian Protestant 
+Russian Protestant
 
 ----
 
 #### RussianOrthodox
 
-Russian Orthodox 
+Russian Orthodox
 
 ----
 

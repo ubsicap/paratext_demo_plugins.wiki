@@ -1,23 +1,23 @@
 # Description
-The severity level of a message 
+The severity level of a message
 
 # Values
 
 #### Information
 
-Message is for informational purposes 
+Message is for informational purposes
 
 ----
 
 #### Warning
 
-Message is for potential problems 
+Message is for potential problems
 
 ----
 
 #### Error
 
-Message is for errors 
+Message is for errors
 
 ----
 

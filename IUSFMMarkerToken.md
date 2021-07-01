@@ -1,5 +1,5 @@
 # Description
-A token representing a Standard Format marker. Typically this will be a marker defined in the current USFM standard, though custom additions and [MarkerType.Unknown](./MarkerType#Unknown) types are also possible. 
+A token representing a Standard Format marker. Typically this will be a marker defined in the current USFM standard, though custom additions and [MarkerType.Unknown](./MarkerType#Unknown) types are also possible.
 
 # Properties
 
@@ -7,7 +7,7 @@ A token representing a Standard Format marker. Typically this will be a marker d
 
 > [[MarkerType]] **Type**
 
-The type of marker. 
+The type of marker.
 
 NOTE: *This is to simplify processing of the tokens instead of having to look at the Marker property.*
 
@@ -17,7 +17,7 @@ NOTE: *This is to simplify processing of the tokens instead of having to look at
 
 > string **Marker**
 
-Marker of the token (excluding the leading backslash) 
+Marker of the token (excluding the leading backslash)
 
 ----
 
@@ -25,7 +25,7 @@ Marker of the token (excluding the leading backslash)
 
 > IEnumerable<[[IUSFMAttribute]]> **Attributes**
 
-Any attributes associated with this marker 
+Any attributes associated with this marker
 
 ----
 
@@ -33,7 +33,7 @@ Any attributes associated with this marker
 
 > string **Data**
 
-Token data of token. null if not applicable. 
+Token data of token. null if not applicable.
 
 ----
 
@@ -41,7 +41,7 @@ Token data of token. null if not applicable.
 
 > string **EndMarker**
 
-End marker (excluding the leading backslash), null if not applicable 
+End marker (excluding the leading backslash), null if not applicable
 
 ----
 
@@ -49,7 +49,7 @@ End marker (excluding the leading backslash), null if not applicable
 
 > [[IVerseRef]] **VerseRef**
 
-Current verse reference 
+Current verse reference
 
 ----
 
@@ -57,7 +57,7 @@ Current verse reference
 
 > int **VerseOffset**
 
-Character offset of start of token in verse 
+Character offset of start of token in verse
 
 ----
 
@@ -65,7 +65,7 @@ Character offset of start of token in verse
 
 > bool **IsSpecial**
 
-True if the token is part of a special indivisible group of tokens (link, category, or chapter/verse alternate/publishable) 
+True if the token is part of a special indivisible group of tokens (link, category, or chapter/verse alternate/publishable)
 
 ----
 
@@ -73,7 +73,7 @@ True if the token is part of a special indivisible group of tokens (link, catego
 
 > bool **IsFigure**
 
-True if the token is part of a figure. 
+True if the token is part of a figure.
 
 ----
 
@@ -81,7 +81,7 @@ True if the token is part of a figure.
 
 > bool **IsFootnoteOrCrossReference**
 
-True if the token is part of a footnote or cross reference 
+True if the token is part of a footnote or cross reference
 
 ----
 
@@ -89,7 +89,7 @@ True if the token is part of a footnote or cross reference
 
 > bool **IsScripture**
 
-Determines if the token is in Scripture (includes chapter/verse numbers) 
+Determines if the token is in Scripture (includes chapter/verse numbers)
 
 ----
 
@@ -97,7 +97,7 @@ Determines if the token is in Scripture (includes chapter/verse numbers)
 
 > bool **IsMetadata**
 
-Determines if the token is metadata (as opposed to publishable material) 
+Determines if the token is metadata (as opposed to publishable material)
 
 ----
 
@@ -105,7 +105,7 @@ Determines if the token is metadata (as opposed to publishable material)
 
 > bool **IsPublishableVernacular**
 
-Determines if the token is in publishable (not metadata) vernacular material 
+Determines if the token is in publishable (not metadata) vernacular material
 
 ----
 

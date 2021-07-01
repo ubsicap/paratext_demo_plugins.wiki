@@ -9,7 +9,7 @@ NOTE: *Since this is a snapshot, the properties on this object will not be updat
 
 > [[IProject]] **Project**
 
-The Paratext project associated with the child window 
+The Paratext project associated with the child window
 
 ----
 
@@ -17,7 +17,7 @@ The Paratext project associated with the child window
 
 > [[IVerseRef]] **VerseRef**
 
-The verse reference selected for the child window 
+The verse reference selected for the child window
 
 ----
 
@@ -25,7 +25,7 @@ The verse reference selected for the child window
 
 > [[SyncReferenceGroup]] **SyncReferenceGroup**
 
-The reference group to which the child window belongs 
+The reference group to which the child window belongs
 
 ----
 
@@ -33,7 +33,7 @@ The reference group to which the child window belongs
 
 > IReadOnlyList<[[ISelection]]> **Selections**
 
-A list of objects representing the selected data/text inside the child window. The exact number and type(s) of information will vary depending on the type of window. Can be an empty list if there is nothing selected. Can be null if we don't know how to provide meaningful selection information for the child window. 
+A list of objects representing the selected data/text inside the child window. The exact number and type(s) of information will vary depending on the type of window. Can be an empty list if there is nothing selected. Can be null if we don't know how to provide meaningful selection information for the child window.
 
 ----
 

@@ -1,5 +1,5 @@
 # Description
-A source of annotations for a particular project 
+A source of annotations for a particular project
 
 # Properties
 
@@ -7,7 +7,7 @@ A source of annotations for a particular project
 
 > bool **MaintainSelectionsOnWordBoundaries**
 
-Indicates whether selections should stay on word boundaries. That is, if the original selection was on word boundaries then context matching should only return selections on word boundaries. 
+Indicates whether selections should stay on word boundaries. That is, if the original selection was on word boundaries then context matching should only return selections on word boundaries.
 
 NOTE: *true to keep selections on word boundaries*
 
@@ -19,7 +19,7 @@ NOTE: *true to keep selections on word boundaries*
 
 > IReadOnlyList<[[IPluginAnnotation]]> **GetAnnotations**([[IVerseRef]] verseRef, string verseUsfm)
 
-Gets all annotations for the specified reference. 
+Gets all annotations for the specified reference.
 
 Parameter|Description
 ------------ | -------------
@@ -32,7 +32,7 @@ verseUsfm|usfm of verse to annotate
 
 > IReadOnlyList<[[AnnotationStyle]]> **GetStyleInfo**(double zoom)
 
-Gets extra CSS definitions. The style names of the returned objects should correspond to the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName). 
+Gets extra CSS definitions. The style names of the returned objects should correspond to the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName).
 
 Parameter|Description
 ------------ | -------------

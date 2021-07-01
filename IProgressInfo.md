@@ -1,5 +1,5 @@
 # Description
-An object representing a visible progress indicator. 
+An object representing a visible progress indicator.
 
 NOTE: *When a plugin callback includes an [[IProgressInfo]] parameter, the callback will be run in a separate thread.*
 
@@ -9,7 +9,7 @@ NOTE: *When a plugin callback includes an [[IProgressInfo]] parameter, the callb
 
 > bool **CancelRequested**
 
-Gets whether the user has requested to cancel the operation. 
+Gets whether the user has requested to cancel the operation.
 
 NOTE: *If this happens, Paratext may end the thread in which the plugin work is being done after waiting 1 second. So the plugin should check this regularly and respond in a timely fashion if any action is necessary.*
 
@@ -19,7 +19,7 @@ NOTE: *If this happens, Paratext may end the thread in which the plugin work is 
 
 > string **Message**
 
-Sets a (localized) message indicating the current operation. Keep it short! 
+Sets a (localized) message indicating the current operation. Keep it short!
 
 ----
 
@@ -27,9 +27,9 @@ Sets a (localized) message indicating the current operation. Keep it short!
 
 > int **Value**
 
-Gets or sets the current value representing the progress of the task. 
+Gets or sets the current value representing the progress of the task.
 
-NOTE: *If a value is given which is less than the minValue specified in Initialize, the value will be set to that minValue. If a value is given which is greater than the maxValue specified in Initialize, the value will be set to that maxValue. *
+NOTE: *If a value is given which is less than the minValue specified in Initialize, the value will be set to that minValue. If a value is given which is greater than the maxValue specified in Initialize, the value will be set to that maxValue.*
 
 ----
 
@@ -39,7 +39,7 @@ NOTE: *If a value is given which is less than the minValue specified in Initiali
 
 > void **Initialize**(string message, int maxValue, int minValue=0)
 
-Initializes the progress object. Value will be set to minValue . 
+Initializes the progress object. Value will be set to minValue .
 
 Parameter|Description
 ------------ | -------------

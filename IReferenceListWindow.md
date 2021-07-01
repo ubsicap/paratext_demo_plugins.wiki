@@ -1,5 +1,5 @@
 # Description
-Object representing the (one and only) list of references. 
+Object representing the (one and only) list of references.
 
 # Properties
 
@@ -7,7 +7,7 @@ Object representing the (one and only) list of references.
 
 > [[IProject]] **Project**
 
-The project associated with the current list of items, if any. If the list window is not open, this returns null. 
+The project associated with the current list of items, if any. If the list window is not open, this returns null.
 
 ----
 
@@ -15,7 +15,7 @@ The project associated with the current list of items, if any. If the list windo
 
 > IReadOnlyList<[[IReferenceListItem]]> **DisplayedListItems**
 
-Gets the list of items currently displayed in the list window (as sorted and filtered). If the list window is not open, this returns null. 
+Gets the list of items currently displayed in the list window (as sorted and filtered). If the list window is not open, this returns null.
 
 ----
 
@@ -23,7 +23,7 @@ Gets the list of items currently displayed in the list window (as sorted and fil
 
 > IReadOnlyList<[[IReferenceListItem]]> **AllListItems**
 
-Gets the list of all items in the list window (unfiltered, sorted by reference). If the list window is not open, this returns null. 
+Gets the list of all items in the list window (unfiltered, sorted by reference). If the list window is not open, this returns null.
 
 ----
 
@@ -31,7 +31,7 @@ Gets the list of all items in the list window (unfiltered, sorted by reference).
 
 > IReadOnlyList<[[IReferenceListItem]]> **SelectedItems**
 
-Gets all of the currently selected items 
+Gets all of the currently selected items
 
 ----
 
@@ -41,7 +41,7 @@ Gets all of the currently selected items
 
 > bool **IsItemDenied**([[IReferenceListItem]] item)
 
-Returns whether the specified item (i.e. error or warning) has been denied by the user. 
+Returns whether the specified item (i.e. error or warning) has been denied by the user.
 
 ----
 
@@ -49,7 +49,7 @@ Returns whether the specified item (i.e. error or warning) has been denied by th
 
 > void **Load**([[IProject]] project, string description, IReadOnlyList< [[IReferenceListItem]] > items, bool allowDeny=false, Action< [[IProgressInfo]] > rerun=null)
 
-Shows the list window (only one for all of Paratext) if not already shown and populates it with the given list of items. 
+Shows the list window (only one for all of Paratext) if not already shown and populates it with the given list of items.
 
 NOTE: *If the rerun action is invoked and the user subsequently cancels it, the plugin should note that and terminate the work of identifying new list items, but it may still call Load to reload the list with whatever items have been found thus far.*
 

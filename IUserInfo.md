@@ -1,5 +1,5 @@
 # Description
-An object representing information about a user 
+An object representing information about a user
 
 # Properties
 
@@ -7,7 +7,7 @@ An object representing information about a user
 
 > string **Name**
 
-Gets the registration name of the current user or an empty string if there is no registration information 
+Gets the registration name of the current user or an empty string if there is no registration information
 
 ----
 

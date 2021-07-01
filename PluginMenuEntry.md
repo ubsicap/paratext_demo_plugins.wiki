@@ -1,5 +1,5 @@
 # Description
-Represents a menu item that is to be inserted into an existing Paratext child window. 
+Represents a menu item that is to be inserted into an existing Paratext child window.
 
 # Methods
 
