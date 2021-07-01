@@ -1,3 +1,5 @@
+# Description
+Interface for plugins that run when Paratext is first starting up (before the Main Window is shown).
 
 # Properties
 
