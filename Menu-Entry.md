@@ -3,7 +3,7 @@ There are three places where a plugin can insert menu entries:
 * In the tab menu for a project
 * In the tab menu for the parent window for the plugin
 
-There are two concrete classes that are used to define menu entries for plugins for the first two cases:
+There are two concrete classes that are used to define menu entries for plugins for the first two cases where programmers can decide where to place the menu entry:
 * [[PluginMenuEntry]], which is used for plugins that implement the [[IParatextStandalonePlugin]] interface.
 * [[WindowPluginMenuEntry]], which is used for plugins that implement the [[IParatextWindowPlugin]] interface.
 
@@ -17,6 +17,8 @@ The action has slightly different parameters for the two classes:
 * The action for the [[PluginMenuEntry]] class specifies an [[IPluginHost]]
 * The action for the [[WindowPluginMenuEntry]]  class specifies an [[IWindowPluginHost]]
 The [[IWindowPluginHost]] is derived from [[IPluginHost]] and adds the `ShowEmbeddedUi` method.
+
+[[PluginAnnotationMenuEntry]] is used for plugins that implement the [[IParatextScrTextAnnotationPlugin]] interface. The menu entry will always display in the view section of a project so the constructor does not take a location like the constructors of the other two plugin menu entry classes do.
 
 For the plugin to create its own menu in the parent window, it should use a `MenuStrip` and `ToolStripMenuItem` to construct a menu hierarchy.
 It then calls `Controls.Add` to add the `MenuStrip` to the plugin control.

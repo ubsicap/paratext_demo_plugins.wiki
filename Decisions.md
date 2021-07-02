@@ -1,21 +1,10 @@
-The developer of a plugin for Paratext needs to make several decisions.
-The first is when the plugin should be run.
-The options are:
-* When Paratext starts up
-* When the main window for a project opens
-* When "Checks" are run
-* Only when a menu entry is clicked
-* When [[annotations|Annotate Scripture Text]] are needed for highlighting Scripture text
+Depending on what the developer needs, they will need to implement one or more of the following interfaces:
 
-The next decision is what will hold the UI for the plugin:
-* Paratext
-* The plugin
-
-The plugin will provide a class that Paratext will use to interact with the plugin.
-Depending on the decisions above, that class will be derived from one of several interface classes as shown in the next table.
-
-| | Paratext | Plugin |
-| --- | --- | --- |
-| Startup | ? | [[IParatextStartupAutomaticPlugin]]  |
-|  Main Window Opens | [[IParatextMainWindowAutomaticPlugin]] | ? |
-| Only menu | [[IParatextWindowPlugin]] | [[IParatextStandalonePlugin]] |
+|             Plugin                    |                     Description
+----------------------------------------|-------------------------------------------------------
+|[[IParatextStartupAutomaticPlugin]]    | Interface for plugins that run when Paratext is first starting up (before the Main Window is shown).
+|[[IParatextMainWindowAutomaticPlugin]] | Interface for plugins that run when the main window is first shown.
+|[[IParatextWindowPlugin]]              | Interface for plugins that run when a menu item is clicked and want to create an embedded Paratext child window when clicked.
+|[[IParatextStandalonePlugin]]          | Interface for plugins that run when a menu item is clicked and that have no UI or have stand-alone UI (not embedded in Paratext's windowing framework).
+|[[IParatextScrTextAnnotationPlugin]]   | Interface for plugins that want to create annotations to show in the Scripture text child window.
+----

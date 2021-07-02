@@ -18,13 +18,10 @@ At this time, the control can add handlers for the following events from the par
 
 The plugin can also populate the control with its contents.
 
-The initialization sequence looks like:
-| Plugin | | Control | | Paratext |
-| --- | --- | --- | --- | --- |
-| Clicked() | <-- | <-- | <-- | On menu click |
-| | --> | new | | |
-|  | --> | --> | --> | ShowEmbeddedUi(control) |
-| | | OnAddedToParent() | <-- | |
-| | | | --> | add event handlers |
+* First, the user clicks the menu in Paratext. Paratext calls the Clicked() method in the plugin.
+* Next, in the Clicked() method the plugin can create a new instance of the control that will be embedded into Paratext.
+* The plugin will call ShowEmbeddedUI(control) in Paratext to add the created control to Paratext.
+* Then, Paratext will call the OnAddedToParent() method on the control.
+* Finally, OnAddedToParent() can subscribe to events on the owning Paratext child window.
 
 After initialization, Paratext interacts with the plugin through the event handlers.
