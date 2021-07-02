@@ -1,6 +1,38 @@
 # Description
 Object representing the (one and only) list of references.
 
+# Events
+
+#### ListChanged
+
+> Action **ListChanged**
+
+Raised when the list changes.
+
+NOTE: *DisplayedListItems*
+
+----
+
+#### SelectedItemChanged
+
+> Action **SelectedItemChanged**
+
+Raised when the selected item(s) changes.
+
+NOTE: *DisplayedListItems*
+
+----
+
+#### ItemDoubleClicked
+
+> [[ItemDoubleClickedHandler]] **ItemDoubleClicked**
+
+Raised when an item is double-clicked.
+
+NOTE: *DisplayedListItems*
+
+----
+
 # Properties
 
 #### Project

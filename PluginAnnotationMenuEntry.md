@@ -1,6 +1,16 @@
 # Description
 Represents a menu item that is to be inserted into an existing Paratext child window.
 
+# Events
+
+#### LocalizedTextNeeded
+
+> [[LocalizeTextHandler]] **LocalizedTextNeeded**
+
+Fired when localized text is needed in a specific locale
+
+----
+
 # Properties
 
 #### GetSource

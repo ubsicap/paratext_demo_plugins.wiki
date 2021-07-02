@@ -1,6 +1,16 @@
 # Description
 An object containing various settings set by the current user
 
+# Events
+
+#### UiLocaleChanged
+
+> [[UiLocaleChangedHandler]] **UiLocaleChanged**
+
+Raised when the Paratext UI locale is changed.
+
+----
+
 # Properties
 
 #### UiLocale

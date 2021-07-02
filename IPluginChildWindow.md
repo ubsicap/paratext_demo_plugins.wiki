@@ -1,6 +1,48 @@
 # Description
 Represents the window owning an embedded control. Paratext creates one of these at the request of a plugin when [IWindowPluginHost.ShowEmbeddedUi](./IWindowPluginHost#ShowEmbeddedUi)<T> is called.
 
+# Events
+
+#### VerseRefChanged
+
+> [[ChildWindowReferenceChangedHandler]] **VerseRefChanged**
+
+Raised when the Scripture reference is changed.
+
+----
+
+#### WindowClosing
+
+> [[ChildWindowClosingHandler]] **WindowClosing**
+
+Raised when preparing to close.
+
+----
+
+#### SaveRequested
+
+> [[SaveRequestedHandler]] **SaveRequested**
+
+Raised when the user requests a save.
+
+----
+
+#### ProjectChanged
+
+> [[ProjectChangedHandler]] **ProjectChanged**
+
+Raised when the user changes the project for this window. Unless AllowUserToChangeProject is false, the plugin should handle this event.
+
+----
+
+#### MegaMenuShowing
+
+> [[MegaMenuShowingHandler]] **MegaMenuShowing**
+
+Raised when the mega menu for this window is about to be shown.
+
+----
+
 # Properties
 
 #### AllowUserToChangeProject

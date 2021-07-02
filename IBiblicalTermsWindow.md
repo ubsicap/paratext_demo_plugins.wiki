@@ -1,6 +1,18 @@
 # Description
 Object representing the (one and only) Biblical Terms tool window.
 
+# Events
+
+#### SelectedItemChanged
+
+> Action **SelectedItemChanged**
+
+Raised when the selected item(s) changes.
+
+NOTE: *SelectedItems*
+
+----
+
 # Properties
 
 #### SelectedItems

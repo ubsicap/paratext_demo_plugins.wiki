@@ -1,6 +1,34 @@
 # Description
 A Paratext project
 
+# Events
+
+#### ScriptureDataChanged
+
+> [[ScriptureDataChangedHandler]] **ScriptureDataChanged**
+
+Raised when the Project's Scripture content is changed.
+
+NOTE: *The book number will be zero if the content of multiple books changed. The chapter number will be zero if the content of multiple chapters changed.*
+
+----
+
+#### ProjectDataChanged
+
+> [[ProjectDataChangedHandler]] **ProjectDataChanged**
+
+Raised when a Project setting or other data is changed.
+
+----
+
+#### ProjectDeleted
+
+> Action **ProjectDeleted**
+
+Raised when the project is deleted
+
+----
+
 # Properties
 
 #### ID

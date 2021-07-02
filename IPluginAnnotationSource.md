@@ -1,6 +1,16 @@
 # Description
 A source of annotations for a particular project
 
+# Events
+
+#### AnnotationsChanged
+
+> EventHandler **AnnotationsChanged**
+
+Raised when annotations are changed.
+
+----
+
 # Properties
 
 #### MaintainSelectionsOnWordBoundaries

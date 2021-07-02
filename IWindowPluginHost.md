@@ -1,6 +1,34 @@
 # Description
 Plugin host for plugins that need to show embedded Paratext child windows
 
+# Events
+
+#### ShuttingDown
+
+> CancelEventHandler **ShuttingDown**
+
+Raised when Paratext starts shutting down
+
+----
+
+#### VerseRefChanged
+
+> [[ReferenceChangedHandler]] **VerseRefChanged**
+
+Raised when the Scripture reference is changed.
+
+----
+
+#### ActiveWindowSelectionChanged
+
+> [[WindowSelectionChangedHandler]] **ActiveWindowSelectionChanged**
+
+Raised when the active window and/or the selection in that window is changed
+
+NOTE: *Note that the currentSelections is passed for convenience; it is always the same object as returned by the [IParatextChildState.Selections](./IParatextChildState#Selections) property of the ActiveWindowState*
+
+----
+
 # Properties
 
 #### ApplicationName
