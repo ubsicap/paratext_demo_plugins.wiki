@@ -13,11 +13,3 @@ When clicked, Paratext will call the rerun method which the plugin can use to re
 The rerun method receives an [[IProgressInfo]] that the plugin can use to indicate progress if the rerun method is anticipated to take a long time to execute.
 
 The items in the list implement the [[IReferenceListItem]] interface.
-The members of `IReferenceListItem` are:
-* [[SelectedText|IReferenceListItem#SelectedText]] which specifies the beginning and ending verse reference and an offset into the verse of the items of concern
-* [[Message|IReferenceListItem#Message]] which is a textual description of the concern, for example "Should 'coode' be replaced with 'code'?"
-* [[MessageId|IReferenceListItem#MessageId]] which is a unique identifier of the kind of message, for example "Spelling error"
-* [[Severity|IReferenceListItem#Severity]] which is one of:
-  * [[Information|SeverityLevel#Information]]
-  * [[Warning|SeverityLevel#Warning]]
-  * [[Error|SeverityLevel#Error]]
