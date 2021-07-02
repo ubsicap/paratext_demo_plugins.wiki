@@ -7,7 +7,7 @@ Parameter|Description
 ------------ | -------------
 sender|The plugin host
 newReference|The new reference the reference group is now set to
-group|THe reference group that changed reference
+group|The reference group that changed reference
 
 ----
 
