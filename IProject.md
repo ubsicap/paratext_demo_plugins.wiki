@@ -131,6 +131,22 @@ NOTE: *This includes any that are defined in the project plus any others defined
 
 ----
 
+#### ScriptureMarkerInformation
+
+> IReadOnlyList<[[IMarkerInfo]]> **ScriptureMarkerInformation**
+
+Gets information about all the markers defined for Scripture books in this project. 
+
+----
+
+#### FrontBackMarkerInformation
+
+> IReadOnlyList<[[IMarkerInfo]]> **FrontBackMarkerInformation**
+
+Gets information about all the markers defined for front and back matter in this project. 
+
+----
+
 #### USFMVersion
 
 > [[USFMVersion]] **USFMVersion**
@@ -250,6 +266,19 @@ chapterNum|The chapter number. Zero to get the whole book
 > TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
 Gets a text reader that the plugin can use to read project-specific data. The plugin is responsible for closing the reader.
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+dataIdentifier|string identifying the data (e.g. a filename)
+
+----
+
+#### GetPluginDataModifiedTime
+
+> DateTime **GetPluginDataModifiedTime**([[IPluginObject]] obj, string dataIdentifier)
+
+Gets the date/time when the specified project-specific data was last modified. 
 
 Parameter|Description
 ------------ | -------------

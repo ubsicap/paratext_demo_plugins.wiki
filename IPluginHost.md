@@ -130,6 +130,19 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 ----
 
+#### GetPluginDataModifiedTime
+
+> DateTime **GetPluginDataModifiedTime**([[IPluginObject]] obj, string dataIdentifier)
+
+Gets the date/time when the specified project-agnostic data was last modified. 
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+dataIdentifier|string identifying the data (e.g. a filename)
+
+----
+
 #### DeletePluginData
 
 > void **DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
@@ -148,6 +161,18 @@ dataIdentifier|string identifying the data (e.g. a filename)
 > void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, [[SyncReferenceGroup]] group)
 
 Sets the Scripture reference for the specified synchronized reference group (i.e., a "scroll group" in Paratext).
+
+----
+
+#### GetStandardVersification
+
+> [[IVersification]] **GetStandardVersification**([[StandardScrVersType]] type)
+
+Gets the requested standard versification. 
+
+Parameter|Description
+------------ | -------------
+ParatextPluginException|type  is [[StandardScrVersType.Unknown|StandardScrVersType#Unknown]]
 
 ----
 

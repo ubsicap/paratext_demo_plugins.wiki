@@ -77,4 +77,16 @@ NOTE: *In the (unusual) case where a verse reference represents multiple verses 
 
 ----
 
+#### IsExcluded
+
+> bool **IsExcluded**(int bbbcccvvv)
+
+Gets whether the specified verse is excluded in the versification. 
+
+Parameter|Description
+------------ | -------------
+bbbcccvvv|An integer representing a verse reference, with 3 digits for the book, 3 digits for the chapter, and 3 digits for the verse.
+
+----
+
 *This page is auto-generated. User edits will be lost when regenerated.*
