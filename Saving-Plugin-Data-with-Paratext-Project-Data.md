@@ -12,11 +12,9 @@ The plugin is responsible to ask the user if they want to save any changes.
 
 The [[IProject]] has a `GetPluginData` method that is used to read previously saved data.
 The [[IProject]] has a `PutPluginData` method that is used to save data.
+The [[IProject]] has a `GetPluginDataModifiedTime` method that can be used to check the last time a particular item of plugin data was last changed (which could have happened either by running the plugin locally or as a result of getting new data using Send/Receive).
 
-The plugin should save its data in XML format.
-It should also keep the line breaks in meaningful locations.
-This makes it easier for the Send/Receive process to resolve merge issues.
-This process keeps and discards differences on a line basis.
-If there is a collision on a line, the merged output will have both lines.
+For plugin data savedin XML format, the plugin can implement 'MergeDataInfo' to return information that tells Paratext how to handle Send/Receive conflicts (when more than one user changes the plugin data).
+For non-XML data, the Send/Receive process keeps and discards differences on a line-by-line basis. If there is a collision on a line, the merged output will have both lines.
 
-The plugin should use the [[Write Lock]] to make sure it coordinates changes with Paratext.
+In order to save, the plugin must use a [[Write Lock]] to make sure it coordinates changes with Paratext. By getting the lock before _reading_ the data, the plugin can ensure that it is notified if Paratext requests the lock when the data is about to be changed (as part of a Send/Receive). 
