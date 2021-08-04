@@ -18,5 +18,6 @@ To help plugin developers get started, we've included some helpful material:
 * How to [[be notified when a selection changes|Notification of Selection Changes]]
 * How to [[access project notes|Project Notes]]
 * How to [[make an entry in the Paratext log|Paratext Log]]
+* About [[verse references and versifications|About Verse References and Versification]]
 
 See also some [[Reference Plugins]] that show examples of how to do the above.
