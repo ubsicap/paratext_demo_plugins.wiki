@@ -5,6 +5,7 @@ To help plugin developers get started, we've included some helpful material:
 * [[Full API documentation]]
 * [[Decisions]] the plugin developer needs to make
 * How to [[build a plugin|Building a plugin]]
+* How to [[debug a plugin|Debugging a plugin]]
 * How to specify a [[menu entry]]
 * How to [[get user and project information|Getting Information from Paratext]] from Paratext
 * How to [[read Scripture data|Reading Scripture]] from Paratext
