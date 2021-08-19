@@ -19,7 +19,3 @@ The action has slightly different parameters for the two classes:
 The [[IWindowPluginHost]] is derived from [[IPluginHost]] and adds the `ShowEmbeddedUi` method.
 
 [[PluginAnnotationMenuEntry]] is used for plugins that implement the [[IParatextScrTextAnnotationPlugin]] interface. The menu entry will always display in the view section of a project so the constructor does not take a location like the constructors of the other two plugin menu entry classes do.
-
-For the plugin to create its own menu in the parent window, it should use a `MenuStrip` and `ToolStripMenuItem` to construct a menu hierarchy.
-It then calls `Controls.Add` to add the `MenuStrip` to the plugin control.
-Paratext will see the `MenuStrip` and create the menu for the plugin control. 
