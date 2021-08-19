@@ -24,4 +24,8 @@ The plugin can also populate the control with its contents.
 * Then, Paratext will call the OnAddedToParent() method on the control.
 * Finally, OnAddedToParent() can subscribe to events on the owning Paratext child window.
 
+For the plugin to create its own menu in the parent window, it should use a `MenuStrip` and `ToolStripMenuItem` to construct a menu hierarchy.
+It then calls `Controls.Add` to add the `MenuStrip` to the plugin control.
+Paratext will see the `MenuStrip` and create the menu for the plugin control.
+
 After initialization, Paratext interacts with the plugin through the event handlers.
