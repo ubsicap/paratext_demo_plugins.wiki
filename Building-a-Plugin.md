@@ -16,7 +16,7 @@ If you want the .dll and .pdb files to be automatically copied over then do the 
 * In the Post-build event command line textbox paste:
   * xcopy "$(TargetPath)" "%ParatextInstallDir%\plugins\$(ProjectName)\*.ptxplg" /y /i
     * This will automatically copy the .dll file
-  * xcopy "$(TargetDir)$(TargetName).pdb" "%ParatextInstallDir%\plugins\$(ProjectName)" /y /i
+  * xcopy "$(TargetDir)$(TargetName).pdb" "%ParatextInstallDir%\plugins\$(ProjectName)\" /y /i
     * This will automatically copy the .pdb file. The .pdb file is only necessary for debugging.
 * Note: there will need to be one copy per .dll file and .pdb file needed by the plugin. Any supporting .dll files (that do not contain a plugin) should be copied over as normal .dll files and not be renamed with a .ptxplg extension. 
 * Note: If ParatextInstallDir points to a location that is protected by UAC (such as the default install location in Program Files), copying in a post-build step will fail unless you are running the build environment with elevated privileges. If you do not want to run the build environment using elevated privileges, you can copy the files manually after building or create a program to request elevated privileges and copy the files, and then run that program in the post-build step.
