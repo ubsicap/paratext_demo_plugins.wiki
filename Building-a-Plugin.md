@@ -4,8 +4,8 @@ The platform target should be "Any CPU" or x64.
 The Visual Studio project for building the plugin must include the Assembly for `PluginInterfaces` as a reference.
 The project must include the Assembly for `EmbeddedUiPluginInterfaces` as a reference if it is using one of the interface classes that displays data in a Paratext window.
 The assemblies can be found in the NuGet manager. Below are links to the assemblies:
-* [PluginInterfaces](https://www.nuget.org/packages/ParatextEmbeddedUiPluginInterfaces/1.0.0-beta?_src=template)
-* [EmbeddedUIPluginInterfaces](https://www.nuget.org/packages/ParatextPluginInterfaces/1.0.0-beta?_src=template)
+* [PluginInterfaces](https://www.nuget.org/packages/ParatextPluginInterfaces)
+* [EmbeddedUIPluginInterfaces](https://www.nuget.org/packages/ParatextEmbeddedUiPluginInterfaces)
 
 After building a project to generate the plugin, it is necessary to copy the .dll file (and .pdb file if you are interested in debugging) to a folder for that plugin under the `plugins` folder for the Paratext installation. Any .dll file(s) containing a plugin (i.e., an implementation of IParatext___Plugin), must be renamed to use the .ptxplg file extension in order to be recognized by Paratext. Paratext must not be running when doing these copies.
 
