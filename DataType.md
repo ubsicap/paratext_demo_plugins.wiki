@@ -3,9 +3,21 @@ Type of data associated with a permission
 
 # Values
 
+#### ParallelPassageStatus
+
+Permission for the ability to approve Parallel Passage status
+
+----
+
 #### PluginData
 
 Permission for the ability to edit data from a plugin for a project
+
+----
+
+#### ProjectProgress
+
+Permission for the ability to update Project Progress
 
 ----
 
@@ -24,18 +36,6 @@ Permission for the ability to edit the biblical term renderings
 #### TermsList
 
 Permission for the ability to edit the Project Biblical Terms list
-
-----
-
-#### ParallelPassageStatus
-
-Permission for the ability to approve Parallel Passage status
-
-----
-
-#### ProjectProgress
-
-Permission for the ability to update Project Progress
 
 ----
 

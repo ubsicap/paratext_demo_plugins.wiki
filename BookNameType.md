@@ -9,9 +9,9 @@ The abbreviation form
 
 ----
 
-#### ShortName
+#### CrossReferencesForm
 
-The abbreviation form
+The form of book names used when formatting cross references (\xt)
 
 ----
 
@@ -21,15 +21,15 @@ The abbreviation form
 
 ----
 
-#### CrossReferencesForm
-
-The form of book names used when formatting cross references (\xt)
-
-----
-
 #### ParallelPassagesForm
 
 The form of book names used when formatting parallel passage references, figures, etc. (\r, \mr, \sr, \rq, \ior, \fig)
+
+----
+
+#### ShortName
+
+The abbreviation form
 
 ----
 

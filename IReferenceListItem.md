@@ -3,6 +3,22 @@ Object representing a list item in the [[IReferenceListWindow]]
 
 # Properties
 
+#### AfterContext
+
+> string **AfterContext**
+
+The raw USFM text following the SelectedText (typically the remainder of the verse represented by VerseRefEnd).
+
+----
+
+#### BeforeContext
+
+> string **BeforeContext**
+
+The raw USFM text preceding the SelectedText (typically the entirety of the verse represented by VerseRefStart up to Offset).
+
+----
+
 #### Message
 
 > string **Message**
@@ -21,27 +37,11 @@ NOTE: *If the Message is not null and the Severity is not [SeverityLevel.Informa
 
 ----
 
-#### Severity
+#### Offset
 
-> [[SeverityLevel]] **Severity**
+> int **Offset**
 
-An indicator of the severity of the item.
-
-----
-
-#### VerseRefStart
-
-> [[IVerseRef]] **VerseRefStart**
-
-The verse where the selection starts.
-
-----
-
-#### VerseRefEnd
-
-> [[IVerseRef]] **VerseRefEnd**
-
-The verse where the selection ends.
+The character offset (in the raw USFM data) starting from the point before the \v (i.e., the slash is the 0th character).
 
 ----
 
@@ -53,27 +53,27 @@ The selected text represented by this object. Can be an empty string (representi
 
 ----
 
-#### Offset
+#### Severity
 
-> int **Offset**
+> [[SeverityLevel]] **Severity**
 
-The character offset (in the raw USFM data) starting from the point before the \v (i.e., the slash is the 0th character).
-
-----
-
-#### BeforeContext
-
-> string **BeforeContext**
-
-The raw USFM text preceding the SelectedText (typically the entirety of the verse represented by VerseRefStart up to Offset).
+An indicator of the severity of the item.
 
 ----
 
-#### AfterContext
+#### VerseRefEnd
 
-> string **AfterContext**
+> [[IVerseRef]] **VerseRefEnd**
 
-The raw USFM text following the SelectedText (typically the remainder of the verse represented by VerseRefEnd).
+The verse where the selection ends.
+
+----
+
+#### VerseRefStart
+
+> [[IVerseRef]] **VerseRefStart**
+
+The verse where the selection starts.
 
 ----
 

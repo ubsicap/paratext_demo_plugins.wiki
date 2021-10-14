@@ -3,9 +3,9 @@ Types of standard (base) versifications
 
 # Values
 
-#### Unknown
+#### English
 
-Unknown
+English
 
 ----
 
@@ -15,21 +15,9 @@ Original
 
 ----
 
-#### Septuagint
+#### RussianOrthodox
 
-Septuagint
-
-----
-
-#### Vulgate
-
-Vulgate
-
-----
-
-#### English
-
-English
+Russian Orthodox
 
 ----
 
@@ -39,9 +27,21 @@ Russian Protestant
 
 ----
 
-#### RussianOrthodox
+#### Septuagint
 
-Russian Orthodox
+Septuagint
+
+----
+
+#### Unknown
+
+Unknown
+
+----
+
+#### Vulgate
+
+Vulgate
 
 ----
 

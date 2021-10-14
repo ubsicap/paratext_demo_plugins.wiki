@@ -3,19 +3,19 @@ An object representing a language definition
 
 # Properties
 
-#### Id
-
-> string **Id**
-
-Gets the IETF BCP-47 language tag.
-
-----
-
 #### Font
 
 > [[IFont]] **Font**
 
 Gets the default font.
+
+----
+
+#### Id
+
+> string **Id**
+
+Gets the IETF BCP-47 language tag.
 
 ----
 

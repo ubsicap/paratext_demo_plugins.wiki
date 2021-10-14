@@ -3,6 +3,22 @@ An instance of a verse reference. Most often, this is a single verse, but it can
 
 # Properties
 
+#### AllVerses
+
+> IReadOnlyList<[[IVerseRef]]> **AllVerses**
+
+If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] object for each verse number represented. Otherwise, it gets a single [[IVerseRef]] object which is identical to this object.
+
+----
+
+#### BBBCCCVVV
+
+> int **BBBCCCVVV**
+
+An integer representing the first verse of this reference, with 3 digits for the book, 3 digits for the chapter, and 3 digits for the verse.
+
+----
+
 #### BookCode
 
 > string **BookCode**
@@ -29,30 +45,6 @@ NOTE: *A verse reference cannot represent a range that crosses a chapter break.*
 
 ----
 
-#### VerseNum
-
-> int **VerseNum**
-
-The verse number. If RepresentsMultipleVerses is true, this is the number of the first verse.
-
-----
-
-#### BBBCCCVVV
-
-> int **BBBCCCVVV**
-
-An integer representing the first verse of this reference, with 3 digits for the book, 3 digits for the chapter, and 3 digits for the verse.
-
-----
-
-#### Versification
-
-> [[IVersification]] **Versification**
-
-The versification system to which this reference pertains.
-
-----
-
 #### RepresentsMultipleVerses
 
 > bool **RepresentsMultipleVerses**
@@ -61,11 +53,19 @@ Gets whether this reference is a bridge (range, specified with a dash) or list (
 
 ----
 
-#### AllVerses
+#### VerseNum
 
-> IReadOnlyList<[[IVerseRef]]> **AllVerses**
+> int **VerseNum**
 
-If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] object for each verse number represented. Otherwise, it gets a single [[IVerseRef]] object which is identical to this object.
+The verse number. If RepresentsMultipleVerses is true, this is the number of the first verse.
+
+----
+
+#### Versification
+
+> [[IVersification]] **Versification**
+
+The versification system to which this reference pertains.
 
 ----
 
@@ -85,33 +85,13 @@ ParatextPluginException|newVersification  is null or is an an implementation of 
 
 ----
 
-#### GetPreviousVerse
+#### GetNextBook
 
-> [[IVerseRef]] **GetPreviousVerse**([[IProject]] project)
+> [[IVerseRef]] **GetNextBook**([[IProject]] project)
 
-Gets the previous verse as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous verse.
+Gets the next book as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next book.
 
-NOTE: *If this verse is at 1:1, this returns a reference representing the book introduction (i.e., any material before v. 1 of chapter 1) if you are at verse 1:1*
-
-----
-
-#### GetNextVerse
-
-> [[IVerseRef]] **GetNextVerse**([[IProject]] project)
-
-Gets the next verse as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next verse.
-
-NOTE: *If this verse is at the end of a book, this returns a reference representing the book introduction (1:0) of the following book.*
-
-----
-
-#### GetPreviousChapter
-
-> [[IVerseRef]] **GetPreviousChapter**([[IProject]] project)
-
-Gets the previous chapter as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous chapter.
-
-NOTE: *Verse number will be verse one.*
+NOTE: *Chapter number will be one and verse number will be zero.*
 
 ----
 
@@ -125,6 +105,16 @@ NOTE: *Verse number will be verse one unless it moves to the following book - in
 
 ----
 
+#### GetNextVerse
+
+> [[IVerseRef]] **GetNextVerse**([[IProject]] project)
+
+Gets the next verse as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next verse.
+
+NOTE: *If this verse is at the end of a book, this returns a reference representing the book introduction (1:0) of the following book.*
+
+----
+
 #### GetPreviousBook
 
 > [[IVerseRef]] **GetPreviousBook**([[IProject]] project)
@@ -135,13 +125,23 @@ NOTE: *Chapter and verse number will both be one.*
 
 ----
 
-#### GetNextBook
+#### GetPreviousChapter
 
-> [[IVerseRef]] **GetNextBook**([[IProject]] project)
+> [[IVerseRef]] **GetPreviousChapter**([[IProject]] project)
 
-Gets the next book as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no next book.
+Gets the previous chapter as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous chapter.
 
-NOTE: *Chapter number will be one and verse number will be zero.*
+NOTE: *Verse number will be verse one.*
+
+----
+
+#### GetPreviousVerse
+
+> [[IVerseRef]] **GetPreviousVerse**([[IProject]] project)
+
+Gets the previous verse as defined in the versification of this verse reference skipping over any books not available in the specified project. Returns null if there is no previous verse.
+
+NOTE: *If this verse is at 1:1, this returns a reference representing the book introduction (i.e., any material before v. 1 of chapter 1) if you are at verse 1:1*
 
 ----
 

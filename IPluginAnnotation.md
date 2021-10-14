@@ -3,6 +3,22 @@ An object representing an annotation shown in the scripture text
 
 # Properties
 
+#### Icon
+
+> string **Icon**
+
+The file path to an image to display before annotation. Path can be relative to the plugin folder. Null for none.
+
+----
+
+#### IconToolTipText
+
+> string **IconToolTipText**
+
+The text to display as a tooltip when hovering over the icon.
+
+----
+
 #### ScriptureSelection
 
 > [[IScriptureTextSelection]] **ScriptureSelection**
@@ -18,22 +34,6 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 > string **StyleName**
 
 [[Style]] of the annotation (e.g. error, warning, keyword, comment). This must match the name specified in [AnnotationStyle.Name](./AnnotationStyle#Name).
-
-----
-
-#### Icon
-
-> string **Icon**
-
-The file path to an image to display before annotation. Path can be relative to the plugin folder. Null for none.
-
-----
-
-#### IconToolTipText
-
-> string **IconToolTipText**
-
-The text to display as a tooltip when hovering over the icon.
 
 ----
 

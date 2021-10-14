@@ -3,14 +3,6 @@ An object representing a (possibly nested) level of quotation marks
 
 # Properties
 
-#### Opener
-
-> string **Opener**
-
-The characters used to mark the start of a quotation
-
-----
-
 #### Closer
 
 > string **Closer**
@@ -24,6 +16,14 @@ The characters used to mark the end of a quotation
 > string **Continuer**
 
 The characters used to mark places where the quotation continues when crossing paragraphs
+
+----
+
+#### Opener
+
+> string **Opener**
+
+The characters used to mark the start of a quotation
 
 ----
 

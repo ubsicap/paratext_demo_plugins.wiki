@@ -3,6 +3,16 @@ Object representing the (one and only) list of references.
 
 # Events
 
+#### ItemDoubleClicked
+
+> [[ItemDoubleClickedHandler]] **ItemDoubleClicked**
+
+Raised when an item is double-clicked.
+
+NOTE: *DisplayedListItems*
+
+----
+
 #### ListChanged
 
 > Action **ListChanged**
@@ -23,23 +33,13 @@ NOTE: *DisplayedListItems*
 
 ----
 
-#### ItemDoubleClicked
-
-> [[ItemDoubleClickedHandler]] **ItemDoubleClicked**
-
-Raised when an item is double-clicked.
-
-NOTE: *DisplayedListItems*
-
-----
-
 # Properties
 
-#### Project
+#### AllListItems
 
-> [[IProject]] **Project**
+> IReadOnlyList<[[IReferenceListItem]]> **AllListItems**
 
-The project associated with the current list of items, if any. If the list window is not open, this returns null.
+Gets the list of all items in the list window (unfiltered, sorted by reference). If the list window is not open, this returns null.
 
 ----
 
@@ -51,11 +51,11 @@ Gets the list of items currently displayed in the list window (as sorted and fil
 
 ----
 
-#### AllListItems
+#### Project
 
-> IReadOnlyList<[[IReferenceListItem]]> **AllListItems**
+> [[IProject]] **Project**
 
-Gets the list of all items in the list window (unfiltered, sorted by reference). If the list window is not open, this returns null.
+The project associated with the current list of items, if any. If the list window is not open, this returns null.
 
 ----
 

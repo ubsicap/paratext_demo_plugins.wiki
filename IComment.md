@@ -3,11 +3,11 @@ An object representing a comment in a project note
 
 # Properties
 
-#### Contents
+#### AssignedUser
 
-> IReadOnlyList<[[CommentParagraph]]> **Contents**
+> [[IUserInfo]] **AssignedUser**
 
-The list of paragraphs making up the contents of this comment.
+User to whom a comment is/was assigned.
 
 ----
 
@@ -16,6 +16,14 @@ The list of paragraphs making up the contents of this comment.
 > [[IUserInfo]] **Author**
 
 User who authored this comment
+
+----
+
+#### Contents
+
+> IReadOnlyList<[[CommentParagraph]]> **Contents**
+
+The list of paragraphs making up the contents of this comment.
 
 ----
 
@@ -32,14 +40,6 @@ Date/time this comment was created
 > [[ILanguage]] **Language**
 
 The language used in the comment (except where specified explicitly in a FormattedString).
-
-----
-
-#### AssignedUser
-
-> [[IUserInfo]] **AssignedUser**
-
-User to whom a comment is/was assigned.
 
 ----
 

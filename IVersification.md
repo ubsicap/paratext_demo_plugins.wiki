@@ -5,14 +5,6 @@ NOTE: *Plugins typically will not need to implement own version of [[IVersificat
 
 # Properties
 
-#### Type
-
-> [[StandardScrVersType]] **Type**
-
-The standard system used as the basis of this versification. IsCustomized
-
-----
-
 #### IsCustomized
 
 > bool **IsCustomized**
@@ -23,21 +15,23 @@ NOTE: *If the Type is [StandardScrVersType.Unknown](./StandardScrVersType#Unknow
 
 ----
 
-# Methods
+#### Type
 
-#### GetLastVerse
+> [[StandardScrVersType]] **Type**
 
-> int **GetLastVerse**(int book, int chapter)
-
-Gets the last verse for the specified book and chapter
+The standard system used as the basis of this versification. IsCustomized
 
 ----
 
-#### GetLastChapter
+# Methods
 
-> int **GetLastChapter**(int bookNum)
+#### ChangeVersification
 
-Gets the last chapter for the specified book
+> [[IVerseRef]] **ChangeVersification**([[IVerseRef]] verseRef)
+
+Gets a new [[IVerseRef]] object representing the given verse reference mapped into this versification. [IVerseRef.ChangeVersification](./IVerseRef#ChangeVersification)
+
+NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to this versification, the object returned will be undefined. To be safe, check [IVerseRef.RepresentsMultipleVerses](./IVerseRef#RepresentsMultipleVerses) and call this method individually for each reference returned by [IVerseRef.AllVerses](./IVerseRef#AllVerses).*
 
 ----
 
@@ -67,13 +61,19 @@ refStr|The reference format string in the standard reference format (bookCode ch
 
 ----
 
-#### ChangeVersification
+#### GetLastChapter
 
-> [[IVerseRef]] **ChangeVersification**([[IVerseRef]] verseRef)
+> int **GetLastChapter**(int bookNum)
 
-Gets a new [[IVerseRef]] object representing the given verse reference mapped into this versification. [IVerseRef.ChangeVersification](./IVerseRef#ChangeVersification)
+Gets the last chapter for the specified book
 
-NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to this versification, the object returned will be undefined. To be safe, check [IVerseRef.RepresentsMultipleVerses](./IVerseRef#RepresentsMultipleVerses) and call this method individually for each reference returned by [IVerseRef.AllVerses](./IVerseRef#AllVerses).*
+----
+
+#### GetLastVerse
+
+> int **GetLastVerse**(int book, int chapter)
+
+Gets the last verse for the specified book and chapter
 
 ----
 
@@ -81,7 +81,7 @@ NOTE: *In the (unusual) case where a verse reference represents multiple verses 
 
 > bool **IsExcluded**(int bbbcccvvv)
 
-Gets whether the specified verse is excluded in the versification. 
+Gets whether the specified verse is excluded in the versification.
 
 Parameter|Description
 ------------ | -------------

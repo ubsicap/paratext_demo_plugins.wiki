@@ -3,12 +3,6 @@ Reference synchronization group
 
 # Values
 
-#### None
-
-No group
-
-----
-
 #### A
 
 Group A
@@ -36,6 +30,12 @@ Group D
 #### E
 
 Group E
+
+----
+
+#### None
+
+No group
 
 ----
 

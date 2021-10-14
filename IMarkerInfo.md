@@ -1,21 +1,21 @@
 # Description
-Base interface for marker information 
+Base interface for marker information
 
 # Properties
-
-#### Name
-
-> string **Name**
-
-The name of the marker/style 
-
-----
 
 #### Marker
 
 > string **Marker**
 
-The marker (without the leading backslash or trailing space) 
+The marker (without the leading backslash or trailing space)
+
+----
+
+#### Name
+
+> string **Name**
+
+The name of the marker/style
 
 ----
 

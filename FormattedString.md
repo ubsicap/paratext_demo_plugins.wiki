@@ -3,11 +3,11 @@ A span of text that has formatting specified.
 
 # Properties
 
-#### Text
+#### Language
 
-> string **Text**
+> [[ILanguage]] **Language**
 
-The text of the string. Cannot be null or empty.
+The language in which the text is written. If null, the language is the [IComment.Language](./IComment#Language) of the owning comment.
 
 ----
 
@@ -19,11 +19,11 @@ Flags indicating the style
 
 ----
 
-#### Language
+#### Text
 
-> [[ILanguage]] **Language**
+> string **Text**
 
-The language in which the text is written. If null, the language is the [IComment.Language](./IComment#Language) of the owning comment.
+The text of the string. Cannot be null or empty.
 
 ----
 

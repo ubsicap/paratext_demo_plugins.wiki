@@ -3,15 +3,15 @@ A "standard" location where a menu item should appear
 
 # Values
 
-#### MainDefault
+#### BiblicalTermsListDefault
 
-Default location on the Paratext menu of the Paratext main window
+Default location on a Biblical Terms Renderings child window
 
 ----
 
-#### ParatextAdvanced
+#### BiblicalTermsToolDefault
 
-Default location on the Paratext > Advanced menu of the Paratext main window
+Default location on a Biblical Terms tool child window
 
 ----
 
@@ -21,27 +21,39 @@ Default location on the Paratext > Help menu of the Paratext main window
 
 ----
 
+#### ListDefault
+
+Default location on a list child window
+
+----
+
+#### MainDefault
+
+Default location on the Paratext menu of the Paratext main window
+
+----
+
+#### NotesListDefault
+
+Default location on a notes list child window
+
+----
+
+#### ParatextAdvanced
+
+Default location on the Paratext > Advanced menu of the Paratext main window
+
+----
+
+#### ScrTextContextMenuDefault
+
+Default location on the context menu of a Scripture text child window
+
+----
+
 #### ScrTextDefault
 
 Default location on a Scripture text child window
-
-----
-
-#### ScrTextProject
-
-Default location on the Project menu of a Scripture text child window
-
-----
-
-#### ScrTextProjectExportAndPrint
-
-Default location in the export/print section of the Project menu of a Scripture text child window
-
-----
-
-#### ScrTextProjectAdvanced
-
-Default location on the Project > Advanced menu of a Scripture text child window
 
 ----
 
@@ -57,6 +69,24 @@ Default location on the Insert menu of a Scripture text child window
 
 ----
 
+#### ScrTextProject
+
+Default location on the Project menu of a Scripture text child window
+
+----
+
+#### ScrTextProjectAdvanced
+
+Default location on the Project > Advanced menu of a Scripture text child window
+
+----
+
+#### ScrTextProjectExportAndPrint
+
+Default location in the export/print section of the Project menu of a Scripture text child window
+
+----
+
 #### ScrTextTools
 
 Default location on the Tools menu of a Scripture text child window
@@ -66,36 +96,6 @@ Default location on the Tools menu of a Scripture text child window
 #### ScrTextToolsChecks
 
 Default location in the checking section of the Tools menu of a Scripture text child window
-
-----
-
-#### ScrTextContextMenuDefault
-
-Default location on the context menu of a Scripture text child window
-
-----
-
-#### ListDefault
-
-Default location on a list child window
-
-----
-
-#### NotesListDefault
-
-Default location on a notes list child window
-
-----
-
-#### BiblicalTermsToolDefault
-
-Default location on a Biblical Terms tool child window
-
-----
-
-#### BiblicalTermsListDefault
-
-Default location on a Biblical Terms Renderings child window
 
 ----
 

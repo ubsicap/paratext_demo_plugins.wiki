@@ -11,6 +11,14 @@ A selection in the Scripture text representing the "anchor" location of the note
 
 ----
 
+#### AssignedUser
+
+> [[IUserInfo]] **AssignedUser**
+
+Present in a note when it has been assigned to a particular user.
+
+----
+
 #### Comments
 
 > IReadOnlyList<[[IComment]]> **Comments**
@@ -32,14 +40,6 @@ Flag indicating whether all the comments of the note have been read by the curre
 > bool **IsResolved**
 
 Flag indicating whether this note is resolved.
-
-----
-
-#### AssignedUser
-
-> [[IUserInfo]] **AssignedUser**
-
-Present in a note when it has been assigned to a particular user.
 
 ----
 

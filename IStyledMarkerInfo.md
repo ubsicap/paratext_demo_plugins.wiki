@@ -1,21 +1,13 @@
 # Description
-Base interface for markers that contain styling information 
+Base interface for markers that contain styling information
 
 # Properties
 
-#### FontFamily
+#### Bold
 
-> string **FontFamily**
+> bool? **Bold**
 
-Font to use or null if using the default for the language 
-
-----
-
-#### FontSize
-
-> int? **FontSize**
-
-Font size to use or null if using the default for the language 
+Specifies whether bold formatting should be on or off. Null if unspecified.
 
 ----
 
@@ -23,15 +15,23 @@ Font size to use or null if using the default for the language
 
 > Color? **Color**
 
-Color of the text or null if unspecified. 
+Color of the text or null if unspecified.
 
 ----
 
-#### Bold
+#### FontFamily
 
-> bool? **Bold**
+> string **FontFamily**
 
-Specifies whether bold formatting should be on or off. Null if unspecified. 
+Font to use or null if using the default for the language
+
+----
+
+#### FontSize
+
+> int? **FontSize**
+
+Font size to use or null if using the default for the language
 
 ----
 
@@ -39,47 +39,7 @@ Specifies whether bold formatting should be on or off. Null if unspecified.
 
 > bool? **Italic**
 
-Specifies whether italics formatting should be on or off. Null if unspecified. 
-
-----
-
-#### Superscript
-
-> bool? **Superscript**
-
-Specifies whether superscript formatting should be on or off. Null if unspecified. 
-
-----
-
-#### Subscript
-
-> bool? **Subscript**
-
-Specifies whether subscript formatting should be on or off. Null if unspecified. 
-
-----
-
-#### Underline
-
-> bool? **Underline**
-
-Specifies whether underline formatting should be on or off. Null if unspecified. 
-
-----
-
-#### SmallCaps
-
-> bool? **SmallCaps**
-
-Specifies whether small-cap formatting should be on or off. Null if unspecified. 
-
-----
-
-#### Name
-
-> string **Name**
-
-The name of the marker/style 
+Specifies whether italics formatting should be on or off. Null if unspecified.
 
 ----
 
@@ -87,7 +47,47 @@ The name of the marker/style
 
 > string **Marker**
 
-The marker (without the leading backslash or trailing space) 
+The marker (without the leading backslash or trailing space)
+
+----
+
+#### Name
+
+> string **Name**
+
+The name of the marker/style
+
+----
+
+#### SmallCaps
+
+> bool? **SmallCaps**
+
+Specifies whether small-cap formatting should be on or off. Null if unspecified.
+
+----
+
+#### Subscript
+
+> bool? **Subscript**
+
+Specifies whether subscript formatting should be on or off. Null if unspecified.
+
+----
+
+#### Superscript
+
+> bool? **Superscript**
+
+Specifies whether superscript formatting should be on or off. Null if unspecified.
+
+----
+
+#### Underline
+
+> bool? **Underline**
+
+Specifies whether underline formatting should be on or off. Null if unspecified.
 
 ----
 

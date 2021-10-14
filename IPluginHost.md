@@ -3,6 +3,16 @@ Provides application-level interaction with Paratext.
 
 # Events
 
+#### ActiveWindowSelectionChanged
+
+> [[WindowSelectionChangedHandler]] **ActiveWindowSelectionChanged**
+
+Raised when the active window and/or the selection in that window is changed
+
+NOTE: *Note that the currentSelections is passed for convenience; it is always the same object as returned by the [IParatextChildState.Selections](./IParatextChildState#Selections) property of the ActiveWindowState*
+
+----
+
 #### ShuttingDown
 
 > CancelEventHandler **ShuttingDown**
@@ -19,17 +29,25 @@ Raised when the Scripture reference is changed.
 
 ----
 
-#### ActiveWindowSelectionChanged
+# Properties
 
-> [[WindowSelectionChangedHandler]] **ActiveWindowSelectionChanged**
+#### ActiveWindowState
 
-Raised when the active window and/or the selection in that window is changed
+> [[IParatextChildState]] **ActiveWindowState**
 
-NOTE: *Note that the currentSelections is passed for convenience; it is always the same object as returned by the [IParatextChildState.Selections](./IParatextChildState#Selections) property of the ActiveWindowState*
+State of the active Paratext child window. Null if no child window is active.
+
+NOTE: *During Paratext startup, the state of the active window might be undefined. Therefore, plugins should avoid accessing this property in [EmbeddedPluginControl.OnAddedToParent](./EmbeddedPluginControl#OnAddedToParent).*
 
 ----
 
-# Properties
+#### AllResources
+
+> IReadOnlyList<[[IReadOnlyProject]]> **AllResources**
+
+Get all of the resource projects on the user's machine
+
+----
 
 #### ApplicationName
 
@@ -47,29 +65,13 @@ Gets the version of the host application
 
 ----
 
-#### UserInfo
+#### BiblicalTermsWindow
 
-> [[IUserInfo]] **UserInfo**
+> [[IBiblicalTermsWindow]] **BiblicalTermsWindow**
 
-Gets an object representing the current user
+Gets an object representing the (one and only) Biblical Terms tool window.
 
-----
-
-#### UserSettings
-
-> [[IUserSettings]] **UserSettings**
-
-The per-user settings currently in effect
-
-----
-
-#### ActiveWindowState
-
-> [[IParatextChildState]] **ActiveWindowState**
-
-State of the active Paratext child window. Null if no child window is active.
-
-NOTE: *During Paratext startup, the state of the active window might be undefined. Therefore, plugins should avoid accessing this property in [EmbeddedPluginControl.OnAddedToParent](./EmbeddedPluginControl#OnAddedToParent).*
+NOTE: *Even if the Biblical Terms tool window is not showing in Paratext, this will return a valid object.*
 
 ----
 
@@ -91,29 +93,58 @@ NOTE: *Even if the list window is not showing in Paratext, this will return a va
 
 ----
 
-#### BiblicalTermsWindow
+#### UserInfo
 
-> [[IBiblicalTermsWindow]] **BiblicalTermsWindow**
+> [[IUserInfo]] **UserInfo**
 
-Gets an object representing the (one and only) Biblical Terms tool window.
+Gets an object representing the current user
 
-NOTE: *Even if the Biblical Terms tool window is not showing in Paratext, this will return a valid object.*
+----
+
+#### UserSettings
+
+> [[IUserSettings]] **UserSettings**
+
+The per-user settings currently in effect
 
 ----
 
 # Methods
 
-#### PutPluginData
+#### DeletePluginData
 
-> void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
+> void **DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
 
-Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-agnostic data (will not be Sent/Received by any project).
+Removes project-agnostic data.
 
 Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
-writeData|A callback supplying a TextWriter that the plugin should use to write the data.
+
+----
+
+#### FlushLog
+
+> void **FlushLog**()
+
+Forces any outstanding writes to the log file to be flushed to disk.
+
+----
+
+#### GetAllProjects
+
+> IReadOnlyList<[[IProject]]> **GetAllProjects**()
+
+Get all of the non resource projects on the user's machine
+
+----
+
+#### GetBiblicalTermList
+
+> [[IBiblicalTermList]] **GetBiblicalTermList**([[BiblicalTermListType]] type)
+
+Gets the requested list of biblical terms.
 
 ----
 
@@ -134,33 +165,12 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 > DateTime **GetPluginDataModifiedTime**([[IPluginObject]] obj, string dataIdentifier)
 
-Gets the date/time when the specified project-agnostic data was last modified. 
+Gets the date/time when the specified project-agnostic data was last modified.
 
 Parameter|Description
 ------------ | -------------
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
-
-----
-
-#### DeletePluginData
-
-> void **DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
-
-Removes project-agnostic data.
-
-Parameter|Description
------------- | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
-
-----
-
-#### SetReferenceForSyncGroup
-
-> void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, [[SyncReferenceGroup]] group)
-
-Sets the Scripture reference for the specified synchronized reference group (i.e., a "scroll group" in Paratext).
 
 ----
 
@@ -168,19 +178,23 @@ Sets the Scripture reference for the specified synchronized reference group (i.e
 
 > [[IVersification]] **GetStandardVersification**([[StandardScrVersType]] type)
 
-Gets the requested standard versification. 
+Gets the requested standard versification.
 
 Parameter|Description
 ------------ | -------------
-ParatextPluginException|type  is [[StandardScrVersType.Unknown|StandardScrVersType#Unknown]]
+ParatextPluginException|type  is [StandardScrVersType.Unknown](./StandardScrVersType#Unknown)
 
 ----
 
-#### GetBiblicalTermList
+#### GetXmlMerger
 
-> [[IBiblicalTermList]] **GetBiblicalTermList**([[BiblicalTermListType]] type)
+> [[IDataFileMerger]] **GetXmlMerger**([[XMLDataMergeInfo]] mergeInfo)
 
-Gets the requested list of biblical terms.
+Gets a standard XML-based merger that uses [[XMLDataMergeInfo]].
+
+Parameter|Description
+------------ | -------------
+mergeInfo|The merge information
 
 ----
 
@@ -200,11 +214,68 @@ formatArguments|Optional parameters for the format string.
 
 ----
 
-#### FlushLog
+#### OpenDictionaryWindowFor
 
-> void **FlushLog**()
+> void **OpenDictionaryWindowFor**([[IReadOnlyProject]] project, [[OpenWindowBehavior]] behavior, string dictionaryEntry)
 
-Forces any outstanding writes to the log file to be flushed to disk.
+Open a window in Paratext for a dictionary project
+
+Parameter|Description
+------------ | -------------
+project|The project to open a window for
+behavior|The desired behavior for opening the window
+dictionaryEntry|The dictionary entry to show when opening the project
+
+----
+
+#### OpenSLTWindowFor
+
+> void **OpenSLTWindowFor**([[SLTProject]] project, [[OpenWindowBehavior]] behavior, [[IVerseRef]] verseRef, int wordToSelect=-1)
+
+Open a window in Paratext for a dictionary project
+
+Parameter|Description
+------------ | -------------
+project|The project to open a window for
+behavior|The desired behavior for opening the window
+verseRef|The reference to show when opening the project
+wordToSelect|the word to select in the verse reference. -1 will select the beginning of the verse
+
+----
+
+#### OpenTextWindowFor
+
+> void **OpenTextWindowFor**([[IReadOnlyProject]] project, [[OpenWindowBehavior]] behavior, [[IVerseRef]] verseRef)
+
+Open a window in Paratext for a text project
+
+Parameter|Description
+------------ | -------------
+project|The project to open a window for
+behavior|The desired behavior for opening the window
+verseRef|The reference to show when opening the project
+
+----
+
+#### PutPluginData
+
+> void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
+
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-agnostic data (will not be Sent/Received by any project).
+
+Parameter|Description
+------------ | -------------
+obj|Any object owned by the plugin that can be used to uniquely identify the plugin
+dataIdentifier|string identifying the data (e.g. a filename)
+writeData|A callback supplying a TextWriter that the plugin should use to write the data.
+
+----
+
+#### SetReferenceForSyncGroup
+
+> void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, [[SyncReferenceGroup]] group)
+
+Sets the Scripture reference for the specified synchronized reference group (i.e., a "scroll group" in Paratext).
 
 ----
 

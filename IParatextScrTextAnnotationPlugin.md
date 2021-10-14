@@ -3,6 +3,14 @@ Interface for plugins that want to create annotations to show in the Scripture t
 
 # Properties
 
+#### Name
+
+> string **Name**
+
+Gets the name of the plugin.
+
+----
+
 #### PluginAnnotationMenuEntries
 
 > IEnumerable<[[PluginAnnotationMenuEntry]]> **PluginAnnotationMenuEntries**
@@ -13,11 +21,11 @@ NOTE: *PluginAnnotationMenuEntry*
 
 ----
 
-#### Name
+#### Publisher
 
-> string **Name**
+> string **Publisher**
 
-Gets the name of the plugin.
+Gets the name of the plugin's publisher.
 
 ----
 
@@ -37,24 +45,6 @@ The version of the plugin suitable for showing to the user
 
 ----
 
-#### Publisher
-
-> string **Publisher**
-
-Gets the name of the plugin's publisher.
-
-----
-
-#### MergeDataInfo
-
-> IEnumerable<KeyValuePair<string, [[XMLDataMergeInfo]]> > **MergeDataInfo**
-
-Defines the merge handling for all plugin data. The string is the name of the data identifier used when saving and the merge info defines the merge handling for that data. For any plugin data that is not XML or for which you want the default merge behavior, the merge info can be null. (see [[XMLDataMergeInfo]] for more information).
-
-NOTE: *If the plugin has no data to be saved in a project, null should be returned.*
-
-----
-
 # Methods
 
 #### GetDescription
@@ -66,6 +56,21 @@ Gets the description of the plugin
 Parameter|Description
 ------------ | -------------
 locale|ISO 639-3 language code with optional RFC 5646 subtags to identify the language in which term plugin description is requested. If a plugin is not localized or does not have a description in the requested locale, it can fall back to English (en).
+
+----
+
+#### GetMerger
+
+> [[IDataFileMerger]] **GetMerger**([[IPluginHost]] host, string dataIdentifier)
+
+Gets an object that can be used to merge the data identified.
+
+NOTE: *For a standard XML-based merger that uses XMLDataMergeInfo, use [IPluginHost.GetXmlMerger](./IPluginHost#GetXmlMerger).*
+
+Parameter|Description
+------------ | -------------
+host|The plugin host
+dataIdentifier|string identifying the data (e.g. a filename)
 
 ----
 

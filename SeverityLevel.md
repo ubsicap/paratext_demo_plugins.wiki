@@ -3,6 +3,12 @@ The severity level of a message
 
 # Values
 
+#### Error
+
+Message is for errors
+
+----
+
 #### Information
 
 Message is for informational purposes
@@ -12,12 +18,6 @@ Message is for informational purposes
 #### Warning
 
 Message is for potential problems
-
-----
-
-#### Error
-
-Message is for errors
 
 ----
 

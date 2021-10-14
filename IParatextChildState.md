@@ -13,11 +13,11 @@ The Paratext project associated with the child window
 
 ----
 
-#### VerseRef
+#### Selections
 
-> [[IVerseRef]] **VerseRef**
+> IReadOnlyList<[[ISelection]]> **Selections**
 
-The verse reference selected for the child window
+A list of objects representing the selected data/text inside the child window. The exact number and type(s) of information will vary depending on the type of window. Can be an empty list if there is nothing selected. Can be null if we don't know how to provide meaningful selection information for the child window.
 
 ----
 
@@ -29,11 +29,11 @@ The reference group to which the child window belongs
 
 ----
 
-#### Selections
+#### VerseRef
 
-> IReadOnlyList<[[ISelection]]> **Selections**
+> [[IVerseRef]] **VerseRef**
 
-A list of objects representing the selected data/text inside the child window. The exact number and type(s) of information will vary depending on the type of window. Can be an empty list if there is nothing selected. Can be null if we don't know how to provide meaningful selection information for the child window.
+The verse reference selected for the child window
 
 ----
 

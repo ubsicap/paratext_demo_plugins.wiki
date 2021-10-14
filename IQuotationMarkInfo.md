@@ -3,14 +3,6 @@ Project quotation mark information
 
 # Properties
 
-#### PrimaryLevels
-
-> IReadOnlyList<[[IQuotationMarkLevel]]> **PrimaryLevels**
-
-List of levels defined for the primary quotation mark system.
-
-----
-
 #### AlternateLevels
 
 > IReadOnlyList<[[IQuotationMarkLevel]]> **AlternateLevels**
@@ -26,6 +18,14 @@ NOTE: *Typically this will only contain a single level and is used for a "dialog
 > bool **FirstLevelCloserClosesAllLevels**
 
 Gets whether the closer for the first level implicitly closes all open nested levels.
+
+----
+
+#### PrimaryLevels
+
+> IReadOnlyList<[[IQuotationMarkLevel]]> **PrimaryLevels**
+
+List of levels defined for the primary quotation mark system.
 
 ----
 

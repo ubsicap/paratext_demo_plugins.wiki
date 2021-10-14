@@ -3,27 +3,9 @@ Type of window which whose menu hierarchy will be searched for the location when
 
 # Values
 
-#### Main
+#### BiblicalTermsList
 
-The Paratext main window
-
-----
-
-#### Scripture
-
-The Scripture text child window
-
-----
-
-#### Note
-
-The notes list child window
-
-----
-
-#### List
-
-The list child window
+The Biblical Terms Renderings window
 
 ----
 
@@ -33,9 +15,27 @@ The Biblical Terms tool window
 
 ----
 
-#### BiblicalTermsList
+#### List
 
-The Biblical Terms Renderings window
+The list child window
+
+----
+
+#### Main
+
+The Paratext main window
+
+----
+
+#### Note
+
+The notes list child window
+
+----
+
+#### Scripture
+
+The Scripture text child window
 
 ----
 

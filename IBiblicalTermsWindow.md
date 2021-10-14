@@ -15,19 +15,19 @@ NOTE: *SelectedItems*
 
 # Properties
 
-#### SelectedItems
-
-> IReadOnlyList<[[IBiblicalTerm]]> **SelectedItems**
-
-Gets all of the currently selected items
-
-----
-
 #### Project
 
 > [[IProject]] **Project**
 
 The primary project associated with the renderings for the current list of items, if any. If the Biblical Terms window is not open, this returns null.
+
+----
+
+#### SelectedItems
+
+> IReadOnlyList<[[IBiblicalTerm]]> **SelectedItems**
+
+Gets all of the currently selected items
 
 ----
 

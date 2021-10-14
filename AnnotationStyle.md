@@ -3,19 +3,19 @@ CSS style information for annotations
 
 # Properties
 
-#### Name
-
-> string **Name**
-
-A style name (should be one of the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName))
-
-----
-
 #### Css
 
 > string **Css**
 
 Valid CSS formatting specification
+
+----
+
+#### Name
+
+> string **Name**
+
+A style name (should be one of the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName))
 
 ----
 

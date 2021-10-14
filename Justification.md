@@ -1,29 +1,29 @@
 # Description
-[[Justification]] of a paragraph 
+[[Justification]] of a paragraph
 
 # Values
 
-#### Left
+#### Both
 
-Text is justified to the left side of the view 
+Text is stretched to both sides of the view
 
 ----
 
 #### Center
 
-Text is centered in the view 
+Text is centered in the view
+
+----
+
+#### Left
+
+Text is justified to the left side of the view
 
 ----
 
 #### Right
 
-Text is justified to the right side of the view 
-
-----
-
-#### Both
-
-Text is stretched to both sides of the view 
+Text is justified to the right side of the view
 
 ----
 

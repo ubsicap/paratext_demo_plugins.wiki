@@ -13,11 +13,11 @@ Raised when the Paratext UI locale is changed.
 
 # Properties
 
-#### UiLocale
+#### AutoSave
 
-> string **UiLocale**
+> bool **AutoSave**
 
-Gets the current UI locale in the standard ISO-639 format (e.g. "en" is English, "es" is Spanish, etc.)
+Gets whether automatic saving (e.g. when changing chapters) is enabled.
 
 ----
 
@@ -29,19 +29,19 @@ Gets whether drag/drop of Scripture text is enabled
 
 ----
 
-#### IsInternetAccessEnabled
-
-> bool **IsInternetAccessEnabled**
-
-Gets whether internet access is enabled
-
-----
-
 #### IsFirefoxHardwareAccelerationEnabled
 
 > bool **IsFirefoxHardwareAccelerationEnabled**
 
 Gets whether hardware acceleration is enabled for the Firefox control.
+
+----
+
+#### IsInternetAccessEnabled
+
+> bool **IsInternetAccessEnabled**
+
+Gets whether internet access is enabled
 
 ----
 
@@ -61,11 +61,11 @@ Gets whether full menus are enabled. This can give an indication to the abilitie
 
 ----
 
-#### AutoSave
+#### UiLocale
 
-> bool **AutoSave**
+> string **UiLocale**
 
-Gets whether automatic saving (e.g. when changing chapters) is enabled.
+Gets the current UI locale in the standard ISO-639 format (e.g. "en" is English, "es" is Spanish, etc.)
 
 ----
 

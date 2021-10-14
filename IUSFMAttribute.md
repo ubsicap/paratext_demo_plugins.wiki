@@ -11,19 +11,19 @@ The name of the attribute
 
 ----
 
-#### Value
-
-> string **Value**
-
-The value of the attribute
-
-----
-
 #### Offset
 
 > int **Offset**
 
 TODO: Figure out what this is and if it's needed
+
+----
+
+#### Value
+
+> string **Value**
+
+The value of the attribute
 
 ----
 

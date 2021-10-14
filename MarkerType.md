@@ -15,27 +15,9 @@ A marker (always "c") whose [IUSFMMarkerToken.Data](./IUSFMMarkerToken#Data) spe
 
 ----
 
-#### Verse
-
-A marker (always "v") whose [IUSFMMarkerToken.Data](./IUSFMMarkerToken#Data) specifies a verse number, verse bridge, or sub-verse segment.
-
-----
-
-#### Paragraph
-
-A marker that is to be treated as the start of a paragraph or other line-breaking division (such as a new line of poetry).
-
-----
-
 #### Character
 
 A marker that applies special formatting or significance to a series of characters within a paragraph. (These can be nested within surrounding character styles.)
-
-----
-
-#### Note
-
-A footnote or cross-reference marker.
 
 ----
 
@@ -57,9 +39,27 @@ A marker that indicates a "milestone" corresponding to the end of a span of text
 
 ----
 
+#### Note
+
+A footnote or cross-reference marker.
+
+----
+
+#### Paragraph
+
+A marker that is to be treated as the start of a paragraph or other line-breaking division (such as a new line of poetry).
+
+----
+
 #### Unknown
 
 A marker that is unexpected/undefined. Outside of the context of notes, these will typically be treated as paragraph markers.
+
+----
+
+#### Verse
+
+A marker (always "v") whose [IUSFMMarkerToken.Data](./IUSFMMarkerToken#Data) specifies a verse number, verse bridge, or sub-verse segment.
 
 ----
 

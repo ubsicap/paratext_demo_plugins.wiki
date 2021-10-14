@@ -3,6 +3,30 @@ Represents the window owning an embedded control. Paratext creates one of these 
 
 # Events
 
+#### MegaMenuShowing
+
+> [[MegaMenuShowingHandler]] **MegaMenuShowing**
+
+Raised when the mega menu for this window is about to be shown.
+
+----
+
+#### ProjectChanged
+
+> [[ProjectChangedHandler]] **ProjectChanged**
+
+Raised when the user changes the project for this window. Unless AllowUserToChangeProject is false, the plugin should handle this event.
+
+----
+
+#### SaveRequested
+
+> [[SaveRequestedHandler]] **SaveRequested**
+
+Raised when the user requests a save.
+
+----
+
 #### VerseRefChanged
 
 > [[ChildWindowReferenceChangedHandler]] **VerseRefChanged**
@@ -19,30 +43,6 @@ Raised when preparing to close.
 
 ----
 
-#### SaveRequested
-
-> [[SaveRequestedHandler]] **SaveRequested**
-
-Raised when the user requests a save.
-
-----
-
-#### ProjectChanged
-
-> [[ProjectChangedHandler]] **ProjectChanged**
-
-Raised when the user changes the project for this window. Unless AllowUserToChangeProject is false, the plugin should handle this event.
-
-----
-
-#### MegaMenuShowing
-
-> [[MegaMenuShowingHandler]] **MegaMenuShowing**
-
-Raised when the mega menu for this window is about to be shown.
-
-----
-
 # Properties
 
 #### AllowUserToChangeProject
@@ -53,19 +53,19 @@ Set to false to keep the user from changing the project set on this window. (Def
 
 ----
 
-#### Icon
-
-> Icon **Icon**
-
-Icon displayed in the titlebar of the hosting window.
-
-----
-
 #### CurrentState
 
 > [[IParatextChildState]] **CurrentState**
 
 Gets the current state of the window.
+
+----
+
+#### Icon
+
+> Icon **Icon**
+
+Icon displayed in the titlebar of the hosting window.
 
 ----
 

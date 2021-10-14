@@ -3,12 +3,6 @@ Indicates which styles are applied on a [[FormattedString]].
 
 # Values
 
-#### Plain
-
-No special formatting
-
-----
-
 #### Bold
 
 Includes bold formatting
@@ -18,6 +12,12 @@ Includes bold formatting
 #### Italic
 
 Includes italics formatting
+
+----
+
+#### Plain
+
+No special formatting
 
 ----
 

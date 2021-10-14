@@ -3,15 +3,9 @@ Type of project
 
 # Values
 
-#### Standard
+#### Auxiliary
 
-A standard translation with no base project
-
-----
-
-#### Resource
-
-Copyrighted Scripture materials
+A standard project that goes with a base project used for anything related to the project that doesn't fit into another derived type.
 
 ----
 
@@ -21,9 +15,45 @@ A back translation of another translation
 
 ----
 
+#### ConsultantNotes
+
+Collection of consultant notes
+
+----
+
 #### Daughter
 
 A translation based on a front translation
+
+----
+
+#### Dictionary
+
+A dictionary project
+
+----
+
+#### SourceLanguage
+
+A source language project
+
+----
+
+#### Standard
+
+A standard translation with no base project
+
+----
+
+#### StudyBible
+
+A study Bible based on an original text
+
+----
+
+#### StudyBibleAdditions
+
+A study Bible additions project
 
 ----
 
@@ -39,27 +69,9 @@ An automated transliteration of a text
 
 ----
 
-#### StudyBible
+#### Xml
 
-A study Bible based on an original text
-
-----
-
-#### ConsultantNotes
-
-Collection of consultant notes
-
-----
-
-#### StudyBibleAdditions
-
-A study Bible additions project
-
-----
-
-#### Auxiliary
-
-A standard project that goes with a base project used for anything related to the project that doesn't fit into another derived type.
+A project stored in xml format
 
 ----
 

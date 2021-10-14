@@ -3,19 +3,19 @@ The information for defining a list-level in an XML file
 
 # Properties
 
-#### Root
-
-> XPathExpression **Root**
-
-XPath expression which matches root element of a list
-
-----
-
 #### ListItemKeyExpression
 
 > XPathExpression **ListItemKeyExpression**
 
 XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged.
+
+----
+
+#### Root
+
+> XPathExpression **Root**
+
+XPath expression which matches root element of a list
 
 ----
 

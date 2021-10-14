@@ -9,15 +9,15 @@ The primary mouse button. Usually (for right-handed users) this is the left (phy
 
 ----
 
-#### Right
-
-The secondary mouse button. Usually (for right-handed users) this is the right (physically) button.
-
-----
-
 #### Middle
 
 The middle mouse button.
+
+----
+
+#### Right
+
+The secondary mouse button. Usually (for right-handed users) this is the right (physically) button.
 
 ----
 
