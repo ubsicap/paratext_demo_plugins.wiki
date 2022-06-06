@@ -38,7 +38,6 @@
 * [[IPluginHost]]
 * [[IProgressInfo]]
 * [[IProject]]
-* [[IProjectCreationAccess]]
 * [[IProjectLanguage]]
 * [[IProjectNote]]
 * [[IQuotationMarkInfo]]
