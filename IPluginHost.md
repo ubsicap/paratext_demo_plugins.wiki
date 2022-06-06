@@ -41,6 +41,24 @@ NOTE: *During Paratext startup, the state of the active window might be undefine
 
 ----
 
+#### AllEnhancedResources
+
+> IReadOnlyList<[[IReadOnlyProject]]> **AllEnhancedResources**
+
+Get all of the enhanced resource projects on the user's machine
+
+----
+
+#### AllOpenWindows
+
+> IReadOnlyList<[[IParatextChildState]]> **AllOpenWindows**
+
+Gets all of the open Paratext child windows. An empty list is returned if there are no open windows.
+
+NOTE: *During Paratext startup, the state of the open windows might be undefined. Therefore, plugins should avoid accessing this property in [EmbeddedPluginControl.OnAddedToParent](./EmbeddedPluginControl#OnAddedToParent).*
+
+----
+
 #### AllResources
 
 > IReadOnlyList<[[IReadOnlyProject]]> **AllResources**
@@ -140,6 +158,18 @@ Get all of the non resource projects on the user's machine
 
 ----
 
+#### GetAllProjects
+
+> IReadOnlyList<[[IProject]]> **GetAllProjects**(bool includeResources)
+
+Get all of the non resource projects on the user's machine
+
+Parameter|Description
+------------ | -------------
+includeResources|Determines if resources are included in the list of projects returned.
+
+----
+
 #### GetBiblicalTermList
 
 > [[IBiblicalTermList]] **GetBiblicalTermList**([[BiblicalTermListType]] type)
@@ -225,6 +255,20 @@ Parameter|Description
 project|The project to open a window for
 behavior|The desired behavior for opening the window
 dictionaryEntry|The dictionary entry to show when opening the project
+
+----
+
+#### OpenEnhancedResourceWindowFor
+
+> void **OpenEnhancedResourceWindowFor**([[IReadOnlyProject]] project, [[OpenWindowBehavior]] behavior, [[IVerseRef]] verseRef)
+
+Open a window in Paratext for an enhanced resource project
+
+Parameter|Description
+------------ | -------------
+project|The project to open a window for
+behavior|The desired behavior for opening the window
+verseRef|The reference to show when opening the project
 
 ----
 

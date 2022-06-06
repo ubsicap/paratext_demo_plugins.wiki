@@ -67,6 +67,16 @@ NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, 
 
 ----
 
+#### CanBeRegistered
+
+> bool **CanBeRegistered**
+
+Gets whether the project can be registered on the Paratext Registry
+
+NOTE: *IsRegistered*
+
+----
+
 #### FrontBackMarkerInformation
 
 > IReadOnlyList<[[IMarkerInfo]]> **FrontBackMarkerInformation**
@@ -80,6 +90,24 @@ Gets information about all the markers defined for front and back matter in this
 > string **ID**
 
 Gets the unique ID of the project
+
+----
+
+#### IsRegistered
+
+> bool **IsRegistered**
+
+Gets whether the project has been registered on the Paratext Registry
+
+NOTE: *This will always return false for projects that can not be registered.<br/>CanBeRegistered*
+
+----
+
+#### IsResource
+
+> bool **IsResource**
+
+Returns a boolean value determining if the read-only project is a resource
 
 ----
 
@@ -114,6 +142,14 @@ Gets the long name of the project
 > IReadOnlyList<[[IUserInfo]]> **NonObserverUsers**
 
 Gets the users who have a non-Observer role on the project.
+
+----
+
+#### NormalizationType
+
+> [[NormalizationType]] **NormalizationType**
+
+The normalization form used by the project
 
 ----
 
@@ -217,6 +253,16 @@ Parameter|Description
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 bookNum|book or 0 for all books
 chapterNum|chapter or 0 for entire book/text
+
+----
+
+#### CheckForRegistration
+
+> bool **CheckForRegistration**()
+
+Checks the Paratext Registry for a registration for the project, downloading the project's license if necessary.
+
+NOTE: *True if a registration was found on the Paratext RegistryOpenRegistrationPage*
 
 ----
 
@@ -360,6 +406,20 @@ chapterNum|The chapter number. Zero to get the whole book
 
 ----
 
+#### GetUSFM
+
+> string **GetUSFM**(int bookNum, int chapterNum, int verseNum)
+
+Gets the "raw" USFM data of a single verse (in the version specified by USFMVersion).
+
+Parameter|Description
+------------ | -------------
+bookNum|The book number
+chapterNum|The chapter number
+verseNum|The verse number
+
+----
+
 #### GetUSFMTokens
 
 > IEnumerable<[[IUSFMToken]]> **GetUSFMTokens**(int bookNum, int chapterNum=0)
@@ -372,6 +432,22 @@ Parameter|Description
 ------------ | -------------
 bookNum|The book number
 chapterNum|The chapter number. Zero to get the whole book
+
+----
+
+#### GetUSFMTokens
+
+> IEnumerable<[[IUSFMToken]]> **GetUSFMTokens**(int bookNum, int chapterNum, int verseNum)
+
+Gets the USFM of a single verse in a form that is easier to parse.
+
+NOTE: *Even if the project has its USFM data stored in an older version of USFM, the tokens returned will reflect the current internal version of USFM used by Paratext. (For example, information about figures will always be returned as attributes.)*
+
+Parameter|Description
+------------ | -------------
+bookNum|The book number
+chapterNum|The chapter number
+verseNum|The verse number
 
 ----
 
@@ -407,6 +483,16 @@ force|True to force the creation of the history point even if nothing has change
 > string **NormalizeText**(string text)
 
 Normalizes the text according to the project settings (either Unicode composed or decomposed form).
+
+----
+
+#### OpenRegistrationPage
+
+> void **OpenRegistrationPage**()
+
+Opens the user's web browser at the Paratext Registry page for the project. If the project is not yet registered, it will let the user register the project.
+
+NOTE: *For projects that can not be registered, this method does nothing.<br/>IsRegistered, CanBeRegistered, CheckForRegistration*
 
 ----
 

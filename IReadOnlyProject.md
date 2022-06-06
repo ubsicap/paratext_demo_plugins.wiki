@@ -11,6 +11,14 @@ Gets the unique ID of the project
 
 ----
 
+#### IsResource
+
+> bool **IsResource**
+
+Returns a boolean value determining if the read-only project is a resource
+
+----
+
 #### Language
 
 > [[IProjectLanguage]] **Language**

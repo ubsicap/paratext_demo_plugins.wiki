@@ -33,6 +33,12 @@ A dictionary project
 
 ----
 
+#### EnhancedResource
+
+An Enhanced Resource, a published resource that has text mapped to Hebrew/Greek source text.
+
+----
+
 #### SourceLanguage
 
 A source language project
