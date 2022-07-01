@@ -13,3 +13,5 @@ Each Reference Plugin demonstrates a different capability of the API.
 * Reference Plugin K shows how a plugin can [[access Biblical Terms|Biblical Terms]].
 * Reference Plugin L shows how a plugin can [[read and add project notes|Project Notes]].
 * Reference Plugin M shows how a plugin can [[write entries to the Paratext log|Paratext Log]].
+
+Please note that some of the reference and demo plugins may be upgraded from time to time to use newer versions of the plugin interfaces. When this happens, those plugins will no longer work in older versions of Paratext. Look for a tag (compatible-with-Paratext-_version_) in the repository to indicate version compatibility.
