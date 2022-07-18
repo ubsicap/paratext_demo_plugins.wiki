@@ -1,6 +1,8 @@
 # Description
 Base interface for marker information
 
+NOTE: *[[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], [[INoteMarkerInfo]]*
+
 # Properties
 
 #### Marker

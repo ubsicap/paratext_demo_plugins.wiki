@@ -1,7 +1,7 @@
 # Description
 An object that can be used to merge plugin data (text).
 
-NOTE: *For a standard XML-based merger that uses XMLDataMergeInfo, use [IPluginHost.GetXmlMerger](./IPluginHost#GetXmlMerger).*
+NOTE: *For a standard XML-based merger that uses [[XMLDataMergeInfo]], use [IPluginHost.GetXmlMerger](./IPluginHost#GetXmlMerger).*
 
 # Methods
 

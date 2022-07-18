@@ -55,7 +55,7 @@ locale|ISO 639-3 language code with optional RFC 5646 subtags to identify the la
 
 Gets an object that can be used to merge the data identified.
 
-NOTE: *For a standard XML-based merger that uses XMLDataMergeInfo, use [IPluginHost.GetXmlMerger](./IPluginHost#GetXmlMerger).*
+NOTE: *For a standard XML-based merger that uses [[XMLDataMergeInfo]], use [IPluginHost.GetXmlMerger](./IPluginHost#GetXmlMerger).*
 
 Parameter|Description
 ------------ | -------------

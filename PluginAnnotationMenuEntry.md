@@ -15,7 +15,7 @@ Fired when localized text is needed in a specific locale
 
 #### GetSource
 
-> Func<IProject, [[IPluginAnnotationSource]]> **GetSource**
+> Func<[[IProject]], [[IPluginAnnotationSource]]> **GetSource**
 
 The function to invoke to get the annotation source for a particular project.
 
@@ -45,7 +45,7 @@ locale|ISO 639-3 language code with optional RFC 5646 subtags to identify the la
 
 #### PluginAnnotationMenuEntry
 
-> **PluginAnnotationMenuEntry**(string defaultText, Func< IProject, [[IPluginAnnotationSource]] > getSource, string imagePath=null)
+> **PluginAnnotationMenuEntry**(string defaultText, Func< [[IProject]], [[IPluginAnnotationSource]] > getSource, string imagePath=null)
 
 Parameter|Description
 ------------ | -------------

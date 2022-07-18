@@ -81,7 +81,9 @@ NOTE: *IsRegistered*
 
 > IReadOnlyList<[[IMarkerInfo]]> **FrontBackMarkerInformation**
 
-Gets information about all the markers defined for front and back matter in this project.
+Gets information about all the markers defined for front and back matter in this project. Each entry will be a [[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], or [[INoteMarkerInfo]].
+
+NOTE: *[[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], [[INoteMarkerInfo]]*
 
 ----
 
@@ -165,7 +167,9 @@ Gets the "notes" keyboard (i.e., the keyboard for the default language used to w
 
 > IReadOnlyList<[[IMarkerInfo]]> **ScriptureMarkerInformation**
 
-Gets information about all the markers defined for Scripture books in this project.
+Gets information about all the markers defined for Scripture books in this project. Each entry will be a [[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], or [[INoteMarkerInfo]].
+
+NOTE: *[[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], [[INoteMarkerInfo]]*
 
 ----
 
@@ -221,7 +225,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,WriteLockScope) with a scope of [WriteLockScope.ProjectNotes](./WriteLockScope#ProjectNotes)
+writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,WriteLockScope) with a scope of [WriteLockScope.ProjectNotes](./WriteLockScope#ProjectNotes)
 anchor|A selection in the Scripture text representing the "anchor" location of the note. Note that the [IScriptureTextSelection.SelectedText](./IScriptureTextSelection#SelectedText) is expected to begin and end at a word break; Paratext will attempt to expand the selection if it is not.
 contentParagraphs|One or more paragraphs of formatted text
 language|The default language used in contentParagraphs  (except where specified explicitly in a FormattedString).
@@ -282,13 +286,13 @@ tokens|The USFM tokens, which must be one of the three standard derived types of
 
 > void **DeletePluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier)
 
-Removes project-specific data. The plugin is responsible for checking CanEdit(IPluginObject, DataType) to make sure the current user has permission to write data for the project.
+Removes project-specific data. The plugin is responsible for checking CanEdit([[IPluginObject]], DataType) to make sure the current user has permission to write data for the project.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,string).
+writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,string).
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
 
@@ -500,13 +504,13 @@ NOTE: *For projects that can not be registered, this method does nothing.<br/>Is
 
 > void **PutPluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
-Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit(IPluginObject, DataType) (for [DataType.PluginData](./DataType#PluginData)) to make sure the current user has permission to write data for the project.
+Requests Paratext to obtain a text writer and call back to the plugin so it can use it to write project-specific data (will be Sent/Received). The plugin is responsible for checking CanEdit([[IPluginObject]], DataType) (for [DataType.PluginData](./DataType#PluginData)) to make sure the current user has permission to write data for the project.
 
 NOTE: *The caller is responsible for disposing the lock if so desired. Notifications will be sent only when the lock is disposed or when [IWriteLock.SendNotifications](./IWriteLock#SendNotifications) is called.*
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,string).
+writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,string).
 obj|Any object owned by the plugin that can be used to uniquely identify the plugin
 dataIdentifier|string identifying the data (e.g. a filename)
 writeData|A callback supplying a TextWriter that the plugin should use to write the data.
@@ -523,8 +527,8 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
-usfmData|Data representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. If the data is in a USFM version later than the version returned by USFMVersion, some loss of data may occur.
+writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
+usfmData|Data representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. If the data is in a USFM version later than the version returned by [[USFMVersion]], some loss of data may occur.
 bookNum|The book number
 
 ----
@@ -539,7 +543,7 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
+writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
 tokens|The USFM tokens representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. Each token must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
 bookNum|The book number
 
@@ -555,7 +559,7 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock(IPluginObject,Action<[[IWriteLock]]>,int,int)
+writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
 usxData|The data to put
 strict|Flag indicating whether to accept only USX that passes strict schema validation.
 
