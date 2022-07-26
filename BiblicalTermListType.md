@@ -3,13 +3,13 @@ Type of Biblical Terms list
 
 # Values
 
-#### All
+## All
 
 The entire list of Biblical terms
 
 ----
 
-#### Major
+## Major
 
 The most commonly used Biblical terms
 

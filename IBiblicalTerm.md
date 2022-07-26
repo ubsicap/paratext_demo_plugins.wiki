@@ -3,7 +3,7 @@ Object representing a Biblical Term
 
 # Properties
 
-#### Lemma
+## Lemma
 
 > string **Lemma**
 
@@ -11,7 +11,7 @@ The lemma form of the term in the original (Hebrew or Greek) language
 
 ----
 
-#### Occurrences
+## Occurrences
 
 > IReadOnlyList<[[IVerseRef]]> **Occurrences**
 
@@ -21,7 +21,7 @@ The list of verses where this term occurs
 
 # Methods
 
-#### Gloss
+## Gloss
 
 > string **Gloss**(string locale=null)
 

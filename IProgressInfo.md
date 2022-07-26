@@ -5,7 +5,7 @@ NOTE: *When a plugin callback includes an [[IProgressInfo]] parameter, the callb
 
 # Properties
 
-#### CancelRequested
+## CancelRequested
 
 > bool **CancelRequested**
 
@@ -15,7 +15,7 @@ NOTE: *If this happens, Paratext may end the thread in which the plugin work is 
 
 ----
 
-#### Message
+## Message
 
 > string **Message**
 
@@ -23,7 +23,7 @@ Sets a (localized) message indicating the current operation. Keep it short!
 
 ----
 
-#### Value
+## Value
 
 > int **Value**
 
@@ -35,7 +35,7 @@ NOTE: *If a value is given which is less than the minValue specified in Initiali
 
 # Methods
 
-#### Initialize
+## Initialize
 
 > void **Initialize**(string message, int maxValue, int minValue=0)
 

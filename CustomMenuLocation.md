@@ -3,7 +3,7 @@ Specification of a custom menu location for a [[PluginMenuEntry]]
 
 # Properties
 
-#### InsertAfterMenuHierarchy
+## InsertAfterMenuHierarchy
 
 > IReadOnlyList<string> **InsertAfterMenuHierarchy**
 
@@ -13,7 +13,7 @@ NOTE: *For menu items that have ellipses, the ellipses may be omitted.*
 
 ----
 
-#### WindowType
+## WindowType
 
 > [[WindowType]] **WindowType**
 
@@ -23,7 +23,7 @@ Type of window whose menu hierarchy will be searched for the location.
 
 # Methods
 
-#### CustomMenuLocation
+## CustomMenuLocation
 
 > **CustomMenuLocation**([[WindowType]] windowType, params string[] insertAfterMenuHierarchy)
 

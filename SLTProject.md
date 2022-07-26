@@ -3,15 +3,15 @@ Represents projects that can be opened by the source language tools
 
 # Values
 
-#### HebrewGreek
+## HebrewGreek
 
 ----
 
-#### SeptuagintGreek
+## SeptuagintGreek
 
 ----
 
-#### Syriac
+## Syriac
 
 ----
 

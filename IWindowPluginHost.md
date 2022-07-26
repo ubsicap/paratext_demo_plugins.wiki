@@ -3,7 +3,7 @@ Plugin host for plugins that need to show embedded Paratext child windows
 
 # Events
 
-#### ActiveWindowSelectionChanged
+## ActiveWindowSelectionChanged
 
 > [[WindowSelectionChangedHandler]] **ActiveWindowSelectionChanged**
 
@@ -13,7 +13,7 @@ NOTE: *Note that the currentSelections is passed for convenience; it is always t
 
 ----
 
-#### ShuttingDown
+## ShuttingDown
 
 > CancelEventHandler **ShuttingDown**
 
@@ -21,7 +21,7 @@ Raised when Paratext starts shutting down
 
 ----
 
-#### VerseRefChanged
+## VerseRefChanged
 
 > [[ReferenceChangedHandler]] **VerseRefChanged**
 
@@ -31,7 +31,7 @@ Raised when the Scripture reference is changed.
 
 # Properties
 
-#### ActiveWindowState
+## ActiveWindowState
 
 > [[IParatextChildState]] **ActiveWindowState**
 
@@ -41,7 +41,7 @@ NOTE: *During Paratext startup, the state of the active window might be undefine
 
 ----
 
-#### AllEnhancedResources
+## AllEnhancedResources
 
 > IReadOnlyList<[[IReadOnlyProject]]> **AllEnhancedResources**
 
@@ -49,7 +49,7 @@ Get all of the enhanced resource projects on the user's machine
 
 ----
 
-#### AllOpenWindows
+## AllOpenWindows
 
 > IReadOnlyList<[[IParatextChildState]]> **AllOpenWindows**
 
@@ -59,7 +59,7 @@ NOTE: *During Paratext startup, the state of the open windows might be undefined
 
 ----
 
-#### AllResources
+## AllResources
 
 > IReadOnlyList<[[IReadOnlyProject]]> **AllResources**
 
@@ -67,7 +67,7 @@ Get all of the resource projects on the user's machine
 
 ----
 
-#### ApplicationName
+## ApplicationName
 
 > string **ApplicationName**
 
@@ -75,7 +75,7 @@ Gets the host application name.
 
 ----
 
-#### ApplicationVersion
+## ApplicationVersion
 
 > Version **ApplicationVersion**
 
@@ -83,7 +83,7 @@ Gets the version of the host application
 
 ----
 
-#### BiblicalTermsWindow
+## BiblicalTermsWindow
 
 > [[IBiblicalTermsWindow]] **BiblicalTermsWindow**
 
@@ -93,7 +93,7 @@ NOTE: *Even if the Biblical Terms tool window is not showing in Paratext, this w
 
 ----
 
-#### DefaultKeyboard
+## DefaultKeyboard
 
 > [[IKeyboard]] **DefaultKeyboard**
 
@@ -101,7 +101,7 @@ Gets the default keyboard for the system default input language.
 
 ----
 
-#### ReferenceList
+## ReferenceList
 
 > [[IReferenceListWindow]] **ReferenceList**
 
@@ -111,7 +111,7 @@ NOTE: *Even if the list window is not showing in Paratext, this will return a va
 
 ----
 
-#### UserInfo
+## UserInfo
 
 > [[IUserInfo]] **UserInfo**
 
@@ -119,7 +119,7 @@ Gets an object representing the current user
 
 ----
 
-#### UserSettings
+## UserSettings
 
 > [[IUserSettings]] **UserSettings**
 
@@ -129,7 +129,7 @@ The per-user settings currently in effect
 
 # Methods
 
-#### DeletePluginData
+## DeletePluginData
 
 > void **DeletePluginData**([[IPluginObject]] obj, string dataIdentifier)
 
@@ -147,7 +147,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### FlushLog
+## FlushLog
 
 > void **FlushLog**()
 
@@ -155,7 +155,7 @@ Forces any outstanding writes to the log file to be flushed to disk.
 
 ----
 
-#### GetAllProjects
+## GetAllProjects
 
 > IReadOnlyList<[[IProject]]> **GetAllProjects**()
 
@@ -163,7 +163,7 @@ Get all of the non resource projects on the user's machine
 
 ----
 
-#### GetAllProjects
+## GetAllProjects
 
 > IReadOnlyList<[[IProject]]> **GetAllProjects**(bool includeResources)
 
@@ -175,7 +175,7 @@ Parameter|Description
 
 ----
 
-#### GetBiblicalTermList
+## GetBiblicalTermList
 
 > [[IBiblicalTermList]] **GetBiblicalTermList**([[BiblicalTermListType]] type)
 
@@ -183,7 +183,7 @@ Gets the requested list of biblical terms.
 
 ----
 
-#### GetPluginData
+## GetPluginData
 
 > TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
@@ -202,7 +202,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### GetPluginDataModifiedTime
+## GetPluginDataModifiedTime
 
 > DateTime **GetPluginDataModifiedTime**([[IPluginObject]] obj, string dataIdentifier)
 
@@ -221,7 +221,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### GetStandardVersification
+## GetStandardVersification
 
 > [[IVersification]] **GetStandardVersification**([[StandardScrVersType]] type)
 
@@ -233,7 +233,7 @@ Exception|Condition
 
 ----
 
-#### GetXmlMerger
+## GetXmlMerger
 
 > [[IDataFileMerger]] **GetXmlMerger**([[XMLDataMergeInfo]] mergeInfo)
 
@@ -249,7 +249,7 @@ Exception|Condition
 
 ----
 
-#### Log
+## Log
 
 > void **Log**([[IPluginObject]] obj, string logFormatStr, params object[] formatArguments)
 
@@ -265,7 +265,7 @@ Parameter|Description
 
 ----
 
-#### OpenDictionaryWindowFor
+## OpenDictionaryWindowFor
 
 > void **OpenDictionaryWindowFor**([[IReadOnlyProject]] project, [[OpenWindowBehavior]] behavior, string dictionaryEntry)
 
@@ -279,7 +279,7 @@ Parameter|Description
 
 ----
 
-#### OpenEnhancedResourceWindowFor
+## OpenEnhancedResourceWindowFor
 
 > void **OpenEnhancedResourceWindowFor**([[IReadOnlyProject]] project, [[OpenWindowBehavior]] behavior, [[IVerseRef]] verseRef)
 
@@ -293,7 +293,7 @@ Parameter|Description
 
 ----
 
-#### OpenSLTWindowFor
+## OpenSLTWindowFor
 
 > void **OpenSLTWindowFor**([[SLTProject]] project, [[OpenWindowBehavior]] behavior, [[IVerseRef]] verseRef, int wordToSelect=-1)
 
@@ -308,7 +308,7 @@ Parameter|Description
 
 ----
 
-#### OpenTextWindowFor
+## OpenTextWindowFor
 
 > void **OpenTextWindowFor**([[IReadOnlyProject]] project, [[OpenWindowBehavior]] behavior, [[IVerseRef]] verseRef)
 
@@ -322,7 +322,7 @@ Parameter|Description
 
 ----
 
-#### PutPluginData
+## PutPluginData
 
 > void **PutPluginData**([[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
@@ -341,7 +341,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### SetReferenceForSyncGroup
+## SetReferenceForSyncGroup
 
 > void **SetReferenceForSyncGroup**([[IVerseRef]] verseRef, [[SyncReferenceGroup]] group)
 
@@ -349,7 +349,7 @@ Sets the Scripture reference for the specified synchronized reference group (i.e
 
 ----
 
-#### ShowEmbeddedUi< T >
+## ShowEmbeddedUi< T >
 
 > void **ShowEmbeddedUi< T >**(T control, [[IProject]] project)
 

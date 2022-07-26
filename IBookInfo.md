@@ -3,7 +3,7 @@ An object representing information about a book in a project
 
 # Properties
 
-#### Code
+## Code
 
 > string **Code**
 
@@ -11,7 +11,7 @@ The standard 3-letter book code
 
 ----
 
-#### InProjectScope
+## InProjectScope
 
 > bool **InProjectScope**
 
@@ -19,7 +19,7 @@ Gets whether this book is defined as being part of the project scope
 
 ----
 
-#### Number
+## Number
 
 > int **Number**
 

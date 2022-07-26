@@ -3,19 +3,19 @@ Type of Unicode normalization
 
 # Values
 
-#### NFC
+## NFC
 
 Content is normalized to composed form
 
 ----
 
-#### NFD
+## NFD
 
 Content is normalized to decomposed form.
 
 ----
 
-#### Unspecified
+## Unspecified
 
 Normalization form was not specified. The content may contain both NFC and NFD characters. This value is generally discouraged inside Paratext.
 

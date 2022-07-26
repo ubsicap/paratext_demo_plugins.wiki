@@ -3,7 +3,7 @@ A base interface implemented by [[IUSFMMarkerToken]], [[IUSFMTextToken]] and [[I
 
 # Properties
 
-#### IsFigure
+## IsFigure
 
 > bool **IsFigure**
 
@@ -11,7 +11,7 @@ True if the token is part of a figure.
 
 ----
 
-#### IsFootnoteOrCrossReference
+## IsFootnoteOrCrossReference
 
 > bool **IsFootnoteOrCrossReference**
 
@@ -19,7 +19,7 @@ True if the token is part of a footnote or cross reference
 
 ----
 
-#### IsMetadata
+## IsMetadata
 
 > bool **IsMetadata**
 
@@ -27,7 +27,7 @@ Determines if the token is metadata (as opposed to publishable material)
 
 ----
 
-#### IsPublishableVernacular
+## IsPublishableVernacular
 
 > bool **IsPublishableVernacular**
 
@@ -35,7 +35,7 @@ Determines if the token is in publishable (not metadata) vernacular material
 
 ----
 
-#### IsScripture
+## IsScripture
 
 > bool **IsScripture**
 
@@ -43,7 +43,7 @@ Determines if the token is in Scripture (includes chapter/verse numbers)
 
 ----
 
-#### IsSpecial
+## IsSpecial
 
 > bool **IsSpecial**
 
@@ -51,7 +51,7 @@ True if the token is part of a special indivisible group of tokens (link, catego
 
 ----
 
-#### VerseOffset
+## VerseOffset
 
 > int **VerseOffset**
 
@@ -59,7 +59,7 @@ Character offset of start of token in verse
 
 ----
 
-#### VerseRef
+## VerseRef
 
 > [[IVerseRef]] **VerseRef**
 

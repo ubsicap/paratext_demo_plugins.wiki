@@ -3,7 +3,7 @@ Represents a menu item that is to be inserted into an existing Paratext child wi
 
 # Events
 
-#### LocalizedTextNeeded
+## LocalizedTextNeeded
 
 > [[LocalizeTextHandler]] **LocalizedTextNeeded**
 
@@ -13,7 +13,7 @@ Fired when localized text is needed in a specific locale
 
 # Properties
 
-#### GetSource
+## GetSource
 
 > Func<[[IProject]], [[IPluginAnnotationSource]]> **GetSource**
 
@@ -21,7 +21,7 @@ The function to invoke to get the annotation source for a particular project.
 
 ----
 
-#### ImagePath
+## ImagePath
 
 > string **ImagePath**
 
@@ -31,7 +31,7 @@ The file path to an image to show for the menu. Path can be relative to the plug
 
 # Methods
 
-#### GetText
+## GetText
 
 > string **GetText**(string locale)
 
@@ -43,7 +43,7 @@ Parameter|Description
 
 ----
 
-#### PluginAnnotationMenuEntry
+## PluginAnnotationMenuEntry
 
 > **PluginAnnotationMenuEntry**(string defaultText, Func< [[IProject]], [[IPluginAnnotationSource]] > getSource, string imagePath=null)
 

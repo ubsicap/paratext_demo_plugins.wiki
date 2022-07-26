@@ -3,79 +3,79 @@ Type of project
 
 # Values
 
-#### Auxiliary
+## Auxiliary
 
 A standard project that goes with a base project used for anything related to the project that doesn't fit into another derived type.
 
 ----
 
-#### BackTranslation
+## BackTranslation
 
 A back translation of another translation
 
 ----
 
-#### ConsultantNotes
+## ConsultantNotes
 
 Collection of consultant notes
 
 ----
 
-#### Daughter
+## Daughter
 
 A translation based on a front translation
 
 ----
 
-#### Dictionary
+## Dictionary
 
 A dictionary project
 
 ----
 
-#### EnhancedResource
+## EnhancedResource
 
 An Enhanced Resource, a published resource that has text mapped to Hebrew/Greek source text.
 
 ----
 
-#### SourceLanguage
+## SourceLanguage
 
 A source language project
 
 ----
 
-#### Standard
+## Standard
 
 A standard translation with no base project
 
 ----
 
-#### StudyBible
+## StudyBible
 
 A study Bible based on an original text
 
 ----
 
-#### StudyBibleAdditions
+## StudyBibleAdditions
 
 A study Bible additions project
 
 ----
 
-#### TransliterationManual
+## TransliterationManual
 
 A manual transliteration of a text
 
 ----
 
-#### TransliterationWithEncoder
+## TransliterationWithEncoder
 
 An automated transliteration of a text
 
 ----
 
-#### Xml
+## Xml
 
 A project stored in xml format
 

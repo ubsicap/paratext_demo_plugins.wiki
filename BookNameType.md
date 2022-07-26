@@ -3,31 +3,31 @@ The type of book name selection
 
 # Values
 
-#### Abbreviation
+## Abbreviation
 
 The abbreviation form
 
 ----
 
-#### CrossReferencesForm
+## CrossReferencesForm
 
 The form of book names used when formatting cross references (\xt)
 
 ----
 
-#### LongName
+## LongName
 
 The abbreviation form
 
 ----
 
-#### ParallelPassagesForm
+## ParallelPassagesForm
 
 The form of book names used when formatting parallel passage references, figures, etc. (\r, \mr, \sr, \rq, \ior, \fig)
 
 ----
 
-#### ShortName
+## ShortName
 
 The abbreviation form
 

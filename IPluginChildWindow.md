@@ -3,7 +3,7 @@ Represents the window owning an embedded control. Paratext creates one of these 
 
 # Events
 
-#### MegaMenuShowing
+## MegaMenuShowing
 
 > [[MegaMenuShowingHandler]] **MegaMenuShowing**
 
@@ -11,7 +11,7 @@ Raised when the mega menu for this window is about to be shown.
 
 ----
 
-#### ProjectChanged
+## ProjectChanged
 
 > [[ProjectChangedHandler]] **ProjectChanged**
 
@@ -19,7 +19,7 @@ Raised when the user changes the project for this window. Unless AllowUserToChan
 
 ----
 
-#### SaveRequested
+## SaveRequested
 
 > [[SaveRequestedHandler]] **SaveRequested**
 
@@ -27,7 +27,7 @@ Raised when the user requests a save.
 
 ----
 
-#### VerseRefChanged
+## VerseRefChanged
 
 > [[ChildWindowReferenceChangedHandler]] **VerseRefChanged**
 
@@ -35,7 +35,7 @@ Raised when the Scripture reference is changed.
 
 ----
 
-#### WindowClosing
+## WindowClosing
 
 > [[ChildWindowClosingHandler]] **WindowClosing**
 
@@ -45,7 +45,7 @@ Raised when preparing to close.
 
 # Properties
 
-#### AllowUserToChangeProject
+## AllowUserToChangeProject
 
 > bool **AllowUserToChangeProject**
 
@@ -53,7 +53,7 @@ Set to false to keep the user from changing the project set on this window. (Def
 
 ----
 
-#### CurrentState
+## CurrentState
 
 > [[IParatextChildState]] **CurrentState**
 
@@ -61,7 +61,7 @@ Gets the current state of the window.
 
 ----
 
-#### Icon
+## Icon
 
 > Icon **Icon**
 
@@ -71,7 +71,7 @@ Icon displayed in the titlebar of the hosting window.
 
 # Methods
 
-#### SetReference
+## SetReference
 
 > void **SetReference**([[IVerseRef]] newReference)
 
@@ -79,7 +79,7 @@ A plugin should call this to notify its parent window if its notion of the curre
 
 ----
 
-#### SetTitle
+## SetTitle
 
 > void **SetTitle**(string title, bool appendReference=true, bool appendProject=true)
 

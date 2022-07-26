@@ -3,7 +3,7 @@ An object representing the renderings of a Biblical Term
 
 # Properties
 
-#### IsGuess
+## IsGuess
 
 > bool **IsGuess**
 
@@ -11,7 +11,7 @@ True if the returned renderings from the Renderings property are all guessed by 
 
 ----
 
-#### Renderings
+## Renderings
 
 > IReadOnlyList<string> **Renderings**
 
@@ -19,7 +19,7 @@ List of renderings associated with the term. The most frequently occurring rende
 
 ----
 
-#### TermLemma
+## TermLemma
 
 > string **TermLemma**
 

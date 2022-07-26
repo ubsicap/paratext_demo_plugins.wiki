@@ -3,7 +3,7 @@ Base interface for markers that contain styling information
 
 # Properties
 
-#### Bold
+## Bold
 
 > bool? **Bold**
 
@@ -11,7 +11,7 @@ Specifies whether bold formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Color
+## Color
 
 > Color? **Color**
 
@@ -19,7 +19,7 @@ Color of the text or null if unspecified.
 
 ----
 
-#### FontFamily
+## FontFamily
 
 > string **FontFamily**
 
@@ -27,7 +27,7 @@ Font to use or null if using the default for the language
 
 ----
 
-#### FontSize
+## FontSize
 
 > int? **FontSize**
 
@@ -35,7 +35,7 @@ Font size to use or null if using the default for the language
 
 ----
 
-#### Italic
+## Italic
 
 > bool? **Italic**
 
@@ -43,7 +43,7 @@ Specifies whether italics formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Marker
+## Marker
 
 > string **Marker**
 
@@ -51,7 +51,7 @@ The marker (without the leading backslash or trailing space)
 
 ----
 
-#### Name
+## Name
 
 > string **Name**
 
@@ -59,7 +59,7 @@ The name of the marker/style
 
 ----
 
-#### SmallCaps
+## SmallCaps
 
 > bool? **SmallCaps**
 
@@ -67,7 +67,7 @@ Specifies whether small-cap formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Subscript
+## Subscript
 
 > bool? **Subscript**
 
@@ -75,7 +75,7 @@ Specifies whether subscript formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Superscript
+## Superscript
 
 > bool? **Superscript**
 
@@ -83,7 +83,7 @@ Specifies whether superscript formatting should be on or off. Null if unspecifie
 
 ----
 
-#### Underline
+## Underline
 
 > bool? **Underline**
 

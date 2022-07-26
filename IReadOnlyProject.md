@@ -3,7 +3,7 @@ A Paratext project
 
 # Properties
 
-#### ID
+## ID
 
 > string **ID**
 
@@ -11,7 +11,7 @@ Gets the unique ID of the project
 
 ----
 
-#### IsResource
+## IsResource
 
 > bool **IsResource**
 
@@ -19,7 +19,7 @@ Returns a boolean value determining if the read-only project is a resource
 
 ----
 
-#### Language
+## Language
 
 > [[IProjectLanguage]] **Language**
 
@@ -27,7 +27,7 @@ Gets the language of the project.
 
 ----
 
-#### LanguageName
+## LanguageName
 
 > string **LanguageName**
 
@@ -37,7 +37,7 @@ NOTE: *This may or may not match one of the known names associated with the lang
 
 ----
 
-#### LongName
+## LongName
 
 > string **LongName**
 
@@ -45,7 +45,7 @@ Gets the long name of the project
 
 ----
 
-#### ShortName
+## ShortName
 
 > string **ShortName**
 
@@ -53,7 +53,7 @@ Gets the short name of the project
 
 ----
 
-#### Type
+## Type
 
 > [[ProjectType]] **Type**
 

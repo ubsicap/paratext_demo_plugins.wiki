@@ -3,7 +3,7 @@ Object representing the (one and only) list of references.
 
 # Events
 
-#### ItemDoubleClicked
+## ItemDoubleClicked
 
 > [[ItemDoubleClickedHandler]] **ItemDoubleClicked**
 
@@ -13,7 +13,7 @@ NOTE: *DisplayedListItems*
 
 ----
 
-#### ListChanged
+## ListChanged
 
 > Action **ListChanged**
 
@@ -23,7 +23,7 @@ NOTE: *DisplayedListItems*
 
 ----
 
-#### SelectedItemChanged
+## SelectedItemChanged
 
 > Action **SelectedItemChanged**
 
@@ -35,7 +35,7 @@ NOTE: *DisplayedListItems*
 
 # Properties
 
-#### AllListItems
+## AllListItems
 
 > IReadOnlyList<[[IReferenceListItem]]> **AllListItems**
 
@@ -43,7 +43,7 @@ Gets the list of all items in the list window (unfiltered, sorted by reference).
 
 ----
 
-#### DisplayedListItems
+## DisplayedListItems
 
 > IReadOnlyList<[[IReferenceListItem]]> **DisplayedListItems**
 
@@ -51,7 +51,7 @@ Gets the list of items currently displayed in the list window (as sorted and fil
 
 ----
 
-#### Project
+## Project
 
 > [[IProject]] **Project**
 
@@ -59,7 +59,7 @@ The project associated with the current list of items, if any. If the list windo
 
 ----
 
-#### SelectedItems
+## SelectedItems
 
 > IReadOnlyList<[[IReferenceListItem]]> **SelectedItems**
 
@@ -69,7 +69,7 @@ Gets all of the currently selected items
 
 # Methods
 
-#### IsItemDenied
+## IsItemDenied
 
 > bool **IsItemDenied**([[IReferenceListItem]] item)
 
@@ -77,7 +77,7 @@ Returns whether the specified item (i.e. error or warning) has been denied by th
 
 ----
 
-#### Load
+## Load
 
 > void **Load**([[IProject]] project, string description, IReadOnlyList< [[IReferenceListItem]] > items, bool allowDeny=false, Action< [[IProgressInfo]] > rerun=null)
 

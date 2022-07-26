@@ -3,11 +3,11 @@ Type of new project
 
 # Values
 
-#### XMLDictionary
+## XMLDictionary
 
 ----
 
-#### XmlResource
+## XmlResource
 
 ----
 

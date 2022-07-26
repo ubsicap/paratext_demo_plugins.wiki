@@ -5,7 +5,7 @@ NOTE: *When disposed, the lock will be released. If any changes were made using 
 
 # Methods
 
-#### SendNotifications
+## SendNotifications
 
 > void **SendNotifications**()
 

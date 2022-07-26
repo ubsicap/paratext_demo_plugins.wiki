@@ -3,7 +3,7 @@ Optional interface to be implemented by Paratext plugins that want to be able to
 
 # Methods
 
-#### ReportUnhandledException
+## ReportUnhandledException
 
 > bool **ReportUnhandledException**(Exception exception)
 

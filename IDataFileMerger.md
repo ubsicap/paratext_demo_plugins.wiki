@@ -5,7 +5,7 @@ NOTE: *For a standard XML-based merger that uses [[XMLDataMergeInfo]], use [IPlu
 
 # Methods
 
-#### Merge
+## Merge
 
 > string **Merge**(string theirs, string mine, string parent)
 

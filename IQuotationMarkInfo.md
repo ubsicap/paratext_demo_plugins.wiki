@@ -3,7 +3,7 @@ Project quotation mark information
 
 # Properties
 
-#### AlternateLevels
+## AlternateLevels
 
 > IReadOnlyList<[[IQuotationMarkLevel]]> **AlternateLevels**
 
@@ -13,7 +13,7 @@ NOTE: *Typically this will only contain a single level and is used for a "dialog
 
 ----
 
-#### FirstLevelCloserClosesAllLevels
+## FirstLevelCloserClosesAllLevels
 
 > bool **FirstLevelCloserClosesAllLevels**
 
@@ -21,7 +21,7 @@ Gets whether the closer for the first level implicitly closes all open nested le
 
 ----
 
-#### PrimaryLevels
+## PrimaryLevels
 
 > IReadOnlyList<[[IQuotationMarkLevel]]> **PrimaryLevels**
 
@@ -31,7 +31,7 @@ List of levels defined for the primary quotation mark system.
 
 # Methods
 
-#### IsContinuerRequired
+## IsContinuerRequired
 
 > bool **IsContinuerRequired**(string inParagraphStyle, string previousParagraphStyle)
 

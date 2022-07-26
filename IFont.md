@@ -3,7 +3,7 @@ Object representing a font
 
 # Properties
 
-#### Features
+## Features
 
 > string **Features**
 
@@ -11,7 +11,7 @@ A comma-separated list of selected feature options for a Graphite font. REVIEW: 
 
 ----
 
-#### FontFamily
+## FontFamily
 
 > string **FontFamily**
 
@@ -19,7 +19,7 @@ Name of the font family, which represents a group of fonts that have a similar f
 
 ----
 
-#### Language
+## Language
 
 > string **Language**
 
@@ -27,7 +27,7 @@ The language tag needed to tell a Graphite font which set of customized rules to
 
 ----
 
-#### Size
+## Size
 
 > float **Size**
 

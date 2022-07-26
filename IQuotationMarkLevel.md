@@ -3,7 +3,7 @@ An object representing a (possibly nested) level of quotation marks
 
 # Properties
 
-#### Closer
+## Closer
 
 > string **Closer**
 
@@ -11,7 +11,7 @@ The characters used to mark the end of a quotation
 
 ----
 
-#### Continuer
+## Continuer
 
 > string **Continuer**
 
@@ -19,7 +19,7 @@ The characters used to mark places where the quotation continues when crossing p
 
 ----
 
-#### Opener
+## Opener
 
 > string **Opener**
 

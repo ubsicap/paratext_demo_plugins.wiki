@@ -3,7 +3,7 @@ Object representing the information for a paragraph style marker
 
 # Properties
 
-#### Bold
+## Bold
 
 > bool? **Bold**
 
@@ -11,7 +11,7 @@ Specifies whether bold formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Color
+## Color
 
 > Color? **Color**
 
@@ -19,7 +19,7 @@ Color of the text or null if unspecified.
 
 ----
 
-#### FirstLineIndent
+## FirstLineIndent
 
 > float? **FirstLineIndent**
 
@@ -27,7 +27,7 @@ Specifies the first line indent (in inches) applied or null if unspecified
 
 ----
 
-#### FontFamily
+## FontFamily
 
 > string **FontFamily**
 
@@ -35,7 +35,7 @@ Font to use or null if using the default for the language
 
 ----
 
-#### FontSize
+## FontSize
 
 > int? **FontSize**
 
@@ -43,7 +43,7 @@ Font size to use or null if using the default for the language
 
 ----
 
-#### Italic
+## Italic
 
 > bool? **Italic**
 
@@ -51,7 +51,7 @@ Specifies whether italics formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Justification
+## Justification
 
 > Justification? **Justification**
 
@@ -59,7 +59,7 @@ Specifies the type of justification applied or null if unspecified.
 
 ----
 
-#### LeftMargin
+## LeftMargin
 
 > float? **LeftMargin**
 
@@ -67,7 +67,7 @@ Specifies the left margin (in inches) applied or null if unspecified
 
 ----
 
-#### LineSpacing
+## LineSpacing
 
 > float? **LineSpacing**
 
@@ -75,7 +75,7 @@ Specifies the line spacing (in percentage of the font height) applied or null if
 
 ----
 
-#### Marker
+## Marker
 
 > string **Marker**
 
@@ -83,7 +83,7 @@ The marker (without the leading backslash or trailing space)
 
 ----
 
-#### Name
+## Name
 
 > string **Name**
 
@@ -91,7 +91,7 @@ The name of the marker/style
 
 ----
 
-#### RightMargin
+## RightMargin
 
 > float? **RightMargin**
 
@@ -99,7 +99,7 @@ Specifies the right margin (in inches) applied or null if unspecified
 
 ----
 
-#### SmallCaps
+## SmallCaps
 
 > bool? **SmallCaps**
 
@@ -107,7 +107,7 @@ Specifies whether small-cap formatting should be on or off. Null if unspecified.
 
 ----
 
-#### SpaceAfter
+## SpaceAfter
 
 > int? **SpaceAfter**
 
@@ -115,7 +115,7 @@ Specifies the space after (in points) applied or null if unspecified
 
 ----
 
-#### SpaceBefore
+## SpaceBefore
 
 > int? **SpaceBefore**
 
@@ -123,7 +123,7 @@ Specifies the space before (in points) applied or null if unspecified
 
 ----
 
-#### Subscript
+## Subscript
 
 > bool? **Subscript**
 
@@ -131,7 +131,7 @@ Specifies whether subscript formatting should be on or off. Null if unspecified.
 
 ----
 
-#### Superscript
+## Superscript
 
 > bool? **Superscript**
 
@@ -139,7 +139,7 @@ Specifies whether superscript formatting should be on or off. Null if unspecifie
 
 ----
 
-#### Underline
+## Underline
 
 > bool? **Underline**
 

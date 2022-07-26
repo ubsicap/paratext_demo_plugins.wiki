@@ -3,7 +3,7 @@ Object representing the (one and only) Biblical Terms tool window.
 
 # Events
 
-#### SelectedItemChanged
+## SelectedItemChanged
 
 > Action **SelectedItemChanged**
 
@@ -15,7 +15,7 @@ NOTE: *SelectedItems*
 
 # Properties
 
-#### Project
+## Project
 
 > [[IProject]] **Project**
 
@@ -23,7 +23,7 @@ The primary project associated with the renderings for the current list of items
 
 ----
 
-#### SelectedItems
+## SelectedItems
 
 > IReadOnlyList<[[IBiblicalTerm]]> **SelectedItems**
 
@@ -33,7 +33,7 @@ Gets all of the currently selected items
 
 # Methods
 
-#### Load
+## Load
 
 > Task **Load**([[IProject]] project, [[IBiblicalTerm]] termToSelect=null, [[IBiblicalTermList]] listToShow=null)
 
@@ -47,7 +47,7 @@ Parameter|Description
 
 ----
 
-#### LoadFilteredList
+## LoadFilteredList
 
 > Task **LoadFilteredList**([[IProject]] project, IReadOnlyList< [[IBiblicalTerm]] > termsToInclude, [[IBiblicalTermList]] listToShow=null)
 

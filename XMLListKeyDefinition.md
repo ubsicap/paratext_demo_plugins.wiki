@@ -3,7 +3,7 @@ The information for defining a list-level in an XML file
 
 # Properties
 
-#### ListItemKeyExpression
+## ListItemKeyExpression
 
 > XPathExpression **ListItemKeyExpression**
 
@@ -11,7 +11,7 @@ XPath expression which returns the primary key of list elements which uniquely i
 
 ----
 
-#### Root
+## Root
 
 > XPathExpression **Root**
 
@@ -21,7 +21,7 @@ XPath expression which matches root element of a list
 
 # Methods
 
-#### XMLListKeyDefinition
+## XMLListKeyDefinition
 
 > **XMLListKeyDefinition**(string root, string listItemKeyExpression)
 
@@ -32,7 +32,7 @@ Parameter|Description
 
 ----
 
-#### XMLListKeyDefinition
+## XMLListKeyDefinition
 
 > **XMLListKeyDefinition**(XPathExpression root, XPathExpression listItemKeyExpression)
 

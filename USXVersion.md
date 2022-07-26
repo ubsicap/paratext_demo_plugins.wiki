@@ -3,19 +3,19 @@ USX version
 
 # Values
 
-#### Latest
+## Latest
 
 The latest version of USX (currently 3.0)
 
 ----
 
-#### V3_0
+## V3_0
 
 3.0
 
 ----
 
-#### V3_x
+## V3_x
 
 The latest version of 3 (currently 3.0)
 

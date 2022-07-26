@@ -5,13 +5,13 @@ NOTE: *This enumeration can grow, so plugins should handle the "default" case*
 
 # Values
 
-#### V2_5
+## V2_5
 
 2.5
 
 ----
 
-#### V3_0
+## V3_0
 
 3.0
 

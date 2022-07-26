@@ -3,61 +3,61 @@ The type of data that was changed
 
 # Values
 
-#### DataBiblicalTerms
+## DataBiblicalTerms
 
 The Project Biblical Terms changed or a different list of terms for the project was selected
 
 ----
 
-#### DataBiblicalTermsRenderings
+## DataBiblicalTermsRenderings
 
 The Biblical Term renderings
 
 ----
 
-#### DataNotes
+## DataNotes
 
 The project notes
 
 ----
 
-#### SettingBaseProject
+## SettingBaseProject
 
 The base project (for derived project types)
 
 ----
 
-#### SettingLanguageName
+## SettingLanguageName
 
 The language name
 
 ----
 
-#### SettingNotesKeyboard
+## SettingNotesKeyboard
 
 The notes keyboard used by the project
 
 ----
 
-#### SettingUSFMVersion
+## SettingUSFMVersion
 
 The USFM version used by the project
 
 ----
 
-#### SettingVernacularKeyboard
+## SettingVernacularKeyboard
 
 The vernacular keyboard used by the project
 
 ----
 
-#### SettingVersification
+## SettingVersification
 
 The versification setting for the project
 
 ----
 
-#### WholeProject
+## WholeProject
 
 Catastrophic update involving a big chunk of the project (e.g. a send/receive or language setting change)
 

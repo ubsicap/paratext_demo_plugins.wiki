@@ -3,7 +3,7 @@ A span of text that has formatting specified.
 
 # Properties
 
-#### Language
+## Language
 
 > [[ILanguage]] **Language**
 
@@ -11,7 +11,7 @@ The language in which the text is written. If null, the language is the [ICommen
 
 ----
 
-#### Style
+## Style
 
 > [[Style]] **Style**
 
@@ -19,7 +19,7 @@ Flags indicating the style
 
 ----
 
-#### Text
+## Text
 
 > string **Text**
 
@@ -29,7 +29,7 @@ The text of the string. Cannot be null or empty.
 
 # Methods
 
-#### FormattedString
+## FormattedString
 
 > **FormattedString**(string text, [[ILanguage]] language=null, [[Style]] style=[Style.Plain](./Style#Plain))
 
@@ -41,7 +41,7 @@ Exception|Condition
 
 ----
 
-#### ToString
+## ToString
 
 > override string **ToString**()
 

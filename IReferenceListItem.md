@@ -3,7 +3,7 @@ Object representing a list item in the [[IReferenceListWindow]]
 
 # Properties
 
-#### AfterContext
+## AfterContext
 
 > string **AfterContext**
 
@@ -11,7 +11,7 @@ The raw USFM text following the SelectedText (typically the remainder of the ver
 
 ----
 
-#### BeforeContext
+## BeforeContext
 
 > string **BeforeContext**
 
@@ -19,7 +19,7 @@ The raw USFM text preceding the SelectedText (typically the entirety of the vers
 
 ----
 
-#### Message
+## Message
 
 > string **Message**
 
@@ -27,7 +27,7 @@ An optional (localized) message (error, etc.) associated with this item. If not 
 
 ----
 
-#### MessageId
+## MessageId
 
 > string **MessageId**
 
@@ -37,7 +37,7 @@ NOTE: *If the Message is not null and the Severity is not [SeverityLevel.Informa
 
 ----
 
-#### Offset
+## Offset
 
 > int **Offset**
 
@@ -45,7 +45,7 @@ The character offset (in the raw USFM data) starting from the point before the \
 
 ----
 
-#### SelectedText
+## SelectedText
 
 > string **SelectedText**
 
@@ -53,7 +53,7 @@ The selected text represented by this object. Can be an empty string (representi
 
 ----
 
-#### Severity
+## Severity
 
 > [[SeverityLevel]] **Severity**
 
@@ -61,7 +61,7 @@ An indicator of the severity of the item.
 
 ----
 
-#### VerseRefEnd
+## VerseRefEnd
 
 > [[IVerseRef]] **VerseRefEnd**
 
@@ -69,7 +69,7 @@ The verse where the selection ends.
 
 ----
 
-#### VerseRefStart
+## VerseRefStart
 
 > [[IVerseRef]] **VerseRefStart**
 

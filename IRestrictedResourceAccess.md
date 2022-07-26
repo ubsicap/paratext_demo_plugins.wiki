@@ -3,7 +3,7 @@ Access to restricted api functionality to get the usx and usfm of resources.
 
 # Properties
 
-#### ResourceAccessToken
+## ResourceAccessToken
 
 > string **ResourceAccessToken**
 

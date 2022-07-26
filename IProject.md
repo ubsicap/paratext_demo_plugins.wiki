@@ -3,7 +3,7 @@ A non-resource Paratext project
 
 # Events
 
-#### ProjectDataChanged
+## ProjectDataChanged
 
 > [[ProjectDataChangedHandler]] **ProjectDataChanged**
 
@@ -11,7 +11,7 @@ Raised when a Project setting or other data is changed.
 
 ----
 
-#### ProjectDeleted
+## ProjectDeleted
 
 > Action **ProjectDeleted**
 
@@ -19,7 +19,7 @@ Raised when the project is deleted
 
 ----
 
-#### ScriptureDataChanged
+## ScriptureDataChanged
 
 > [[ScriptureDataChangedHandler]] **ScriptureDataChanged**
 
@@ -31,7 +31,7 @@ NOTE: *The book number will be zero if the content of multiple books changed. Th
 
 # Properties
 
-#### AvailableBooks
+## AvailableBooks
 
 > IReadOnlyList<[[IBookInfo]]> **AvailableBooks**
 
@@ -39,7 +39,7 @@ Gets the books that are available in the project.
 
 ----
 
-#### AvailableNotesLanguages
+## AvailableNotesLanguages
 
 > IReadOnlyList<[[ILanguage]]> **AvailableNotesLanguages**
 
@@ -49,7 +49,7 @@ NOTE: *This includes any that are defined in the project plus any others defined
 
 ----
 
-#### BaseProject
+## BaseProject
 
 > [[IProject]] **BaseProject**
 
@@ -57,7 +57,7 @@ Gets the base project; or null, if not based on another project.
 
 ----
 
-#### BiblicalTermList
+## BiblicalTermList
 
 > [[IBiblicalTermList]] **BiblicalTermList**
 
@@ -67,7 +67,7 @@ NOTE: *If enumerating the terms, caller should subscribe to ProjectDataChanged, 
 
 ----
 
-#### CanBeRegistered
+## CanBeRegistered
 
 > bool **CanBeRegistered**
 
@@ -77,7 +77,7 @@ NOTE: *IsRegistered*
 
 ----
 
-#### FrontBackMarkerInformation
+## FrontBackMarkerInformation
 
 > IReadOnlyList<[[IMarkerInfo]]> **FrontBackMarkerInformation**
 
@@ -87,7 +87,7 @@ NOTE: *[[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], [[INoteMarkerInfo]]*
 
 ----
 
-#### ID
+## ID
 
 > string **ID**
 
@@ -95,7 +95,7 @@ Gets the unique ID of the project
 
 ----
 
-#### IsRegistered
+## IsRegistered
 
 > bool **IsRegistered**
 
@@ -105,7 +105,7 @@ NOTE: *This will always return false for projects that can not be registered.<br
 
 ----
 
-#### IsResource
+## IsResource
 
 > bool **IsResource**
 
@@ -113,7 +113,7 @@ Returns a boolean value determining if the read-only project is a resource
 
 ----
 
-#### Language
+## Language
 
 > [[IProjectLanguage]] **Language**
 
@@ -121,7 +121,7 @@ Gets the language of the project.
 
 ----
 
-#### LanguageName
+## LanguageName
 
 > string **LanguageName**
 
@@ -131,7 +131,7 @@ NOTE: *This may or may not match one of the known names associated with the lang
 
 ----
 
-#### LongName
+## LongName
 
 > string **LongName**
 
@@ -139,7 +139,7 @@ Gets the long name of the project
 
 ----
 
-#### NonObserverUsers
+## NonObserverUsers
 
 > IReadOnlyList<[[IUserInfo]]> **NonObserverUsers**
 
@@ -147,7 +147,7 @@ Gets the users who have a non-Observer role on the project.
 
 ----
 
-#### NormalizationType
+## NormalizationType
 
 > [[NormalizationType]] **NormalizationType**
 
@@ -155,7 +155,7 @@ The normalization form used by the project
 
 ----
 
-#### NotesKeyboard
+## NotesKeyboard
 
 > [[IKeyboard]] **NotesKeyboard**
 
@@ -163,7 +163,7 @@ Gets the "notes" keyboard (i.e., the keyboard for the default language used to w
 
 ----
 
-#### ScriptureMarkerInformation
+## ScriptureMarkerInformation
 
 > IReadOnlyList<[[IMarkerInfo]]> **ScriptureMarkerInformation**
 
@@ -173,7 +173,7 @@ NOTE: *[[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], [[INoteMarkerInfo]]*
 
 ----
 
-#### ShortName
+## ShortName
 
 > string **ShortName**
 
@@ -181,7 +181,7 @@ Gets the short name of the project
 
 ----
 
-#### Type
+## Type
 
 > [[ProjectType]] **Type**
 
@@ -189,7 +189,7 @@ Gets the type of project
 
 ----
 
-#### USFMVersion
+## USFMVersion
 
 > [[USFMVersion]] **USFMVersion**
 
@@ -197,7 +197,7 @@ The version of USFM used by the project
 
 ----
 
-#### VernacularKeyboard
+## VernacularKeyboard
 
 > [[IKeyboard]] **VernacularKeyboard**
 
@@ -205,7 +205,7 @@ Gets the default vernacular keyboard. Can be null.
 
 ----
 
-#### Versification
+## Versification
 
 > [[IVersification]] **Versification**
 
@@ -215,7 +215,7 @@ Gets the versification used by the project
 
 # Methods
 
-#### AddNote
+## AddNote
 
 > [[IProjectNote]] **AddNote**([[IWriteLock]] writeLock, [[IScriptureTextSelection]] anchor, IEnumerable< [[CommentParagraph]] > contentParagraphs, [[ILanguage]] language=null, [[IUserInfo]] assignedUser=null)
 
@@ -238,7 +238,7 @@ Exception|Condition
 
 ----
 
-#### CanEdit
+## CanEdit
 
 > bool **CanEdit**([[IPluginObject]] obj, [[DataType]] dataType=[DataType.PluginData](./DataType#PluginData))
 
@@ -251,7 +251,7 @@ Parameter|Description
 
 ----
 
-#### CanEdit
+## CanEdit
 
 > bool **CanEdit**([[IPluginObject]] obj, int bookNum, int chapterNum=0)
 
@@ -265,7 +265,7 @@ Parameter|Description
 
 ----
 
-#### CheckForRegistration
+## CheckForRegistration
 
 > bool **CheckForRegistration**()
 
@@ -279,7 +279,7 @@ Parameter|Description
 
 ----
 
-#### ConvertToUSFMString
+## ConvertToUSFMString
 
 > string **ConvertToUSFMString**(IReadOnlyList< [[IUSFMToken]] > tokens)
 
@@ -295,7 +295,7 @@ Exception|Condition
 
 ----
 
-#### DeletePluginData
+## DeletePluginData
 
 > void **DeletePluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier)
 
@@ -316,7 +316,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### FindMatchingScriptureSelections
+## FindMatchingScriptureSelections
 
 > IReadOnlyList<[[IScriptureTextSelection]]> **FindMatchingScriptureSelections**([[IVerseRef]] reference, string selectedText, string verseUsfm=null, bool wholeWord=false, bool treatAsRegex=false)
 
@@ -337,7 +337,7 @@ Exception|Condition
 
 ----
 
-#### GetBiblicalTermRenderings
+## GetBiblicalTermRenderings
 
 > [[IBiblicalTermRenderings]] **GetBiblicalTermRenderings**([[IBiblicalTerm]] term, bool guessIfNotRendered)
 
@@ -351,7 +351,7 @@ Parameter|Description
 
 ----
 
-#### GetFormattedReference
+## GetFormattedReference
 
 > string **GetFormattedReference**([[IVerseRef]] reference, [[BookNameType]] nameType)
 
@@ -367,7 +367,7 @@ Parameter|Description
 
 ----
 
-#### GetNotes
+## GetNotes
 
 > IReadOnlyList<[[IProjectNote]]> **GetNotes**(int bookNum=0, int chapterNum=0, bool unresolvedOnly=true)
 
@@ -387,7 +387,7 @@ Exception|Condition
 
 ----
 
-#### GetPluginData
+## GetPluginData
 
 > TextReader **GetPluginData**([[IPluginObject]] obj, string dataIdentifier)
 
@@ -406,7 +406,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### GetPluginDataModifiedTime
+## GetPluginDataModifiedTime
 
 > DateTime **GetPluginDataModifiedTime**([[IPluginObject]] obj, string dataIdentifier)
 
@@ -425,7 +425,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### GetScriptureSelectionForVerse
+## GetScriptureSelectionForVerse
 
 > [[IScriptureTextSelection]] **GetScriptureSelectionForVerse**([[IVerseRef]] reference, string verseUsfm=null)
 
@@ -442,7 +442,7 @@ Exception|Condition
 
 ----
 
-#### GetUSFM
+## GetUSFM
 
 > string **GetUSFM**(int bookNum, int chapterNum=0)
 
@@ -455,7 +455,7 @@ Parameter|Description
 
 ----
 
-#### GetUSFM
+## GetUSFM
 
 > string **GetUSFM**(int bookNum, int chapterNum, int verseNum)
 
@@ -469,7 +469,7 @@ Parameter|Description
 
 ----
 
-#### GetUSFMTokens
+## GetUSFMTokens
 
 > IEnumerable<[[IUSFMToken]]> **GetUSFMTokens**(int bookNum, int chapterNum=0)
 
@@ -484,7 +484,7 @@ Parameter|Description
 
 ----
 
-#### GetUSFMTokens
+## GetUSFMTokens
 
 > IEnumerable<[[IUSFMToken]]> **GetUSFMTokens**(int bookNum, int chapterNum, int verseNum)
 
@@ -500,7 +500,7 @@ Parameter|Description
 
 ----
 
-#### GetUSX
+## GetUSX
 
 > string **GetUSX**(int bookNum, bool strict=false, [[USXVersion]] version=[USXVersion.Latest](./USXVersion#Latest))
 
@@ -518,7 +518,7 @@ Exception|Condition
 
 ----
 
-#### MakeHistoryPoint
+## MakeHistoryPoint
 
 > void **MakeHistoryPoint**(string message, bool force=false)
 
@@ -531,7 +531,7 @@ Parameter|Description
 
 ----
 
-#### NormalizeText
+## NormalizeText
 
 > string **NormalizeText**(string text)
 
@@ -539,7 +539,7 @@ Normalizes the text according to the project settings (either Unicode composed o
 
 ----
 
-#### OpenRegistrationPage
+## OpenRegistrationPage
 
 > void **OpenRegistrationPage**()
 
@@ -549,7 +549,7 @@ NOTE: *For projects that can not be registered, this method does nothing.<br/>Is
 
 ----
 
-#### PutPluginData
+## PutPluginData
 
 > void **PutPluginData**([[IWriteLock]] writeLock, [[IPluginObject]] obj, string dataIdentifier, Action< TextWriter > writeData)
 
@@ -571,7 +571,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### PutUSFM
+## PutUSFM
 
 > void **PutUSFM**([[IWriteLock]] writeLock, string usfmData, int bookNum)
 
@@ -592,7 +592,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### PutUSFMTokens
+## PutUSFMTokens
 
 > void **PutUSFMTokens**([[IWriteLock]] writeLock, IReadOnlyList< [[IUSFMToken]] > tokens, int bookNum)
 
@@ -613,7 +613,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### PutUSX
+## PutUSX
 
 > void **PutUSX**([[IWriteLock]] writeLock, string usxData, bool strict=false)
 
@@ -634,7 +634,7 @@ IOException|If something went wrong accessing the file on disk
 
 ----
 
-#### RequestWriteLock
+## RequestWriteLock
 
 > [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, int bookNum, int chapterNum=0)
 
@@ -656,7 +656,7 @@ Exception|Condition
 
 ----
 
-#### RequestWriteLock
+## RequestWriteLock
 
 > [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, string pluginDataIdentifier=null)
 
@@ -677,7 +677,7 @@ Exception|Condition
 
 ----
 
-#### RequestWriteLock
+## RequestWriteLock
 
 > [[IWriteLock]] **RequestWriteLock**([[IPluginObject]] obj, Action< [[IWriteLock]] > releaseRequested, [[WriteLockScope]] lockScope)
 

@@ -3,7 +3,7 @@ An object representing a system keyboard input method
 
 # Methods
 
-#### Activate
+## Activate
 
 > void **Activate**()
 

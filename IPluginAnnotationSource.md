@@ -3,7 +3,7 @@ A source of annotations for a particular project
 
 # Events
 
-#### AnnotationsChanged
+## AnnotationsChanged
 
 > EventHandler **AnnotationsChanged**
 
@@ -13,7 +13,7 @@ Raised when annotations are changed.
 
 # Properties
 
-#### MaintainSelectionsOnWordBoundaries
+## MaintainSelectionsOnWordBoundaries
 
 > bool **MaintainSelectionsOnWordBoundaries**
 
@@ -25,7 +25,7 @@ NOTE: *true to keep selections on word boundaries*
 
 # Methods
 
-#### GetAnnotations
+## GetAnnotations
 
 > IReadOnlyList<[[IPluginAnnotation]]> **GetAnnotations**([[IVerseRef]] verseRef, string verseUsfm)
 
@@ -39,7 +39,7 @@ Parameter|Description
 
 ----
 
-#### GetStyleInfo
+## GetStyleInfo
 
 > IReadOnlyList<[[AnnotationStyle]]> **GetStyleInfo**(double zoom)
 

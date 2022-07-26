@@ -3,7 +3,7 @@ A list of biblical terms
 
 # Properties
 
-#### IsAvailable
+## IsAvailable
 
 > bool **IsAvailable**
 
@@ -11,7 +11,7 @@ Gets whether this biblical term list is available. Most of the time, this should
 
 ----
 
-#### LocalizedName
+## LocalizedName
 
 > string **LocalizedName**
 

@@ -3,7 +3,7 @@ A control that can be passed to [IWindowPluginHost.ShowEmbeddedUi](./IWindowPlug
 
 # Methods
 
-#### DoLoad
+## DoLoad
 
 > abstract void **DoLoad**([[IProgressInfo]] progressInfo)
 
@@ -11,7 +11,7 @@ Will always be called after OnAddedToParent on a separate thread from the main U
 
 ----
 
-#### GetState
+## GetState
 
 > abstract string **GetState**()
 
@@ -19,7 +19,7 @@ Gets the current state of the control, from which the control must know how to r
 
 ----
 
-#### OnAddedToParent
+## OnAddedToParent
 
 > abstract void **OnAddedToParent**([[IPluginChildWindow]] parent, [[IWindowPluginHost]] host, string state)
 

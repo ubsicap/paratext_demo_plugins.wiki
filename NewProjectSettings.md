@@ -3,7 +3,7 @@ NOTE: *This class is in ParatextInternal deliberately as we do not want normal p
 
 # Properties
 
-#### Copyright
+## Copyright
 
 > string **Copyright**
 
@@ -11,7 +11,7 @@ Gets the copyright statement for the project or null if there is none
 
 ----
 
-#### LanguageId
+## LanguageId
 
 > string **LanguageId**
 
@@ -19,7 +19,7 @@ Gets the IETF BCP-47 language tag for the language
 
 ----
 
-#### LanguageName
+## LanguageName
 
 > string **LanguageName**
 
@@ -27,7 +27,7 @@ Gets the name of the language
 
 ----
 
-#### LongName
+## LongName
 
 > string **LongName**
 
@@ -35,7 +35,7 @@ Gets the short name of the project
 
 ----
 
-#### NormalizationType
+## NormalizationType
 
 > [[NormalizationType]] **NormalizationType**
 
@@ -43,7 +43,7 @@ Gets the Unicode normalization form for the new project
 
 ----
 
-#### ShortName
+## ShortName
 
 > string **ShortName**
 
@@ -51,7 +51,7 @@ Gets the short name of the project
 
 ----
 
-#### Type
+## Type
 
 > [[NewProjectType]] **Type**
 
@@ -59,7 +59,7 @@ Gets the type of the new project
 
 ----
 
-#### Versification
+## Versification
 
 > [[IVersification]] **Versification**
 
@@ -69,7 +69,7 @@ Gets the versification to use for the new project
 
 # Methods
 
-#### NewProjectSettings
+## NewProjectSettings
 
 > **NewProjectSettings**([[NewProjectType]] type, string shortName, string longName, string languageName, string languageId, [[IVersification]] versification, [[NormalizationType]] normalizationType=[NormalizationType.NFC](./NormalizationType#NFC), string copyright=null)
 

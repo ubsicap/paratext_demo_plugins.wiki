@@ -3,25 +3,25 @@
 
 # Values
 
-#### Both
+## Both
 
 Text is stretched to both sides of the view
 
 ----
 
-#### Center
+## Center
 
 Text is centered in the view
 
 ----
 
-#### Left
+## Left
 
 Text is justified to the left side of the view
 
 ----
 
-#### Right
+## Right
 
 Text is justified to the right side of the view
 

@@ -3,7 +3,7 @@ An object representing a comment in a project note
 
 # Properties
 
-#### AssignedUser
+## AssignedUser
 
 > [[IUserInfo]] **AssignedUser**
 
@@ -11,7 +11,7 @@ User to whom a comment is/was assigned.
 
 ----
 
-#### Author
+## Author
 
 > [[IUserInfo]] **Author**
 
@@ -19,7 +19,7 @@ User who authored this comment
 
 ----
 
-#### Contents
+## Contents
 
 > IReadOnlyList<[[CommentParagraph]]> **Contents**
 
@@ -27,7 +27,7 @@ The list of paragraphs making up the contents of this comment.
 
 ----
 
-#### Created
+## Created
 
 > DateTimeOffset **Created**
 
@@ -35,7 +35,7 @@ Date/time this comment was created
 
 ----
 
-#### Language
+## Language
 
 > [[ILanguage]] **Language**
 

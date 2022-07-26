@@ -3,19 +3,19 @@ Indicates which styles are applied on a [[FormattedString]].
 
 # Values
 
-#### Bold
+## Bold
 
 Includes bold formatting
 
 ----
 
-#### Italic
+## Italic
 
 Includes italics formatting
 
 ----
 
-#### Plain
+## Plain
 
 No special formatting
 

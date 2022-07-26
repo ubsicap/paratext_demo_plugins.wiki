@@ -3,7 +3,7 @@ Represents custom merge information for an XML file
 
 # Properties
 
-#### MergeLevels
+## MergeLevels
 
 > IList<[[XMLListKeyDefinition]]> **MergeLevels**
 
@@ -11,7 +11,7 @@ The merge information for each list-level in the file
 
 ----
 
-#### RequiresStrictMergeOrder
+## RequiresStrictMergeOrder
 
 > bool **RequiresStrictMergeOrder**
 
@@ -21,7 +21,7 @@ Indicates whether or not to require lists to be in a certain order or otherwise 
 
 # Methods
 
-#### XMLDataMergeInfo
+## XMLDataMergeInfo
 
 > **XMLDataMergeInfo**(bool requiresStrictMergeOrder, params XMLListKeyDefinition[] mergeLevels)
 

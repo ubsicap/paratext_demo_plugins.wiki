@@ -5,7 +5,7 @@ NOTE: *Plugins typically will not need to implement own version of [[IVersificat
 
 # Properties
 
-#### IsCustomized
+## IsCustomized
 
 > bool **IsCustomized**
 
@@ -15,7 +15,7 @@ NOTE: *If the Type is [StandardScrVersType.Unknown](./StandardScrVersType#Unknow
 
 ----
 
-#### Type
+## Type
 
 > [[StandardScrVersType]] **Type**
 
@@ -25,7 +25,7 @@ The standard system used as the basis of this versification. IsCustomized
 
 # Methods
 
-#### ChangeVersification
+## ChangeVersification
 
 > [[IVerseRef]] **ChangeVersification**([[IVerseRef]] verseRef)
 
@@ -35,7 +35,7 @@ NOTE: *In the (unusual) case where a verse reference represents multiple verses 
 
 ----
 
-#### CreateReference
+## CreateReference
 
 > [[IVerseRef]] **CreateReference**(int bookNum, int chapterNum, int verseNum)
 
@@ -50,7 +50,7 @@ Parameter|Description
 
 ----
 
-#### CreateReference
+## CreateReference
 
 > [[IVerseRef]] **CreateReference**(string refStr)
 
@@ -63,7 +63,7 @@ Parameter|Description
 
 ----
 
-#### GetLastChapter
+## GetLastChapter
 
 > int **GetLastChapter**(int bookNum)
 
@@ -71,7 +71,7 @@ Gets the last chapter for the specified book
 
 ----
 
-#### GetLastVerse
+## GetLastVerse
 
 > int **GetLastVerse**(int book, int chapter)
 
@@ -79,7 +79,7 @@ Gets the last verse for the specified book and chapter
 
 ----
 
-#### IsExcluded
+## IsExcluded
 
 > bool **IsExcluded**(int bbbcccvvv)
 

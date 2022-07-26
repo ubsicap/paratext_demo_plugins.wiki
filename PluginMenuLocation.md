@@ -3,97 +3,97 @@ A "standard" location where a menu item should appear
 
 # Values
 
-#### BiblicalTermsListDefault
+## BiblicalTermsListDefault
 
 Default location on a Biblical Terms Renderings child window
 
 ----
 
-#### BiblicalTermsToolDefault
+## BiblicalTermsToolDefault
 
 Default location on a Biblical Terms tool child window
 
 ----
 
-#### Help
+## Help
 
 Default location on the Paratext > Help menu of the Paratext main window
 
 ----
 
-#### ListDefault
+## ListDefault
 
 Default location on a list child window
 
 ----
 
-#### MainDefault
+## MainDefault
 
 Default location on the Paratext menu of the Paratext main window
 
 ----
 
-#### NotesListDefault
+## NotesListDefault
 
 Default location on a notes list child window
 
 ----
 
-#### ParatextAdvanced
+## ParatextAdvanced
 
 Default location on the Paratext > Advanced menu of the Paratext main window
 
 ----
 
-#### ScrTextContextMenuDefault
+## ScrTextContextMenuDefault
 
 Default location on the context menu of a Scripture text child window
 
 ----
 
-#### ScrTextDefault
+## ScrTextDefault
 
 Default location on a Scripture text child window
 
 ----
 
-#### ScrTextEdit
+## ScrTextEdit
 
 Default location on the Edit menu of a Scripture text child window
 
 ----
 
-#### ScrTextInsert
+## ScrTextInsert
 
 Default location on the Insert menu of a Scripture text child window
 
 ----
 
-#### ScrTextProject
+## ScrTextProject
 
 Default location on the Project menu of a Scripture text child window
 
 ----
 
-#### ScrTextProjectAdvanced
+## ScrTextProjectAdvanced
 
 Default location on the Project > Advanced menu of a Scripture text child window
 
 ----
 
-#### ScrTextProjectExportAndPrint
+## ScrTextProjectExportAndPrint
 
 Default location in the export/print section of the Project menu of a Scripture text child window
 
 ----
 
-#### ScrTextTools
+## ScrTextTools
 
 Default location on the Tools menu of a Scripture text child window
 
 ----
 
-#### ScrTextToolsChecks
+## ScrTextToolsChecks
 
 Default location in the checking section of the Tools menu of a Scripture text child window
 

@@ -3,7 +3,7 @@ An object representing an annotation shown in the scripture text
 
 # Properties
 
-#### Icon
+## Icon
 
 > string **Icon**
 
@@ -11,7 +11,7 @@ The file path to an image to display before annotation. Path can be relative to 
 
 ----
 
-#### IconToolTipText
+## IconToolTipText
 
 > string **IconToolTipText**
 
@@ -19,7 +19,7 @@ The text to display as a tooltip when hovering over the icon.
 
 ----
 
-#### ScriptureSelection
+## ScriptureSelection
 
 > [[IScriptureTextSelection]] **ScriptureSelection**
 
@@ -29,7 +29,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 ----
 
-#### StyleName
+## StyleName
 
 > string **StyleName**
 
@@ -39,7 +39,7 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 # Methods
 
-#### Click
+## Click
 
 > bool **Click**([[MouseButton]] button, bool onIcon, Point location)
 

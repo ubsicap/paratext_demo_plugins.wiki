@@ -3,7 +3,7 @@ An object representing a language definition
 
 # Properties
 
-#### Font
+## Font
 
 > [[IFont]] **Font**
 
@@ -11,7 +11,7 @@ Gets the default font.
 
 ----
 
-#### Id
+## Id
 
 > string **Id**
 
@@ -19,7 +19,7 @@ Gets the IETF BCP-47 language tag.
 
 ----
 
-#### IsRtoL
+## IsRtoL
 
 > bool **IsRtoL**
 

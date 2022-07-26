@@ -3,7 +3,7 @@ Interface for plugins that run when a menu item is clicked and that have no UI o
 
 # Properties
 
-#### Name
+## Name
 
 > string **Name**
 
@@ -11,7 +11,7 @@ Gets the name of the plugin.
 
 ----
 
-#### PluginMenuEntries
+## PluginMenuEntries
 
 > IEnumerable<[[PluginMenuEntry]]> **PluginMenuEntries**
 
@@ -19,7 +19,7 @@ List fo menu items to create for this plugin
 
 ----
 
-#### Publisher
+## Publisher
 
 > string **Publisher**
 
@@ -27,7 +27,7 @@ Gets the name of the plugin's publisher.
 
 ----
 
-#### Version
+## Version
 
 > Version **Version**
 
@@ -35,7 +35,7 @@ The version of the plugin
 
 ----
 
-#### VersionString
+## VersionString
 
 > string **VersionString**
 
@@ -45,7 +45,7 @@ The version of the plugin suitable for showing to the user
 
 # Methods
 
-#### GetDescription
+## GetDescription
 
 > string **GetDescription**(string locale)
 
@@ -57,7 +57,7 @@ Parameter|Description
 
 ----
 
-#### GetMerger
+## GetMerger
 
 > [[IDataFileMerger]] **GetMerger**([[IPluginHost]] host, string dataIdentifier)
 

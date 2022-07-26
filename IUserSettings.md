@@ -3,7 +3,7 @@ An object containing various settings set by the current user
 
 # Events
 
-#### UiLocaleChanged
+## UiLocaleChanged
 
 > [[UiLocaleChangedHandler]] **UiLocaleChanged**
 
@@ -13,7 +13,7 @@ Raised when the Paratext UI locale is changed.
 
 # Properties
 
-#### AutoSave
+## AutoSave
 
 > bool **AutoSave**
 
@@ -21,7 +21,7 @@ Gets whether automatic saving (e.g. when changing chapters) is enabled.
 
 ----
 
-#### IsDragAndDropEnabled
+## IsDragAndDropEnabled
 
 > bool **IsDragAndDropEnabled**
 
@@ -29,7 +29,7 @@ Gets whether drag/drop of Scripture text is enabled
 
 ----
 
-#### IsFirefoxHardwareAccelerationEnabled
+## IsFirefoxHardwareAccelerationEnabled
 
 > bool **IsFirefoxHardwareAccelerationEnabled**
 
@@ -37,7 +37,7 @@ Gets whether hardware acceleration is enabled for the Firefox control.
 
 ----
 
-#### IsInternetAccessEnabled
+## IsInternetAccessEnabled
 
 > bool **IsInternetAccessEnabled**
 
@@ -45,7 +45,7 @@ Gets whether internet access is enabled
 
 ----
 
-#### IsSynchronizedScriptureReferencesEnabled
+## IsSynchronizedScriptureReferencesEnabled
 
 > bool **IsSynchronizedScriptureReferencesEnabled**
 
@@ -53,7 +53,7 @@ Gets whether synchronized reference sharing with other applications is enabled
 
 ----
 
-#### ShowFullMenus
+## ShowFullMenus
 
 > bool **ShowFullMenus**
 
@@ -61,7 +61,7 @@ Gets whether full menus are enabled. This can give an indication to the abilitie
 
 ----
 
-#### UiLocale
+## UiLocale
 
 > string **UiLocale**
 

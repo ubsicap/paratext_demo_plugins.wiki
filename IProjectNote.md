@@ -3,7 +3,7 @@ An object representing a project note
 
 # Properties
 
-#### Anchor
+## Anchor
 
 > [[IScriptureTextSelection]] **Anchor**
 
@@ -11,7 +11,7 @@ A selection in the Scripture text representing the "anchor" location of the note
 
 ----
 
-#### AssignedUser
+## AssignedUser
 
 > [[IUserInfo]] **AssignedUser**
 
@@ -19,7 +19,7 @@ Present in a note when it has been assigned to a particular user.
 
 ----
 
-#### Comments
+## Comments
 
 > IReadOnlyList<[[IComment]]> **Comments**
 
@@ -27,7 +27,7 @@ The comments that comprise the note
 
 ----
 
-#### IsRead
+## IsRead
 
 > bool **IsRead**
 
@@ -35,7 +35,7 @@ Flag indicating whether all the comments of the note have been read by the curre
 
 ----
 
-#### IsResolved
+## IsResolved
 
 > bool **IsResolved**
 
@@ -43,7 +43,7 @@ Flag indicating whether this note is resolved.
 
 ----
 
-#### ReplyToUser
+## ReplyToUser
 
 > [[IUserInfo]] **ReplyToUser**
 
@@ -53,7 +53,7 @@ Present in a note when it has been assigned to reply-to a particular user.
 
 # Methods
 
-#### AddNewComment
+## AddNewComment
 
 > [[IComment]] **AddNewComment**([[IWriteLock]] writeLock, IEnumerable< [[CommentParagraph]] > contentParagraphs, [[ILanguage]] language=null, [[IUserInfo]] assignedUser=null)
 
@@ -69,7 +69,7 @@ Parameter|Description
 
 ----
 
-#### Resolve
+## Resolve
 
 > void **Resolve**([[IWriteLock]] writeLock)
 

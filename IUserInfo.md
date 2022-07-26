@@ -3,7 +3,7 @@ An object representing information about a user
 
 # Properties
 
-#### Name
+## Name
 
 > string **Name**
 

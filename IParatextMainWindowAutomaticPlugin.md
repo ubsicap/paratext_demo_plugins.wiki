@@ -3,7 +3,7 @@ Interface for plugins that run when the main window is first shown.
 
 # Properties
 
-#### Name
+## Name
 
 > string **Name**
 
@@ -11,7 +11,7 @@ Gets the name of the plugin.
 
 ----
 
-#### Publisher
+## Publisher
 
 > string **Publisher**
 
@@ -19,7 +19,7 @@ Gets the name of the plugin's publisher.
 
 ----
 
-#### Version
+## Version
 
 > Version **Version**
 
@@ -27,7 +27,7 @@ The version of the plugin
 
 ----
 
-#### VersionString
+## VersionString
 
 > string **VersionString**
 
@@ -37,7 +37,7 @@ The version of the plugin suitable for showing to the user
 
 # Methods
 
-#### GetDescription
+## GetDescription
 
 > string **GetDescription**(string locale)
 
@@ -49,7 +49,7 @@ Parameter|Description
 
 ----
 
-#### GetMerger
+## GetMerger
 
 > [[IDataFileMerger]] **GetMerger**([[IPluginHost]] host, string dataIdentifier)
 
@@ -64,7 +64,7 @@ Parameter|Description
 
 ----
 
-#### Run
+## Run
 
 > void **Run**([[IWindowPluginHost]] host)
 

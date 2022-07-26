@@ -3,7 +3,7 @@ An instance of a verse reference. Most often, this is a single verse, but it can
 
 # Properties
 
-#### AllVerses
+## AllVerses
 
 > IReadOnlyList<[[IVerseRef]]> **AllVerses**
 
@@ -11,7 +11,7 @@ If RepresentsMultipleVerses is true, this gets an individual [[IVerseRef]] objec
 
 ----
 
-#### BBBCCCVVV
+## BBBCCCVVV
 
 > int **BBBCCCVVV**
 
@@ -19,7 +19,7 @@ An integer representing the first verse of this reference, with 3 digits for the
 
 ----
 
-#### BookCode
+## BookCode
 
 > string **BookCode**
 
@@ -27,7 +27,7 @@ The standard 3-letter book code
 
 ----
 
-#### BookNum
+## BookNum
 
 > int **BookNum**
 
@@ -35,7 +35,7 @@ The one-based book number based on the "standard" canonical order.
 
 ----
 
-#### ChapterNum
+## ChapterNum
 
 > int **ChapterNum**
 
@@ -45,7 +45,7 @@ NOTE: *A verse reference cannot represent a range that crosses a chapter break.*
 
 ----
 
-#### RepresentsMultipleVerses
+## RepresentsMultipleVerses
 
 > bool **RepresentsMultipleVerses**
 
@@ -53,7 +53,7 @@ Gets whether this reference is a bridge (range, specified with a dash) or list (
 
 ----
 
-#### VerseNum
+## VerseNum
 
 > int **VerseNum**
 
@@ -61,7 +61,7 @@ The verse number. If RepresentsMultipleVerses is true, this is the number of the
 
 ----
 
-#### Versification
+## Versification
 
 > [[IVersification]] **Versification**
 
@@ -71,7 +71,7 @@ The versification system to which this reference pertains.
 
 # Methods
 
-#### ChangeVersification
+## ChangeVersification
 
 > [[IVerseRef]] **ChangeVersification**([[IVersification]] newVersification)
 
@@ -85,7 +85,7 @@ Exception|Condition
 
 ----
 
-#### GetNextBook
+## GetNextBook
 
 > [[IVerseRef]] **GetNextBook**([[IProject]] project)
 
@@ -95,7 +95,7 @@ NOTE: *Chapter number will be one and verse number will be zero.*
 
 ----
 
-#### GetNextChapter
+## GetNextChapter
 
 > [[IVerseRef]] **GetNextChapter**([[IProject]] project)
 
@@ -105,7 +105,7 @@ NOTE: *Verse number will be verse one unless it moves to the following book - in
 
 ----
 
-#### GetNextVerse
+## GetNextVerse
 
 > [[IVerseRef]] **GetNextVerse**([[IProject]] project)
 
@@ -115,7 +115,7 @@ NOTE: *If this verse is at the end of a book, this returns a reference represent
 
 ----
 
-#### GetPreviousBook
+## GetPreviousBook
 
 > [[IVerseRef]] **GetPreviousBook**([[IProject]] project)
 
@@ -125,7 +125,7 @@ NOTE: *Chapter and verse number will both be one.*
 
 ----
 
-#### GetPreviousChapter
+## GetPreviousChapter
 
 > [[IVerseRef]] **GetPreviousChapter**([[IProject]] project)
 
@@ -135,7 +135,7 @@ NOTE: *Verse number will be verse one.*
 
 ----
 
-#### GetPreviousVerse
+## GetPreviousVerse
 
 > [[IVerseRef]] **GetPreviousVerse**([[IProject]] project)
 

@@ -3,7 +3,7 @@ A name/value pair that specifies extra information about an occurrence of a mark
 
 # Properties
 
-#### Name
+## Name
 
 > string **Name**
 
@@ -11,7 +11,7 @@ The name of the attribute
 
 ----
 
-#### Offset
+## Offset
 
 > int **Offset**
 
@@ -19,7 +19,7 @@ TODO: Figure out what this is and if it's needed
 
 ----
 
-#### Value
+## Value
 
 > string **Value**
 

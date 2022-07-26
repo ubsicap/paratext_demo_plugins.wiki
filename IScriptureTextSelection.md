@@ -3,7 +3,7 @@ A selection in the Scripture text
 
 # Properties
 
-#### AfterContext
+## AfterContext
 
 > string **AfterContext**
 
@@ -11,7 +11,7 @@ The raw USFM text following the SelectedText (typically the remainder of the ver
 
 ----
 
-#### BeforeContext
+## BeforeContext
 
 > string **BeforeContext**
 
@@ -19,7 +19,7 @@ The raw USFM text preceding the SelectedText (typically the entirety of the vers
 
 ----
 
-#### Offset
+## Offset
 
 > int **Offset**
 
@@ -27,7 +27,7 @@ The character offset (in the raw USFM data) starting from the point before the \
 
 ----
 
-#### SelectedText
+## SelectedText
 
 > string **SelectedText**
 
@@ -35,7 +35,7 @@ The selected text represented by this object. Can be an empty string (representi
 
 ----
 
-#### VerseRefEnd
+## VerseRefEnd
 
 > [[IVerseRef]] **VerseRefEnd**
 
@@ -43,7 +43,7 @@ The verse where the selection ends.
 
 ----
 
-#### VerseRefStart
+## VerseRefStart
 
 > [[IVerseRef]] **VerseRefStart**
 

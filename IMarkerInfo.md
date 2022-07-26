@@ -5,7 +5,7 @@ NOTE: *[[IParagraphMarkerInfo]], [[ICharacterMarkerInfo]], [[INoteMarkerInfo]]*
 
 # Properties
 
-#### Marker
+## Marker
 
 > string **Marker**
 
@@ -13,7 +13,7 @@ The marker (without the leading backslash or trailing space)
 
 ----
 
-#### Name
+## Name
 
 > string **Name**
 

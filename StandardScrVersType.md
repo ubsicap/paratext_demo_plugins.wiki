@@ -3,43 +3,43 @@ Types of standard (base) versifications
 
 # Values
 
-#### English
+## English
 
 English
 
 ----
 
-#### Original
+## Original
 
 Original
 
 ----
 
-#### RussianOrthodox
+## RussianOrthodox
 
 Russian Orthodox
 
 ----
 
-#### RussianProtestant
+## RussianProtestant
 
 Russian Protestant
 
 ----
 
-#### Septuagint
+## Septuagint
 
 Septuagint
 
 ----
 
-#### Unknown
+## Unknown
 
 Unknown
 
 ----
 
-#### Vulgate
+## Vulgate
 
 Vulgate
 

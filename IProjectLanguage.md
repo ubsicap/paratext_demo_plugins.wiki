@@ -3,7 +3,7 @@ An object representing the language used by a project
 
 # Properties
 
-#### Font
+## Font
 
 > [[IFont]] **Font**
 
@@ -11,7 +11,7 @@ Gets the default font.
 
 ----
 
-#### Id
+## Id
 
 > string **Id**
 
@@ -19,7 +19,7 @@ Gets the IETF BCP-47 language tag.
 
 ----
 
-#### IsRtoL
+## IsRtoL
 
 > bool **IsRtoL**
 
@@ -27,7 +27,7 @@ Gets whether the language is displayed right-to-left.
 
 ----
 
-#### QuotationMarkInfo
+## QuotationMarkInfo
 
 > [[IQuotationMarkInfo]] **QuotationMarkInfo**
 
@@ -35,7 +35,7 @@ Information about the quotation mark system(s) used by the language. Returns nul
 
 ----
 
-#### StringComparer
+## StringComparer
 
 > IComparer<string> **StringComparer**
 
@@ -43,7 +43,7 @@ Gets a string comparer that takes into consideration any custom sort order rules
 
 ----
 
-#### WordMatchRegex
+## WordMatchRegex
 
 > string **WordMatchRegex**
 

@@ -3,37 +3,37 @@ Reference synchronization group
 
 # Values
 
-#### A
+## A
 
 Group A
 
 ----
 
-#### B
+## B
 
 Group B
 
 ----
 
-#### C
+## C
 
 Group C
 
 ----
 
-#### D
+## D
 
 Group D
 
 ----
 
-#### E
+## E
 
 Group E
 
 ----
 
-#### None
+## None
 
 No group
 

@@ -3,7 +3,7 @@ Exception thrown when Paratext detects an error condition as a result of a call 
 
 # Methods
 
-#### ParatextPluginException
+## ParatextPluginException
 
 > **ParatextPluginException**(Exception innerException)
 

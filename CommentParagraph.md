@@ -3,7 +3,7 @@ Object representing a paragraph in a comment
 
 # Properties
 
-#### Spans
+## Spans
 
 > IReadOnlyList<[[FormattedString]]> **Spans**
 
@@ -13,7 +13,7 @@ List of formatted text spans that make up the paragraph
 
 # Methods
 
-#### CommentParagraph
+## CommentParagraph
 
 > **CommentParagraph**(IEnumerable< [[FormattedString]] > spans)
 
@@ -29,7 +29,7 @@ Exception|Condition
 
 ----
 
-#### CommentParagraph
+## CommentParagraph
 
 > **CommentParagraph**(params FormattedString[] spans)
 
@@ -45,7 +45,7 @@ Exception|Condition
 
 ----
 
-#### ToString
+## ToString
 
 > override string **ToString**()
 

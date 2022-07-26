@@ -3,7 +3,7 @@ A token representing a Standard Format marker. Typically this will be a marker d
 
 # Properties
 
-#### Attributes
+## Attributes
 
 > IEnumerable<[[IUSFMAttribute]]> **Attributes**
 
@@ -11,7 +11,7 @@ Any attributes associated with this marker
 
 ----
 
-#### Data
+## Data
 
 > string **Data**
 
@@ -19,7 +19,7 @@ Token data of token. null if not applicable.
 
 ----
 
-#### EndMarker
+## EndMarker
 
 > string **EndMarker**
 
@@ -27,7 +27,7 @@ End marker (excluding the leading backslash), null if not applicable
 
 ----
 
-#### IsFigure
+## IsFigure
 
 > bool **IsFigure**
 
@@ -35,7 +35,7 @@ True if the token is part of a figure.
 
 ----
 
-#### IsFootnoteOrCrossReference
+## IsFootnoteOrCrossReference
 
 > bool **IsFootnoteOrCrossReference**
 
@@ -43,7 +43,7 @@ True if the token is part of a footnote or cross reference
 
 ----
 
-#### IsMetadata
+## IsMetadata
 
 > bool **IsMetadata**
 
@@ -51,7 +51,7 @@ Determines if the token is metadata (as opposed to publishable material)
 
 ----
 
-#### IsPublishableVernacular
+## IsPublishableVernacular
 
 > bool **IsPublishableVernacular**
 
@@ -59,7 +59,7 @@ Determines if the token is in publishable (not metadata) vernacular material
 
 ----
 
-#### IsScripture
+## IsScripture
 
 > bool **IsScripture**
 
@@ -67,7 +67,7 @@ Determines if the token is in Scripture (includes chapter/verse numbers)
 
 ----
 
-#### IsSpecial
+## IsSpecial
 
 > bool **IsSpecial**
 
@@ -75,7 +75,7 @@ True if the token is part of a special indivisible group of tokens (link, catego
 
 ----
 
-#### Marker
+## Marker
 
 > string **Marker**
 
@@ -83,7 +83,7 @@ Marker of the token (excluding the leading backslash)
 
 ----
 
-#### Type
+## Type
 
 > [[MarkerType]] **Type**
 
@@ -93,7 +93,7 @@ NOTE: *This is to simplify processing of the tokens instead of having to look at
 
 ----
 
-#### VerseOffset
+## VerseOffset
 
 > int **VerseOffset**
 
@@ -101,7 +101,7 @@ Character offset of start of token in verse
 
 ----
 
-#### VerseRef
+## VerseRef
 
 > [[IVerseRef]] **VerseRef**
 
