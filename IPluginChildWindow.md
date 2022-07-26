@@ -87,9 +87,9 @@ Sets the title of the window. It is generally advisable to keep this short. An [
 
 Parameter|Description
 ------------ | -------------
-title|The title
-appendReference|True to append the reference to the title in a standard way; false to omit it.
-appendProject|True to append the project to the title in a standard way; false to omit it.
+**title**|The title
+**appendReference**|True to append the reference to the title in a standard way; false to omit it.
+**appendProject**|True to append the project to the title in a standard way; false to omit it.
 
 ----
 

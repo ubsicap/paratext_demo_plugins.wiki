@@ -5,8 +5,9 @@ Handler for handling requests for menu text in a particular locale.
 
 Parameter|Description
 ------------ | -------------
-defaultText|The default text for the menu item
-locale|The requested locale
+**return value**|The translated text in the given locale
+**defaultText**|The default text for the menu item
+**locale**|The requested locale
 
 ----
 

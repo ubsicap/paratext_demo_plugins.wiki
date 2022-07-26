@@ -5,9 +5,9 @@ Handler for handling when a reference of a reference group changes in Paratext
 
 Parameter|Description
 ------------ | -------------
-sender|The plugin host
-newReference|The new reference the reference group is now set to
-group|The reference group that changed reference
+**sender**|The plugin host
+**newReference**|The new reference the reference group is now set to
+**group**|The reference group that changed reference
 
 ----
 

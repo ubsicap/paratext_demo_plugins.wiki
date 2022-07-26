@@ -27,8 +27,8 @@ Indicates whether or not to require lists to be in a certain order or otherwise 
 
 Parameter|Description
 ------------ | -------------
-requiresStrictMergeOrder|Indicates whether or not to require lists to be in a certain order or otherwise be considered a change.
-mergeLevels|The merge information for each list-level in the file
+**requiresStrictMergeOrder**|Indicates whether or not to require lists to be in a certain order or otherwise be considered a change.
+**mergeLevels**|The merge information for each list-level in the file
 
 ----
 

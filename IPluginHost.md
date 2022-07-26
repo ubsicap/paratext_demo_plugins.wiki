@@ -137,8 +137,13 @@ Removes project-agnostic data.
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -166,7 +171,7 @@ Get all of the non resource projects on the user's machine
 
 Parameter|Description
 ------------ | -------------
-includeResources|Determines if resources are included in the list of projects returned.
+**includeResources**|Determines if resources are included in the list of projects returned.
 
 ----
 
@@ -186,8 +191,14 @@ Gets a text reader that the plugin can use to read project-agnostic data. The pl
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
+**return value**|The reader containing the data, or null if it did not exist
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -199,8 +210,14 @@ Gets the date/time when the specified project-agnostic data was last modified.
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
+**return value**|The date/time when the data was last modified
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -210,9 +227,9 @@ dataIdentifier|string identifying the data (e.g. a filename)
 
 Gets the requested standard versification.
 
-Parameter|Description
+Exception|Condition
 ------------ | -------------
-ParatextPluginException|type  is [StandardScrVersType.Unknown](./StandardScrVersType#Unknown)
+[[ParatextPluginException]]|type  is [StandardScrVersType.Unknown](./StandardScrVersType#Unknown)
 
 ----
 
@@ -224,7 +241,11 @@ Gets a standard XML-based merger that uses [[XMLDataMergeInfo]].
 
 Parameter|Description
 ------------ | -------------
-mergeInfo|The merge information
+**mergeInfo**|The merge information
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|mergeInfo  is null.
 
 ----
 
@@ -238,9 +259,9 @@ NOTE: *The log is not guaranteed to be written to disk immediately. If you need 
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-logFormatStr|The string to log. May be a standard .Net format string.
-formatArguments|Optional parameters for the format string.
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**logFormatStr**|The string to log. May be a standard .Net format string.
+**formatArguments**|Optional parameters for the format string.
 
 ----
 
@@ -252,9 +273,9 @@ Open a window in Paratext for a dictionary project
 
 Parameter|Description
 ------------ | -------------
-project|The project to open a window for
-behavior|The desired behavior for opening the window
-dictionaryEntry|The dictionary entry to show when opening the project
+**project**|The project to open a window for
+**behavior**|The desired behavior for opening the window
+**dictionaryEntry**|The dictionary entry to show when opening the project
 
 ----
 
@@ -266,9 +287,9 @@ Open a window in Paratext for an enhanced resource project
 
 Parameter|Description
 ------------ | -------------
-project|The project to open a window for
-behavior|The desired behavior for opening the window
-verseRef|The reference to show when opening the project
+**project**|The project to open a window for
+**behavior**|The desired behavior for opening the window
+**verseRef**|The reference to show when opening the project
 
 ----
 
@@ -280,10 +301,10 @@ Open a window in Paratext for a dictionary project
 
 Parameter|Description
 ------------ | -------------
-project|The project to open a window for
-behavior|The desired behavior for opening the window
-verseRef|The reference to show when opening the project
-wordToSelect|the word to select in the verse reference. -1 will select the beginning of the verse
+**project**|The project to open a window for
+**behavior**|The desired behavior for opening the window
+**verseRef**|The reference to show when opening the project
+**wordToSelect**|the word to select in the verse reference. -1 will select the beginning of the verse
 
 ----
 
@@ -295,9 +316,9 @@ Open a window in Paratext for a text project
 
 Parameter|Description
 ------------ | -------------
-project|The project to open a window for
-behavior|The desired behavior for opening the window
-verseRef|The reference to show when opening the project
+**project**|The project to open a window for
+**behavior**|The desired behavior for opening the window
+**verseRef**|The reference to show when opening the project
 
 ----
 
@@ -309,9 +330,14 @@ Requests Paratext to obtain a text writer and call back to the plugin so it can 
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
-writeData|A callback supplying a TextWriter that the plugin should use to write the data.
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+**writeData**|A callback supplying a TextWriter that the plugin should use to write the data.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
+IOException|If something went wrong accessing the file on disk
 
 ----
 

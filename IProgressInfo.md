@@ -43,9 +43,13 @@ Initializes the progress object. Value will be set to minValue .
 
 Parameter|Description
 ------------ | -------------
-message|A (localized) message indicating the current operation. Keep it short!
-maxValue|The value representing completion of the task.
-minValue|The value representing the start of the task.
+**message**|A (localized) message indicating the current operation. Keep it short!
+**maxValue**|The value representing completion of the task.
+**minValue**|The value representing the start of the task.
+
+Exception|Condition
+------------ | -------------
+ArgumentOutOfRangeException|maxValue is less than or equal to minValue
 
 ----
 

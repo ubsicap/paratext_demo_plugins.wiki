@@ -5,9 +5,9 @@ Handler for handling Scripture text changes
 
 Parameter|Description
 ------------ | -------------
-sender|The project that changed
-bookNum|The book number or zero if the content of multiple books changed
-chapterNum|The chapter number or zero if the content of multiple chapters changed
+**sender**|The project that changed
+**bookNum**|The book number or zero if the content of multiple books changed
+**chapterNum**|The chapter number or zero if the content of multiple chapters changed
 
 ----
 

@@ -5,7 +5,7 @@ Handler for handling changes to the UI localization
 
 Parameter|Description
 ------------ | -------------
-newLocale|The new locale of the UI
+**newLocale**|The new locale of the UI
 
 ----
 

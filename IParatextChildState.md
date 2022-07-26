@@ -1,7 +1,7 @@
 # Description
 A snapshot of the state of a child window in Paratext
 
-NOTE: *Since this is a snapshot, the properties on this object will not be updated when the values they represent change.<br/>ITextCollectionChildState*
+NOTE: *Since this is a snapshot, the properties on this object will not be updated when the values they represent change.<br/>[[ITextCollectionChildState]]*
 
 # Properties
 

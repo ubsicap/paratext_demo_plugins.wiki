@@ -29,7 +29,7 @@ Gets the gloss of this term in the specified locale
 
 Parameter|Description
 ------------ | -------------
-locale|ISO 639-3 language code with optional RFC 5646 subtags to identify the language in which term glosses are to be returned (will fall back to English (en) if localization in requested language is not available). Null means use the localization currently used in Paratext
+**locale**|ISO 639-3 language code with optional RFC 5646 subtags to identify the language in which term glosses are to be returned (will fall back to English (en) if localization in requested language is not available). Null means use the localization currently used in Paratext
 
 ----
 

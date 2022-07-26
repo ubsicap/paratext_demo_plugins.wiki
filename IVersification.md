@@ -43,9 +43,10 @@ Creates a new [[IVerseRef]] using this versification.
 
 Parameter|Description
 ------------ | -------------
-bookNum|The one-based book number based on the "standard" canonical order.
-chapterNum|The one-based chapter number.
-verseNum|The verse number.
+**return value**|The requested verse reference or null if a verse or chapter number is out of range.
+**bookNum**|The one-based book number based on the "standard" canonical order.
+**chapterNum**|The one-based chapter number.
+**verseNum**|The verse number.
 
 ----
 
@@ -57,7 +58,8 @@ Creates a new [[IVerseRef]] from the specified standard reference format string.
 
 Parameter|Description
 ------------ | -------------
-refStr|The reference format string in the standard reference format (bookCode chapter:verse). Bookcode is the standard 3-letter book code. Verse can contain commas (to represent a list of verses), dashes (to represent a range of verses), and/or letters (to represent partial verses).
+**return value**|The requested verse reference or null if it failed to parse or a verse or chapter number is out of range.
+**refStr**|The reference format string in the standard reference format (bookCode chapter:verse). Bookcode is the standard 3-letter book code. Verse can contain commas (to represent a list of verses), dashes (to represent a range of verses), and/or letters (to represent partial verses).
 
 ----
 
@@ -85,7 +87,7 @@ Gets whether the specified verse is excluded in the versification.
 
 Parameter|Description
 ------------ | -------------
-bbbcccvvv|An integer representing a verse reference, with 3 digits for the book, 3 digits for the chapter, and 3 digits for the verse.
+**bbbcccvvv**|An integer representing a verse reference, with 3 digits for the book, 3 digits for the chapter, and 3 digits for the verse.
 
 ----
 

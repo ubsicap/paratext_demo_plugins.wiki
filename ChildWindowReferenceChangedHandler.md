@@ -5,9 +5,9 @@ Handler for handing a reference change
 
 Parameter|Description
 ------------ | -------------
-sender|The child window that triggered the event
-oldReference|The previous reference
-newReference|The new reference
+**sender**|The child window that triggered the event
+**oldReference**|The previous reference
+**newReference**|The new reference
 
 ----
 

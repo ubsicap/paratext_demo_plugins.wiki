@@ -87,11 +87,15 @@ NOTE: *If the rerun action is invoked and the user subsequently cancels it, the 
 
 Parameter|Description
 ------------ | -------------
-project|The project associated with the items . Can be null for a list of items merely representing Scripture references.
-description|The (localized) description to display at the head of the list (following the project name, if any)
-items|The list of items. Can be an empty list. Paratext will sort this list according to the current sort-order setting.
-allowDeny|A flag indicating whether the user should be allowed to "deny" items in the list (typically true for checking results).
-rerun|An optional callback action invoked when the user clicks the Rerun button in the list header. Typically the plugin should re-generate the list based on the current data and call this method again with the updated list.
+**project**|The project associated with the items . Can be null for a list of items merely representing Scripture references.
+**description**|The (localized) description to display at the head of the list (following the project name, if any)
+**items**|The list of items. Can be an empty list. Paratext will sort this list according to the current sort-order setting.
+**allowDeny**|A flag indicating whether the user should be allowed to "deny" items in the list (typically true for checking results).
+**rerun**|An optional callback action invoked when the user clicks the Rerun button in the list header. Typically the plugin should re-generate the list based on the current data and call this method again with the updated list.
+
+Exception|Condition
+------------ | -------------
+ArgumentNullException|items  is null
 
 ----
 

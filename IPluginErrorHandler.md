@@ -13,7 +13,8 @@ NOTE: *Any exceptions thrown during the invocation of this method will be ignore
 
 Parameter|Description
 ------------ | -------------
-exception|The unhandled exception that was thrown by the plugin or by Paratext in response to an invalid method call from the plugin.
+**return value**|true if the plugin reported the exception; false to have Paratext report the problem using its default reporting mechanism.
+**exception**|The unhandled exception that was thrown by the plugin or by Paratext in response to an invalid method call from the plugin.
 
 ----
 

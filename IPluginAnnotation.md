@@ -47,9 +47,10 @@ Called when a click is performed on an annotation
 
 Parameter|Description
 ------------ | -------------
-button|button that was pressed
-onIcon|true if click was on icon, not text
-location|location on screen where click occurred
+**return value**|True if the click was handled
+**button**|button that was pressed
+**onIcon**|true if click was on icon, not text
+**location**|location on screen where click occurred
 
 ----
 

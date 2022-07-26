@@ -75,14 +75,14 @@ Gets the versification to use for the new project
 
 Parameter|Description
 ------------ | -------------
-type|The type of the new project
-shortName|The short name of the new project
-longName|The long name of the new project
-languageName|That name of the language
-languageId|IETF BCP-47 language tag
-versification|The versification to use for the new project
-normalizationType|The Unicode normalization form for the new project
-copyright|An optional copyright statement for the new project
+**type**|The type of the new project
+**shortName**|The short name of the new project
+**longName**|The long name of the new project
+**languageName**|That name of the language
+**languageId**|IETF BCP-47 language tag
+**versification**|The versification to use for the new project
+**normalizationType**|The Unicode normalization form for the new project
+**copyright**|An optional copyright statement for the new project
 
 ----
 

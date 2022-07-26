@@ -17,7 +17,7 @@ Gets the name of the plugin.
 
 List of menu entries that will show or hide a set of annotations
 
-NOTE: *PluginAnnotationMenuEntry*
+NOTE: *[[PluginAnnotationMenuEntry]]*
 
 ----
 
@@ -55,7 +55,7 @@ Gets the description of the plugin
 
 Parameter|Description
 ------------ | -------------
-locale|ISO 639-3 language code with optional RFC 5646 subtags to identify the language in which term plugin description is requested. If a plugin is not localized or does not have a description in the requested locale, it can fall back to English (en).
+**locale**|ISO 639-3 language code with optional RFC 5646 subtags to identify the language in which term plugin description is requested. If a plugin is not localized or does not have a description in the requested locale, it can fall back to English (en).
 
 ----
 
@@ -69,8 +69,8 @@ NOTE: *For a standard XML-based merger that uses [[XMLDataMergeInfo]], use [IPlu
 
 Parameter|Description
 ------------ | -------------
-host|The plugin host
-dataIdentifier|string identifying the data (e.g. a filename)
+**host**|The plugin host
+**dataIdentifier**|string identifying the data (e.g. a filename)
 
 ----
 

@@ -41,9 +41,9 @@ Shows the Biblical Terms window (only one for all of Paratext) if not already sh
 
 Parameter|Description
 ------------ | -------------
-project|The project whose renderings will be shown (if listToShow  is null, the list of terms associated with this project will be shown).
-termToSelect|Optional term to select after loading.
-listToShow|Optional list of terms to show. See [IPluginHost.GetBiblicalTermList](./IPluginHost#GetBiblicalTermList) and [IProject.BiblicalTermList](./IProject#BiblicalTermList)
+**project**|The project whose renderings will be shown (if listToShow  is null, the list of terms associated with this project will be shown).
+**termToSelect**|Optional term to select after loading.
+**listToShow**|Optional list of terms to show. See [IPluginHost.GetBiblicalTermList](./IPluginHost#GetBiblicalTermList) and [IProject.BiblicalTermList](./IProject#BiblicalTermList)
 
 ----
 
@@ -55,9 +55,9 @@ Shows the Biblical Terms window (only one for all of Paratext) if not already sh
 
 Parameter|Description
 ------------ | -------------
-project|The project whose renderings will be shown (if listToShow  is null, the list of terms associated with this project will be shown).
-termsToInclude|List of terms to include in the filtered display.
-listToShow|Optional list of terms to show. See [IPluginHost.GetBiblicalTermList](./IPluginHost#GetBiblicalTermList) and [IProject.BiblicalTermList](./IProject#BiblicalTermList)
+**project**|The project whose renderings will be shown (if listToShow  is null, the list of terms associated with this project will be shown).
+**termsToInclude**|List of terms to include in the filtered display.
+**listToShow**|Optional list of terms to show. See [IPluginHost.GetBiblicalTermList](./IPluginHost#GetBiblicalTermList) and [IProject.BiblicalTermList](./IProject#BiblicalTermList)
 
 ----
 

@@ -27,8 +27,8 @@ A style name (should be one of the names used in [IPluginAnnotation.StyleName](.
 
 Parameter|Description
 ------------ | -------------
-name|A style name consisting of alphanumeric characters, hyphens and dashes. (should be one of the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName))
-css|Valid CSS formatting specification, for example:<br/>font-weight: bold; border-left: 1em;<br/>or<br/>{ font-weight: bold; border-left: 1em; }
+**name**|A style name consisting of alphanumeric characters, hyphens and dashes. (should be one of the names used in [IPluginAnnotation.StyleName](./IPluginAnnotation#StyleName))
+**css**|Valid CSS formatting specification, for example:<br/>font-weight: bold; border-left: 1em;<br/>or<br/>{ font-weight: bold; border-left: 1em; }
 
 ----
 

@@ -225,11 +225,16 @@ NOTE: *Plugins can create their own implementations of [[IScriptureTextSelection
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,WriteLockScope) with a scope of [WriteLockScope.ProjectNotes](./WriteLockScope#ProjectNotes)
-anchor|A selection in the Scripture text representing the "anchor" location of the note. Note that the [IScriptureTextSelection.SelectedText](./IScriptureTextSelection#SelectedText) is expected to begin and end at a word break; Paratext will attempt to expand the selection if it is not.
-contentParagraphs|One or more paragraphs of formatted text
-language|The default language used in contentParagraphs  (except where specified explicitly in a FormattedString).
-assignedUser|User (if any) to whom the new note is to be assigned.
+**return value**|The newly added note
+**writeLock**|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,WriteLockScope) with a scope of [WriteLockScope.ProjectNotes](./WriteLockScope#ProjectNotes)
+**anchor**|A selection in the Scripture text representing the "anchor" location of the note. Note that the [IScriptureTextSelection.SelectedText](./IScriptureTextSelection#SelectedText) is expected to begin and end at a word break; Paratext will attempt to expand the selection if it is not.
+**contentParagraphs**|One or more paragraphs of formatted text
+**language**|The default language used in contentParagraphs  (except where specified explicitly in a FormattedString).
+**assignedUser**|User (if any) to whom the new note is to be assigned.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Start and end reference are different, selected text includes a marker, content paragraphs collection is null or empty, or contains a null paragraph.
 
 ----
 
@@ -241,8 +246,8 @@ Checks whether the current user can edit the specified type of data using the gi
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataType|The type of data
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataType**|The type of data
 
 ----
 
@@ -254,9 +259,9 @@ Checks whether the current user can edit a specified book and chapter (optional)
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-bookNum|book or 0 for all books
-chapterNum|chapter or 0 for entire book/text
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**bookNum**|book or 0 for all books
+**chapterNum**|chapter or 0 for entire book/text
 
 ----
 
@@ -268,6 +273,10 @@ Checks the Paratext Registry for a registration for the project, downloading the
 
 NOTE: *True if a registration was found on the Paratext RegistryOpenRegistrationPage*
 
+Parameter|Description
+------------ | -------------
+**return value**|True if a registration was found on the Paratext Registry
+
 ----
 
 #### ConvertToUSFMString
@@ -278,7 +287,11 @@ Gets the USFM equivalent of the specified tokens (with normalized whitespace and
 
 Parameter|Description
 ------------ | -------------
-tokens|The USFM tokens, which must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
+**tokens**|The USFM tokens, which must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data.
 
 ----
 
@@ -292,9 +305,14 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,string).
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
+**writeLock**|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,string).
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data or the user does not have permission to write data for the project
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -306,11 +324,16 @@ Gets a selection for each occurrence of the specified text in the verse.
 
 Parameter|Description
 ------------ | -------------
-reference|The reference of the verse in which to search (and which will be used for any results returned)
-selectedText|The text to search for. The match will be case insensitive unless treatAsRegex  is true.
-verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](./IPluginAnnotationSource#GetAnnotations).
-wholeWord|Flag indicating whether to consider only whole-word matches.
-treatAsRegex|Flag indicating whether to treat selectedText  as a regular expression.
+**return value**|A list of 0 or more matching selections. (Will not be null.)
+**reference**|The reference of the verse in which to search (and which will be used for any results returned)
+**selectedText**|The text to search for. The match will be case insensitive unless treatAsRegex  is true.
+**verseUsfm**|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](./IPluginAnnotationSource#GetAnnotations).
+**wholeWord**|Flag indicating whether to consider only whole-word matches.
+**treatAsRegex**|Flag indicating whether to treat selectedText  as a regular expression.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|verseUsfm  contains USFM for verse(s) that do not correspond to the verse of the given reference , reference  is null or invalid, or selectedText  is null or empty.
 
 ----
 
@@ -322,8 +345,9 @@ Gets an object representing the vernacular renderings from the project for the r
 
 Parameter|Description
 ------------ | -------------
-term|The term whose renderings are needed.
-guessIfNotRendered|If true and there are no (guessed or approved) renderings Paratext will use the guessing logic to try to find some renderings. These guessed renderings will not be added to the ones Paratext persists. This might take a while.
+**return value**|If there is no rendering for the specified term a renderings object will still be returned.
+**term**|The term whose renderings are needed.
+**guessIfNotRendered**|If true and there are no (guessed or approved) renderings Paratext will use the guessing logic to try to find some renderings. These guessed renderings will not be added to the ones Paratext persists. This might take a while.
 
 ----
 
@@ -337,8 +361,9 @@ NOTE: *If the requested name type has not been set, the next best name will be u
 
 Parameter|Description
 ------------ | -------------
-reference|The reference to format
-nameType|What form of the book name to use.
+**return value**|The formatted reference, or null if either none of the book names for the book have been set or if the reference settings have not been defined.
+**reference**|The reference to format
+**nameType**|What form of the book name to use.
 
 ----
 
@@ -352,9 +377,13 @@ NOTE: *This does not include conflict notes, spelling notes, consultant notes, t
 
 Parameter|Description
 ------------ | -------------
-bookNum|The book number. Zero to get the notes for the entire project.
-chapterNum|The chapter number. Zero to get the notes for the whole book.
-unresolvedOnly|True to only return notes that are unresolved.
+**bookNum**|The book number. Zero to get the notes for the entire project.
+**chapterNum**|The chapter number. Zero to get the notes for the whole book.
+**unresolvedOnly**|True to only return notes that are unresolved.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Invalid parameters
 
 ----
 
@@ -366,8 +395,14 @@ Gets a text reader that the plugin can use to read project-specific data. The pl
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
+**return value**|The reader containing the data, or null if it did not exist
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -379,8 +414,14 @@ Gets the date/time when the specified project-specific data was last modified.
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
+**return value**|The date/time when the data was last modified
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -392,8 +433,12 @@ Gets a selection for the verse.
 
 Parameter|Description
 ------------ | -------------
-reference|The reference of the verse
-verseUsfm|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](./IPluginAnnotationSource#GetAnnotations).
+**reference**|The reference of the verse
+**verseUsfm**|Optional USFM representing the text of the verse (which may represent an edited form of the text that has not yet been saved). Typically, this would come from the parameter passed to [IPluginAnnotationSource.GetAnnotations](./IPluginAnnotationSource#GetAnnotations).
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|verseUsfm  contains USFM for verse(s) that do not correspond to the verse of the given reference  or reference  is null or invalid.
 
 ----
 
@@ -405,8 +450,8 @@ Gets the "raw" USFM data (in the version specified by USFMVersion).
 
 Parameter|Description
 ------------ | -------------
-bookNum|The book number
-chapterNum|The chapter number. Zero to get the whole book
+**bookNum**|The book number
+**chapterNum**|The chapter number. Zero to get the whole book
 
 ----
 
@@ -418,9 +463,9 @@ Gets the "raw" USFM data of a single verse (in the version specified by USFMVers
 
 Parameter|Description
 ------------ | -------------
-bookNum|The book number
-chapterNum|The chapter number
-verseNum|The verse number
+**bookNum**|The book number
+**chapterNum**|The chapter number
+**verseNum**|The verse number
 
 ----
 
@@ -434,8 +479,8 @@ NOTE: *Even if the project has its USFM data stored in an older version of USFM,
 
 Parameter|Description
 ------------ | -------------
-bookNum|The book number
-chapterNum|The chapter number. Zero to get the whole book
+**bookNum**|The book number
+**chapterNum**|The chapter number. Zero to get the whole book
 
 ----
 
@@ -449,9 +494,9 @@ NOTE: *Even if the project has its USFM data stored in an older version of USFM,
 
 Parameter|Description
 ------------ | -------------
-bookNum|The book number
-chapterNum|The chapter number
-verseNum|The verse number
+**bookNum**|The book number
+**chapterNum**|The chapter number
+**verseNum**|The verse number
 
 ----
 
@@ -463,9 +508,13 @@ Gets the data for the specified book as USX.
 
 Parameter|Description
 ------------ | -------------
-bookNum|The book number
-strict|Flag indicating whether to return only USX that passes strict schema validation. If the data is not in a condition to be able to produce compliant USX and this flag is set, a [[ParatextPluginException]] will be thrown.
-version|Desired USX version
+**bookNum**|The book number
+**strict**|Flag indicating whether to return only USX that passes strict schema validation. If the data is not in a condition to be able to produce compliant USX and this flag is set, a [[ParatextPluginException]] will be thrown.
+**version**|Desired USX version
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|The strict  flag was set and the data is not in a condition to be able to produce valid USX.
 
 ----
 
@@ -477,8 +526,8 @@ Creates a new project history point with the specified message.
 
 Parameter|Description
 ------------ | -------------
-message|The message to display for the history point.
-force|True to force the creation of the history point even if nothing has changed.
+**message**|The message to display for the history point.
+**force**|True to force the creation of the history point even if nothing has changed.
 
 ----
 
@@ -510,10 +559,15 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,string).
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-dataIdentifier|string identifying the data (e.g. a filename)
-writeData|A callback supplying a TextWriter that the plugin should use to write the data.
+**writeLock**|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,string).
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**dataIdentifier**|string identifying the data (e.g. a filename)
+**writeData**|A callback supplying a TextWriter that the plugin should use to write the data.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data, the lock does not cover the specified plugin data, or the user does not have permission to write data for the project
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -527,9 +581,14 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
-usfmData|Data representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. If the data is in a USFM version later than the version returned by [[USFMVersion]], some loss of data may occur.
-bookNum|The book number
+**writeLock**|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
+**usfmData**|Data representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. If the data is in a USFM version later than the version returned by [[USFMVersion]], some loss of data may occur.
+**bookNum**|The book number
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data, the lock does not cover the needed scope, or the user does not have permission to write the given project data.
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -543,9 +602,14 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
-tokens|The USFM tokens representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. Each token must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
-bookNum|The book number
+**writeLock**|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
+**tokens**|The USFM tokens representing either a single chapter in the given book or the entire book. If replacing an entire book, the given data must have content for all existing chapters. Each token must be one of the three standard derived types of IUSFMToken: IUSFMMarkerTokenIUSFMTextTokenIUSFMAttributeToken
+**bookNum**|The book number
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data, the lock does not cover the needed scope, or the user does not have permission to write the given project data.
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -559,9 +623,14 @@ NOTE: *The caller is responsible for disposing the lock if so desired. Notificat
 
 Parameter|Description
 ------------ | -------------
-writeLock|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
-usxData|The data to put
-strict|Flag indicating whether to accept only USX that passes strict schema validation.
+**writeLock**|The write lock previously obtained by a call to RequestWriteLock([[IPluginObject]],Action<[[IWriteLock]]>,int,int)
+**usxData**|The data to put
+**strict**|Flag indicating whether to accept only USX that passes strict schema validation.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data (ill-formed XML, version incompatible, etc.), the lock does not cover the entire book, or the user does not have permission to write the given book (all chapters).
+IOException|If something went wrong accessing the file on disk
 
 ----
 
@@ -575,10 +644,15 @@ NOTE: *An appropriate lock should be obtained before calling PutUSFM, PutUSFMTok
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-releaseRequested|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
-bookNum|The book number. Zero to lock the entire project text.
-chapterNum|The chapter number. Zero to lock the whole book.
+**return value**|The requested lock or null if not available.
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**releaseRequested**|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
+**bookNum**|The book number. Zero to lock the entire project text.
+**chapterNum**|The chapter number. Zero to lock the whole book.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
 
 ----
 
@@ -592,9 +666,14 @@ NOTE: *An appropriate lock should be obtained before calling PutPluginData.*
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-releaseRequested|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
-pluginDataIdentifier|string identifying the data (e.g. a filename)
+**return value**|The requested lock or null if not available.
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**releaseRequested**|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
+**pluginDataIdentifier**|string identifying the data (e.g. a filename)
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
 
 ----
 
@@ -606,9 +685,14 @@ Requests a write lock for the specified scope.
 
 Parameter|Description
 ------------ | -------------
-obj|Any object owned by the plugin that can be used to uniquely identify the plugin
-releaseRequested|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
-lockScope|The scope of the lock.
+**return value**|The requested lock or null if not available.
+**obj**|Any object owned by the plugin that can be used to uniquely identify the plugin
+**releaseRequested**|Delegate to call when some other task requests a lock that overlaps with the lock granted as a result of this request. Plugin should normally release the lock in response to this.
+**lockScope**|The scope of the lock.
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|Plugin gave invalid data
 
 ----
 

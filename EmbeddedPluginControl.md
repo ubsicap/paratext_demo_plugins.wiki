@@ -27,9 +27,9 @@ Called when the control is added to a Paratext child window. Will always be call
 
 Parameter|Description
 ------------ | -------------
-parent|
-host|
-state|When called as a part of restoring from a previous saved state, the state (which came from the call to GetState) will be provided so the control can restore itself. Otherwise it will be null and the control should appear in its default state. Note that if a new version of this control has changed the way its state is saved, it should still be able to restore from older versions of the state.
+**parent**|
+**host**|
+**state**|When called as a part of restoring from a previous saved state, the state (which came from the call to GetState) will be provided so the control can restore itself. Otherwise it will be null and the control should appear in its default state. Note that if a new version of this control has changed the way its state is saved, it should still be able to restore from older versions of the state.
 
 ----
 

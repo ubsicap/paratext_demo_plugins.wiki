@@ -5,7 +5,7 @@ Handler for handling save requested on a child window
 
 Parameter|Description
 ------------ | -------------
-sender|The child window that triggered the event
+**sender**|The child window that triggered the event
 
 ----
 

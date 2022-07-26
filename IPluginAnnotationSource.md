@@ -33,8 +33,9 @@ Gets all annotations for the specified reference.
 
 Parameter|Description
 ------------ | -------------
-verseRef|verse reference to find annotations for
-verseUsfm|usfm of verse to annotate
+**return value**|all annotations for the verse
+**verseRef**|verse reference to find annotations for
+**verseUsfm**|usfm of verse to annotate
 
 ----
 
@@ -46,7 +47,7 @@ Gets extra CSS definitions. The style names of the returned objects should corre
 
 Parameter|Description
 ------------ | -------------
-zoom|The current zoom value (where 1.0 represents 100%)
+**zoom**|The current zoom value (where 1.0 represents 100%)
 
 ----
 

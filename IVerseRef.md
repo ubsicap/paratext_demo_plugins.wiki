@@ -79,9 +79,9 @@ Gets a new [[IVerseRef]] object representing this verse reference mapped into th
 
 NOTE: *In the (unusual) case where a verse reference represents multiple verses and these verses are not all in the same chapter when mapped to the new versification, the object returned will be undefined. To be safe, check RepresentsMultipleVerses and call this method individually on each reference returned by AllVerses.<br/>Plugins typically will not need to implement own version of [[IVersification]] and are generally discouraged from doing so.*
 
-Parameter|Description
+Exception|Condition
 ------------ | -------------
-ParatextPluginException|newVersification  is null or is an an implementation of [[IVersification]] that did not come from Paratext whose [IVersification.IsCustomized](./IVersification#IsCustomized) property returns true.
+[[ParatextPluginException]]|newVersification  is null or is an an implementation of [[IVersification]] that did not come from Paratext whose [IVersification.IsCustomized](./IVersification#IsCustomized) property returns true.
 
 ----
 

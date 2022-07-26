@@ -27,8 +27,8 @@ XPath expression which matches root element of a list
 
 Parameter|Description
 ------------ | -------------
-root|XPath expression which matches the root element of a list
-listItemKeyExpression|XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged.
+**root**|XPath expression which matches the root element of a list
+**listItemKeyExpression**|XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged.
 
 ----
 
@@ -38,8 +38,8 @@ listItemKeyExpression|XPath expression which returns the primary key of list ele
 
 Parameter|Description
 ------------ | -------------
-root|XPath expression which matches the root element of a list
-listItemKeyExpression|XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged.
+**root**|XPath expression which matches the root element of a list
+**listItemKeyExpression**|XPath expression which returns the primary key of list elements which uniquely identifies child elements to be merged.
 
 ----
 

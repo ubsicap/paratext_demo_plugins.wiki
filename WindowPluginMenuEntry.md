@@ -11,11 +11,11 @@ NOTE: *This differs from a [[PluginMenuEntry]] in that the clicked action for th
 
 Parameter|Description
 ------------ | -------------
-defaultText|
-clicked|The action to invoke when the menu item is clicked. The child state is the state of the active child window at the time the menu item is clicked.
-location|A value that specifies a "standard" location where plugins might typically go in the host application's menu structure.
-imagePath|The file path to an image to show for the menu. Path can be relative to the plugin folder.
-customLocation|If specified, indicates a custom location in the menu hierarchy (of either the main window menu or a child window menu). If not specified or the path does not resolve to a valid menu location, the location  will be used as a fallback. Custom locations are not supported in context menus.
+**defaultText**|
+**clicked**|The action to invoke when the menu item is clicked. The child state is the state of the active child window at the time the menu item is clicked.
+**location**|A value that specifies a "standard" location where plugins might typically go in the host application's menu structure.
+**imagePath**|The file path to an image to show for the menu. Path can be relative to the plugin folder.
+**customLocation**|If specified, indicates a custom location in the menu hierarchy (of either the main window menu or a child window menu). If not specified or the path does not resolve to a valid menu location, the location  will be used as a fallback. Custom locations are not supported in context menus.
 
 ----
 

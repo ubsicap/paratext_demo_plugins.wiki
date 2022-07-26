@@ -5,8 +5,8 @@ Handler for handling a child window closing
 
 Parameter|Description
 ------------ | -------------
-sender|The child window that triggered the event
-args|
+**sender**|The child window that triggered the event
+**args**|
 
 ----
 

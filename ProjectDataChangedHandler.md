@@ -5,8 +5,8 @@ Handler for handling project data changes
 
 Parameter|Description
 ------------ | -------------
-sender|The project that changed
-details|The type of data that changed
+**sender**|The project that changed
+**details**|The type of data that changed
 
 ----
 

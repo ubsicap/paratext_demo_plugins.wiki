@@ -21,7 +21,11 @@ Creates a new comment paragraph with the given spans
 
 Parameter|Description
 ------------ | -------------
-spans|The spans that comprise the paragraph
+**spans**|The spans that comprise the paragraph
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|spans  is null
 
 ----
 
@@ -33,7 +37,11 @@ Creates a new comment paragraph with the given spans
 
 Parameter|Description
 ------------ | -------------
-spans|The spans that comprise the paragraph
+**spans**|The spans that comprise the paragraph
+
+Exception|Condition
+------------ | -------------
+[[ParatextPluginException]]|spans  is null
 
 ----
 

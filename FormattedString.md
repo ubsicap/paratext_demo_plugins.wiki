@@ -35,9 +35,9 @@ The text of the string. Cannot be null or empty.
 
 Creates a string.
 
-Parameter|Description
+Exception|Condition
 ------------ | -------------
-ParatextPluginException|text  is null or empty
+[[ParatextPluginException]]|text  is null or empty
 
 ----
 

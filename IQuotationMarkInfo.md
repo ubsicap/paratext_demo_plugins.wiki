@@ -39,8 +39,8 @@ Gets whether a quotation continuer is required in a particular context
 
 Parameter|Description
 ------------ | -------------
-inParagraphStyle|The style tag of the paragraph in question (i.e., where the continuer is potentially required)
-previousParagraphStyle|The style tag of the preceding paragraph
+**inParagraphStyle**|The style tag of the paragraph in question (i.e., where the continuer is potentially required)
+**previousParagraphStyle**|The style tag of the preceding paragraph
 
 ----
 
