@@ -65,7 +65,7 @@ Text of the token.
 
 > int **VerseOffset**
 
-Character offset of the start of token in verse. This is defined as the offset from the backslash in the most recent , or \v defining the current "verse" (represents verse zero). For book introduction material, this is the start of the backslash in the \id.
+Character offset of the start of token in verse. This is defined as the offset from the backslash in the most recent \c, or \v defining the current "verse" (\c represents verse zero). For book introduction material, this is the start of the backslash in the \id.
 
 NOTE: *Chapter one does not reset the verse offset as it is considered introduction material.*
 
