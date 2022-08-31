@@ -63,7 +63,9 @@ True if the token is part of a special indivisible group of tokens (link, catego
 
 > int **VerseOffset**
 
-Character offset of start of token in verse
+Character offset of the start of token in verse. This is defined as the offset from the backslash in the most recent , or \v defining the current "verse" (represents verse zero). For book introduction material, this is the start of the backslash in the \id.
+
+NOTE: *Chapter one does not reset the verse offset as it is considered introduction material.*
 
 ----
 
